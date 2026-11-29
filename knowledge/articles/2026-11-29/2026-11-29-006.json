@@ -1,0 +1,18 @@
+{
+  "id": "2026-11-29-006",
+  "title": "Searching for distant planets with Astra",
+  "source": "OpenAI Blog",
+  "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+  "collected_at": "2026-11-29T04:13:10.651176+00:00",
+  "summary": "两位业余天文学家利用OpenAI的Codex代码生成模型和Astra智能体，分析NASA开普勒（Kepler）和TESS太空望远镜的公开天文数据，成功识别出潜在的系外行星候选体。该项目展示了AI编程助手与智能体如何降低科学研究门槛，使非专业研究者也能完成复杂的天文数据分析工作，体现了AI工具在科学发现领域的实际应用价值。",
+  "tags": [
+    "AI Agent",
+    "Code Generation",
+    "Scientific Discovery",
+    "Astronomy",
+    "Exoplanets"
+  ],
+  "relevance_score": 0.75,
+  "category": "agent",
+  "key_insight": "AI编程助手与智能体能够显著降低科学研究的参与门槛，使业余研究者也能利用公开数据进行有意义的科学发现。"
+}

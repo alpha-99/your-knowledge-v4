@@ -1,0 +1,18 @@
+{
+  "id": "2026-11-29-000",
+  "title": "NousResearch/hermes-agent",
+  "source": "github",
+  "url": "https://github.com/NousResearch/hermes-agent",
+  "collected_at": "2026-11-29T04:13:10.646890+00:00",
+  "summary": "NousResearch/hermes-agent 是由 Nous Research 开发的一个自适应 AI Agent 框架，核心理念是'与你共同成长'。该项目基于 LLM 构建智能代理系统，具备持续学习和个性化进化能力，能够根据用户交互不断调整和优化自身行为。作为 Nous Research 生态的一部分，它可能结合了 Hermes 系列模型的能力，提供工具调用、记忆管理和任务规划等 Agent 核心功能。",
+  "tags": [
+    "AI-Agent",
+    "LLM",
+    "自适应学习",
+    "Nous-Research",
+    "智能代理"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "该项目的核心创新在于构建一个能够随用户交互持续进化的 AI Agent，将静态模型转变为动态成长型智能系统。"
+}

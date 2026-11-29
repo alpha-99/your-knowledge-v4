@@ -1,0 +1,18 @@
+{
+  "id": "2026-11-29-019",
+  "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+  "collected_at": "2026-11-29T04:13:10.651176+00:00",
+  "summary": "Android Authority 在 Samsung One UI 9.5 测试版中发现名为 Recompose 的代码，该功能位于 Samsung Photo Editor 中，并基于现有 Move 工具扩展。用户可能可在 Move 与 Recompose 之间切换，用于在照片拍摄完成后调整画面角度或构图。该功能仍处于测试阶段，具体效果、可用机型和发布时间尚未确认。",
+  "tags": [
+    "Samsung",
+    "AI 图像编辑",
+    "计算摄影",
+    "One UI",
+    "后期处理"
+  ],
+  "relevance_score": 0.72,
+  "category": "tool",
+  "key_insight": "Samsung 正在测试的 Recompose 可能让 AI 在拍摄后重新调整照片角度，把传统拍摄构图问题转化为后期可编辑能力。"
+}

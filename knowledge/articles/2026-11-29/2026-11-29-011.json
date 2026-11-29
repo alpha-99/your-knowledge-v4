@@ -1,0 +1,18 @@
+{
+  "id": "2026-11-29-011",
+  "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+  "collected_at": "2026-11-29T04:13:10.651176+00:00",
+  "summary": "该项目为 llama.cpp 在 AMD Ryzen CPU 与 Radeon GPU 上的推理性能提供公开基准仪表盘，集中展示不同硬件、模型、量化格式和运行配置下的处理速度、生成速度、内存占用等指标。它帮助用户比较 CPU 与 GPU 推理效果，识别瓶颈并选择更适合的量化与部署方案，提升本地大模型推理的透明度和可复现性。",
+  "tags": [
+    "llama.cpp",
+    "AMD",
+    "benchmark",
+    "LLM inference",
+    "ROCm/Vulkan"
+  ],
+  "relevance_score": 0.78,
+  "category": "framework",
+  "key_insight": "通过公开基准仪表盘，可将 AMD 平台上的 llama.cpp 推理性能从经验判断转为可量化、可比较的工程决策。"
+}

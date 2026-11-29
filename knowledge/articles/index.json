@@ -3869,5 +3869,159 @@
     "category": "tool",
     "relevance_score": 0.8,
     "path": "knowledge/articles/2026-11-28/2026-11-28-026.json"
+  },
+  {
+    "id": "2026-11-29-000",
+    "title": "NousResearch/hermes-agent",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-11-29/2026-11-29-000.json"
+  },
+  {
+    "id": "2026-11-29-001",
+    "title": "firecrawl/firecrawl",
+    "category": "tool",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-11-29/2026-11-29-001.json"
+  },
+  {
+    "id": "2026-11-29-002",
+    "title": "langgenius/dify",
+    "category": "framework",
+    "relevance_score": 0.92,
+    "path": "knowledge/articles/2026-11-29/2026-11-29-002.json"
+  },
+  {
+    "id": "2026-11-29-003",
+    "title": "langchain-ai/langchain",
+    "category": "framework",
+    "relevance_score": 0.95,
+    "path": "knowledge/articles/2026-11-29/2026-11-29-003.json"
+  },
+  {
+    "id": "2026-11-29-004",
+    "title": "Shubhamsaboo/awesome-llm-apps",
+    "category": "agent",
+    "relevance_score": 0.95,
+    "path": "knowledge/articles/2026-11-29/2026-11-29-004.json"
+  },
+  {
+    "id": "2026-11-29-005",
+    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-11-29/2026-11-29-005.json"
+  },
+  {
+    "id": "2026-11-29-006",
+    "title": "Searching for distant planets with Astra",
+    "category": "agent",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-11-29/2026-11-29-006.json"
+  },
+  {
+    "id": "2026-11-29-007",
+    "title": "How Intentful uses dots to make more time for growth",
+    "category": "agent",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-11-29/2026-11-29-007.json"
+  },
+  {
+    "id": "2026-11-29-008",
+    "title": "Migrating our Messages API to Rust - Anthropic",
+    "category": "framework",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-11-29/2026-11-29-008.json"
+  },
+  {
+    "id": "2026-11-29-009",
+    "title": "Measuring and mitigating agent sandbox escape with Siren - Anthropic",
+    "category": "agent",
+    "relevance_score": 0.92,
+    "path": "knowledge/articles/2026-11-29/2026-11-29-009.json"
+  },
+  {
+    "id": "2026-11-29-010",
+    "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+    "category": "framework",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-11-29/2026-11-29-010.json"
+  },
+  {
+    "id": "2026-11-29-011",
+    "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+    "category": "framework",
+    "relevance_score": 0.78,
+    "path": "knowledge/articles/2026-11-29/2026-11-29-011.json"
+  },
+  {
+    "id": "2026-11-29-012",
+    "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+    "category": "llm",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-11-29/2026-11-29-012.json"
+  },
+  {
+    "id": "2026-11-29-013",
+    "title": "The Agent Lake",
+    "category": "agent",
+    "relevance_score": 0.86,
+    "path": "knowledge/articles/2026-11-29/2026-11-29-013.json"
+  },
+  {
+    "id": "2026-11-29-014",
+    "title": "How We Achieved ISO 42001 with LangSmith",
+    "category": "governance",
+    "relevance_score": 0.82,
+    "path": "knowledge/articles/2026-11-29/2026-11-29-014.json"
+  },
+  {
+    "id": "2026-11-29-015",
+    "title": "How to build a knowledge factory for AI agents",
+    "category": "agent",
+    "relevance_score": 0.86,
+    "path": "knowledge/articles/2026-11-29/2026-11-29-015.json"
+  },
+  {
+    "id": "2026-11-29-016",
+    "title": "How Gemini is changing the game for Golden State's organization and fans.",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-11-29/2026-11-29-016.json"
+  },
+  {
+    "id": "2026-11-29-017",
+    "title": "A more tailored Google Search that’s uniquely yours",
+    "category": "rag",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-11-29/2026-11-29-017.json"
+  },
+  {
+    "id": "2026-11-29-018",
+    "title": "Introducing Tool Retrieval in the Gemini API",
+    "category": "tool",
+    "relevance_score": 0.88,
+    "path": "knowledge/articles/2026-11-29/2026-11-29-018.json"
+  },
+  {
+    "id": "2026-11-29-019",
+    "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+    "category": "tool",
+    "relevance_score": 0.72,
+    "path": "knowledge/articles/2026-11-29/2026-11-29-019.json"
+  },
+  {
+    "id": "2026-11-29-020",
+    "title": "Android’s DIY widgets are a bit of vibe-coding fun",
+    "category": "tool",
+    "relevance_score": 0.78,
+    "path": "knowledge/articles/2026-11-29/2026-11-29-020.json"
+  },
+  {
+    "id": "2026-11-29-021",
+    "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
+    "category": "llm",
+    "relevance_score": 0.82,
+    "path": "knowledge/articles/2026-11-29/2026-11-29-021.json"
   }
 ]

@@ -1,0 +1,18 @@
+{
+  "id": "2026-11-29-007",
+  "title": "How Intentful uses dots to make more time for growth",
+  "source": "OpenAI Blog",
+  "url": "https://openai.com/business/customer-stories/intentful-dots",
+  "collected_at": "2026-11-29T04:13:10.651176+00:00",
+  "summary": "Intentful利用OpenAI技术构建AI智能体（称为dots），其中核心智能体Aria能够自动研究网站、生成商业提案、主动标记重要消息并解决客户问题。该方案将AI从被动响应工具转变为主动执行复杂业务流程的自主代理，帮助团队节省时间并加速业务增长。",
+  "tags": [
+    "AI Agent",
+    "自动化",
+    "OpenAI",
+    "商业智能",
+    "工作流"
+  ],
+  "relevance_score": 0.75,
+  "category": "agent",
+  "key_insight": "AI智能体从被动问答工具演进为能主动研究、生成提案和解决问题的自主业务代理，显著提升团队效率。"
+}

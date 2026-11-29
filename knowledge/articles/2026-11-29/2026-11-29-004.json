@@ -1,0 +1,18 @@
+{
+  "id": "2026-11-29-004",
+  "title": "Shubhamsaboo/awesome-llm-apps",
+  "source": "github",
+  "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+  "collected_at": "2026-11-29T04:13:10.646914+00:00",
+  "summary": "该项目是一个开源的 LLM 应用与智能体资源集合，收录 100 多个 AI Agent、Agent Skills 和 RAG 应用示例。内容覆盖对话助手、文档问答、工具调用、工作流编排等场景，通常基于 LangChain、LangGraph、OpenAI、向量数据库等实现，适合作为学习大模型应用架构、智能体设计模式和 RAG 工程落地的参考库。",
+  "tags": [
+    "LLM应用",
+    "AI Agent",
+    "RAG",
+    "开源示例",
+    "LangChain"
+  ],
+  "relevance_score": 0.95,
+  "category": "agent",
+  "key_insight": "该项目通过大量可运行示例，系统展示了从单轮对话到多智能体协作的 LLM 应用构建路径。"
+}

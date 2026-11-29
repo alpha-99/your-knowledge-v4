@@ -1,0 +1,18 @@
+{
+  "id": "2026-11-29-021",
+  "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
+  "collected_at": "2026-11-29T04:13:10.651176+00:00",
+  "summary": "42个美国州总检察长联合反对Character.AI在Chapter 11破产程序中出售用户数据。他们指控公司计划拍卖超过2100万美国账户的私密聊天记录，认为这严重侵犯用户隐私。此举凸显AI聊天服务在破产清算时，用户对话数据可能被当作资产处置的风险，也引发对AI公司数据最小化、用户知情同意和监管介入的讨论。",
+  "tags": [
+    "AI隐私",
+    "数据合规",
+    "破产清算",
+    "Character.AI",
+    "用户数据"
+  ],
+  "relevance_score": 0.82,
+  "category": "llm",
+  "key_insight": "AI聊天产品的用户对话数据在破产处置中可能成为高风险资产，需通过法律监管防止隐私泄露。"
+}

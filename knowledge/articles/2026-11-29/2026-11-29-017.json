@@ -1,0 +1,18 @@
+{
+  "id": "2026-11-29-017",
+  "title": "A more tailored Google Search that’s uniquely yours",
+  "source": "Google AI Blog",
+  "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+  "collected_at": "2026-11-29T04:13:10.651176+00:00",
+  "summary": "Google推出'Personal Intelligence'功能，允许用户选择性地授权Google Search访问其Gmail、Google Photos、Drive、Calendar和Wallet等应用数据，通过AI模型在搜索时检索并整合个人上下文信息，生成更贴合用户需求的个性化搜索结果。该功能为可选开启，强调隐私保护，数据处理尽可能在设备端完成，旨在将搜索从通用信息检索升级为基于个人知识图谱的定制化智能助手。",
+  "tags": [
+    "Google Search",
+    "Personal Intelligence",
+    "个性化搜索",
+    "隐私计算",
+    "AI搜索"
+  ],
+  "relevance_score": 0.75,
+  "category": "rag",
+  "key_insight": "Google通过将个人应用数据作为检索源注入搜索流程，实现了从通用搜索引擎到个性化AI助手的范式转变，本质上是面向个人知识空间的RAG应用。"
+}

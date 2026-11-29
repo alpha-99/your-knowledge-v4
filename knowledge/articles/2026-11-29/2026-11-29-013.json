@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-29-013",
+  "title": "The Agent Lake",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/the-agent-lake",
+  "collected_at": "2026-11-29T04:13:10.651176+00:00",
+  "summary": "The Agent Lake 提出将智能体运行过程中产生的轨迹、调用链、工具结果和评估数据统一沉淀为可复用的数据资产。LangSmith 通过大规模可观测性能力，从海量 trace 中识别高信号样本，定位失败模式与优化机会，并将这些轨迹转化为修复方案、测试数据集和微调模型，形成从监控、评估到改进的闭环。",
+  "tags": [
+    "Agent可观测性",
+    "LangSmith",
+    "Trace分析",
+    "模型微调"
+  ],
+  "relevance_score": 0.86,
+  "category": "agent",
+  "key_insight": "智能体轨迹不仅是调试日志，更是可规模化筛选、评估和再利用的数据资产。"
+}

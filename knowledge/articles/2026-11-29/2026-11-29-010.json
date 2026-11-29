@@ -1,0 +1,18 @@
+{
+  "id": "2026-11-29-010",
+  "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/video-trainium3",
+  "collected_at": "2026-11-29T04:13:10.651176+00:00",
+  "summary": "本文介绍了在AWS Trainium3芯片上运行LTX-2.5视频生成模型的实践。Trainium3是亚马逊最新一代自研AI加速器，专为大规模AI训练和推理设计。文章展示了如何将LTX-2.5（一个文本生成视频模型）部署到Trainium3硬件上，验证其在视频生成任务中的性能和效率。该工作涉及模型适配、算子优化以及硬件特性利用，旨在证明Trainium3能够高效支持生成式AI工作负载，为大规模视频生成提供高性价比的硬件方案。",
+  "tags": [
+    "视频生成",
+    "Trainium3",
+    "硬件优化",
+    "生成式AI",
+    "AWS"
+  ],
+  "relevance_score": 0.75,
+  "category": "framework",
+  "key_insight": "AWS Trainium3芯片已成功适配LTX-2.5视频生成模型，验证了自研AI加速器在生成式视频工作负载中的可行性与性能优势。"
+}

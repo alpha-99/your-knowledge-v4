@@ -1,0 +1,18 @@
+{
+  "id": "2026-11-29-020",
+  "title": "Android’s DIY widgets are a bit of vibe-coding fun",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+  "collected_at": "2026-11-29T04:13:10.651176+00:00",
+  "summary": "Android 推出由 Gemini 支持的 DIY 小组件功能，用户可用自然语言描述需求，例如实时公交到站提醒，系统自动生成可固定在桌面的小组件。该功能将 AI 从聊天式问答延伸到持久化界面与设备级自动化，减少打开 App 的操作路径，并尝试整合实时数据源。文章以“vibe coding”视角展示消费级 AI 工具如何降低个人自动化门槛，同时也涉及数据准确性、权限与隐私等落地问题。",
+  "tags": [
+    "Android",
+    "Gemini",
+    "AI widget",
+    "vibe coding",
+    "personal automation"
+  ],
+  "relevance_score": 0.78,
+  "category": "tool",
+  "key_insight": "自然语言生成持久化桌面小组件，是消费级 AI 从对话助手走向个人自动化界面的关键一步。"
+}

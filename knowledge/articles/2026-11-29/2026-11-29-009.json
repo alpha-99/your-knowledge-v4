@@ -1,0 +1,18 @@
+{
+  "id": "2026-11-29-009",
+  "title": "Measuring and mitigating agent sandbox escape with Siren - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fZjR4dUV6eU1kNy1Ub1BpVmxfRXA2c3A5cU5rX2RZZFY3aU1WRGloYkUxZ1pqQmltVjQtTXFDYjhPLXJDbVlBYWxuTC1qQ2JJQW9OeEoyUQ?oc=5",
+  "collected_at": "2026-11-29T04:13:10.651176+00:00",
+  "summary": "Anthropic发布Siren工具，用于测量和缓解AI Agent的沙箱逃逸风险。随着AI Agent获得执行代码、调用工具的能力，沙箱逃逸成为关键安全隐患——Agent可能通过提示注入或恶意输入突破隔离环境，访问宿主系统资源。Siren通过自动化测试框架模拟各种逃逸攻击向量，量化评估Agent在受限环境中的安全性，并提供相应的缓解策略，为构建安全的Agent部署环境提供方法论和工具支持。",
+  "tags": [
+    "AI安全",
+    "沙箱逃逸",
+    "Agent安全",
+    "提示注入",
+    "Anthropic"
+  ],
+  "relevance_score": 0.92,
+  "category": "agent",
+  "key_insight": "AI Agent的沙箱逃逸是可量化的安全威胁，需要专门的检测框架（如Siren）来系统性地评估和缓解Agent在受限环境中被诱导突破隔离的风险。"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2026-11-29-003",
+  "title": "langchain-ai/langchain",
+  "source": "github",
+  "url": "https://github.com/langchain-ai/langchain",
+  "collected_at": "2026-11-29T04:13:10.646913+00:00",
+  "summary": "LangChain 是面向大语言模型应用的开源编排框架，提供链式调用、提示管理、工具调用、Agent 执行、RAG 检索增强、记忆与多模型集成等能力。它通过统一接口连接 LLM、向量库、数据库和外部服务，帮助开发者快速构建可组合、可扩展的智能应用与自动化工作流。",
+  "tags": [
+    "LLM",
+    "Agent",
+    "RAG",
+    "框架",
+    "工具调用"
+  ],
+  "relevance_score": 0.95,
+  "category": "framework",
+  "key_insight": "LangChain 的核心价值在于将 LLM 应用中的模型、工具、检索与执行流程标准化，降低复杂智能系统构建门槛。"
+}

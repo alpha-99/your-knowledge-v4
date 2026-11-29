@@ -1,0 +1,18 @@
+{
+  "id": "2026-11-29-015",
+  "title": "How to build a knowledge factory for AI agents",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/knowledge-factory",
+  "collected_at": "2026-11-29T04:13:10.651176+00:00",
+  "summary": "LangChain 提出“知识工厂”机制，用于持续维护 AI Agent 所需的企业知识。Agent 在执行任务时识别知识缺口或缺失信息，并将问题反馈给后台的 curator agent；curator agent 自动检索、整理、补充或修正知识库内容，使 Agent 的知识保持最新。该方案强调知识自发现、自动策展和持续更新，适用于企业级 RAG 与 Agent 系统。",
+  "tags": [
+    "AI Agent",
+    "RAG",
+    "知识管理",
+    "LangChain",
+    "自动策展"
+  ],
+  "relevance_score": 0.86,
+  "category": "agent",
+  "key_insight": "通过让 Agent 主动标记知识缺口，并由 curator agent 在后台自动修复，可构建持续更新的企业知识工厂。"
+}
