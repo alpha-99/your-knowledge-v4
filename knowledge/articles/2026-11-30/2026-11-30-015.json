@@ -1,0 +1,19 @@
+{
+  "id": "2026-11-30-015",
+  "title": "The Agent Lake",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/the-agent-lake",
+  "collected_at": "2026-11-30T04:47:08.454232+00:00",
+  "summary": "Agent Lake是一个集中存储所有agent运行轨迹（trace）的数据湖。LangSmith利用该湖大规模筛选高信号轨迹，将其转化为可操作的修复方案和微调数据，从而提升agent的可靠性和性能。文章展示了如何从海量trace中提取关键模式，用于调试和模型优化，是agent工程化的重要实践。",
+  "tags": [
+    "agent",
+    "observability",
+    "trace",
+    "langsmith",
+    "data-lake",
+    "fine-tuning"
+  ],
+  "relevance_score": 0.9,
+  "category": "agent",
+  "key_insight": "通过构建Agent Lake并利用LangSmith筛选高信号trace，可以将agent的运行数据转化为修复和微调资源，实现持续改进。"
+}

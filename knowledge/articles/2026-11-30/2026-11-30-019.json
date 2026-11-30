@@ -1,0 +1,16 @@
+{
+  "id": "2026-11-30-019",
+  "title": "A more tailored Google Search that’s uniquely yours",
+  "source": "Google AI Blog",
+  "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+  "collected_at": "2026-11-30T04:47:08.454232+00:00",
+  "summary": "Google推出更个性化的搜索功能，整合用户应用数据（如Gmail、日历、照片等）提供定制化结果。通过'Personal Intelligence'技术，搜索能理解用户上下文，提供更相关答案。该功能利用AI模型分析个人数据，同时保持隐私控制。这标志着搜索从通用向个性化智能转变。",
+  "tags": [
+    "个性化搜索",
+    "AI",
+    "Google"
+  ],
+  "relevance_score": 0.8,
+  "category": "llm",
+  "key_insight": "Google搜索通过整合个人应用数据，利用AI实现真正个性化的搜索体验。"
+}

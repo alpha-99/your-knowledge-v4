@@ -1,0 +1,18 @@
+{
+  "id": "2026-11-30-001",
+  "title": "firecrawl/firecrawl",
+  "source": "github",
+  "url": "https://github.com/firecrawl/firecrawl",
+  "collected_at": "2026-11-30T04:47:08.448382+00:00",
+  "summary": "Firecrawl是一个开源的知识基础设施API，为AI代理和RAG系统提供统一的网页抓取、搜索和结构化数据提取能力。它支持550多个数据提供商，通过一个API即可访问，简化了从网络获取实时信息的过程，使代理能够更智能地检索和利用知识。",
+  "tags": [
+    "web-scraping",
+    "api",
+    "agent",
+    "rag",
+    "search"
+  ],
+  "relevance_score": 0.9,
+  "category": "tool",
+  "key_insight": "Firecrawl将网页抓取和搜索整合为单一API，成为AI代理获取实时网络知识的关键基础设施。"
+}

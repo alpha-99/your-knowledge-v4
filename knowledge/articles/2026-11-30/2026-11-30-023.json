@@ -1,0 +1,18 @@
+{
+  "id": "2026-11-30-023",
+  "title": "Android’s DIY widgets are a bit of vibe-coding fun",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+  "collected_at": "2026-11-30T04:47:08.454232+00:00",
+  "summary": "本文探讨了Android平台上的DIY小部件功能，用户可通过自然语言描述需求，让AI（如Gemini）自动生成实时信息小部件，例如公交到站提醒。这种‘氛围编程’方式降低了开发门槛，让非专业用户也能快速创建个性化工具。文章以作者个人需求为例，展示了AI在简化日常任务中的潜力，同时反映了Android Intelligence在系统级AI集成上的新尝试。",
+  "tags": [
+    "Android",
+    "Widget",
+    "Gemini",
+    "AI编程",
+    "自然语言生成"
+  ],
+  "relevance_score": 0.8,
+  "category": "tool",
+  "key_insight": "AI通过自然语言生成自定义小部件，让用户无需编码即可创建实时信息工具，体现了AI驱动的个性化应用开发趋势。"
+}

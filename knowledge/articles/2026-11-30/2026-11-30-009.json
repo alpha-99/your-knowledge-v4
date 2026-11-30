@@ -1,0 +1,16 @@
+{
+  "id": "2026-11-30-009",
+  "title": "Migrating our Messages API to Rust - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91blh2eENvd0hsR25fTlhrSkktUlc3djUxb3NYdGo2dm1maGJfZlhvU3NhSS1rWk45WDczZnpiUzVrOEFWVVA1aDRfSXo3YkpfY0RuSzdESDVlU1FqN1VBV1N3Mm5ZdTQ?oc=5",
+  "collected_at": "2026-11-30T04:47:08.454232+00:00",
+  "summary": "Anthropic 宣布将其 Messages API 从原有实现迁移到 Rust 语言。该迁移旨在提升 API 的性能、降低延迟并提高资源利用率。文章可能详细描述了迁移过程中的技术挑战、性能对比数据以及 Rust 在并发安全性和内存效率方面的优势。这一举措反映了高性能基础设施对编程语言选择的趋势，也展示了 Rust 在大型生产环境中的实际应用价值。",
+  "tags": [
+    "Rust",
+    "性能优化",
+    "API迁移"
+  ],
+  "relevance_score": 0.85,
+  "category": "framework",
+  "key_insight": "Anthropic 通过将 Messages API 迁移到 Rust，实现了显著的性能提升，验证了 Rust 在高并发、低延迟服务中的工程价值。"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2026-11-30-017",
+  "title": "How to build a knowledge factory for AI agents",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/knowledge-factory",
+  "collected_at": "2026-11-30T04:47:08.454232+00:00",
+  "summary": "LangChain 提出的知识工厂（Knowledge Factory）是一种让 AI 代理保持公司知识库最新状态的机制。代理在运行过程中会标记缺失的知识，而一个专门的策展代理（curator agent）会在后台自动查找、验证并补充这些信息，从而形成持续更新的知识闭环。该机制结合了代理自我反馈、RAG 检索和后台任务调度，确保代理始终基于最新、最完整的知识进行推理。",
+  "tags": [
+    "agent",
+    "knowledge management",
+    "LangChain",
+    "self-improvement",
+    "RAG"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "代理主动标记知识缺口，后台策展代理自动补充，形成闭环知识更新机制。"
+}

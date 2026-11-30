@@ -1,0 +1,16 @@
+{
+  "id": "2026-11-30-010",
+  "title": "Measuring and mitigating agent sandbox escape with Siren - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fZjR4dUV6eU1kNy1Ub1BpVmxfRXA2c3A5cU5rX2RZZFY3aU1WRGloYkUxZ1pqQmltVjQtTXFDYjhPLXJDbVlBYWxuTC1qQ2JJQW9OeEoyUQ?oc=5",
+  "collected_at": "2026-11-30T04:47:08.454232+00:00",
+  "summary": "Anthropic 提出 Siren 系统，用于测量和缓解 AI 代理的沙箱逃逸风险。该研究聚焦于代理在受限环境中执行任务时可能突破隔离边界的行为，通过动态监控和响应机制来检测逃逸尝试，并采取缓解措施。Siren 旨在提升代理系统的安全性，防止恶意或意外操作导致的安全漏洞。",
+  "tags": [
+    "agent安全",
+    "沙箱逃逸",
+    "AI安全"
+  ],
+  "relevance_score": 0.9,
+  "category": "agent",
+  "key_insight": "Siren 通过实时监控代理行为来检测并缓解沙箱逃逸，增强 AI 代理的隔离安全性。"
+}

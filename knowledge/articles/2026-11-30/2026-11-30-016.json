@@ -1,0 +1,16 @@
+{
+  "id": "2026-11-30-016",
+  "title": "How We Achieved ISO 42001 with LangSmith",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/ai-governance-iso-iec-42001-langsmith",
+  "collected_at": "2026-11-30T04:47:08.454232+00:00",
+  "summary": "LangChain通过其可观测性平台LangSmith，成功获得ISO/IEC 42001认证，成为AI管理系统国际标准的先行者。文章详细介绍了如何利用LangSmith的追踪、评估和监控功能，满足ISO 42001对AI风险管理、数据治理、可追溯性及持续改进的要求。通过集成LangSmith，团队能够实时监控模型行为、记录决策过程、评估输出质量，并建立完整的审计日志，从而证明其AI系统的透明性和可控性。这一实践展示了AI可观测性工具在合规认证中的核心价值，为其他企业提供了可复用的方法论。",
+  "tags": [
+    "AI治理",
+    "ISO 42001",
+    "LangSmith"
+  ],
+  "relevance_score": 0.85,
+  "category": "tool",
+  "key_insight": "LangSmith的可观测性能力是满足ISO 42001合规要求的关键，证明了AI监控工具在治理中的战略价值。"
+}

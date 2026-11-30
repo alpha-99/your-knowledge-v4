@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-30-020",
+  "title": "Introducing Tool Retrieval in the Gemini API",
+  "source": "Google AI Blog",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+  "collected_at": "2026-11-30T04:47:08.454232+00:00",
+  "summary": "Google AI Blog 宣布在 Gemini API 中引入工具检索（Tool Retrieval）功能。该功能允许开发者注册大量工具，并通过检索机制动态选择与用户查询最相关的工具，从而突破上下文窗口限制，提升工具调用的准确性和效率。此特性尤其适用于构建复杂代理（agent）场景，可显著降低延迟和成本，同时保持模型对海量工具的可扩展性。",
+  "tags": [
+    "tool retrieval",
+    "Gemini API",
+    "agent",
+    "LLM"
+  ],
+  "relevance_score": 0.9,
+  "category": "tool",
+  "key_insight": "工具检索通过动态筛选相关工具，使模型能够处理远超上下文限制的工具集，为构建大规模工具生态的智能代理提供了关键基础设施。"
+}

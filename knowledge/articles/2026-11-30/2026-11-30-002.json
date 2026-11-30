@@ -1,0 +1,18 @@
+{
+  "id": "2026-11-30-002",
+  "title": "langgenius/dify",
+  "source": "github",
+  "url": "https://github.com/langgenius/dify",
+  "collected_at": "2026-11-30T04:47:08.448386+00:00",
+  "summary": "Dify 是一个开源的低代码/无代码 LLM 应用开发平台，支持构建 Agentic workflows 和 RAG 管道，集成丰富的 AI 模型与工具。它提供可视化编排、可观测性、模型管理等能力，支持云端、VPC 或自托管部署，帮助团队从原型快速过渡到生产环境，无需重构技术栈。",
+  "tags": [
+    "LLM",
+    "Agent",
+    "RAG",
+    "Workflow",
+    "低代码"
+  ],
+  "relevance_score": 0.9,
+  "category": "framework",
+  "key_insight": "Dify 通过可视化工作流和丰富集成，降低了 LLM 应用开发门槛，实现从原型到生产的无缝迁移。"
+}

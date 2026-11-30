@@ -1,0 +1,18 @@
+{
+  "id": "2026-11-30-021",
+  "title": "Jensen Huang scheduled to testify before Congress this week",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+  "collected_at": "2026-11-30T04:47:08.454232+00:00",
+  "summary": "Nvidia CEO黄仁勋本周将在美国国会作证，接受众议院情报、外交事务等多个委员会的质询，同时Nvidia总法律顾问Tim Teter将在周三的闭门会议中接受质询。此次听证会聚焦于AI芯片出口管制和国家安全问题，反映了美国政府对AI技术出口的监管加强。此举可能影响全球AI芯片供应链，对依赖Nvidia GPU的AI模型训练和部署产生潜在影响。",
+  "tags": [
+    "AI芯片",
+    "出口管制",
+    "国会听证",
+    "Nvidia",
+    "监管"
+  ],
+  "relevance_score": 0.8,
+  "category": "policy",
+  "key_insight": "美国国会听证会可能推动更严格的AI芯片出口管制，影响全球AI算力分配。"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2026-11-30-008",
+  "title": "How Intentful uses dots to make more time for growth",
+  "source": "OpenAI Blog",
+  "url": "https://openai.com/business/customer-stories/intentful-dots",
+  "collected_at": "2026-11-30T04:47:08.454232+00:00",
+  "summary": "Intentful公司利用OpenAI的LLM开发了名为dot Aria的AI助手，该助手能够自动研究目标网站、生成商业提案，并主动识别和解决消息中的问题。通过集成到工作流程中，dot Aria显著减少了人工操作时间，使团队能够专注于增长策略。该案例展示了LLM在业务流程自动化中的实际应用，特别是在信息检索、内容生成和任务优先级排序方面的潜力。",
+  "tags": [
+    "AI助手",
+    "LLM",
+    "自动化",
+    "提案生成",
+    "客户故事"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "通过AI代理自动化研究和提案流程，释放时间用于增长。"
+}
