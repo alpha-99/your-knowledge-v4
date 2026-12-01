@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-01-028",
+  "title": "Anthropic says its AI hasn’t broken current encryption standards",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+  "collected_at": "2026-12-01T12:37:39.324829+00:00",
+  "summary": "Anthropic工程师Steve Weis发布“密码学事件审查组”网站，汇集Stanford、MIT、IBM Research等机构密码学家，讨论AI进展对密码学的影响。相关神秘论文引发AI是否已突破现有加密标准的担忧，但Anthropic称其AI尚未破解当前加密标准。事件核心是AI能力边界、密码学风险评估与行业透明沟通。",
+  "tags": [
+    "AI安全",
+    "密码学",
+    "加密标准",
+    "Anthropic",
+    "大模型风险"
+  ],
+  "relevance_score": 0.85,
+  "category": "security",
+  "key_insight": "AI可能提升密码学漏洞发现效率，但现有证据不足以证明其已突破主流加密标准。"
+}

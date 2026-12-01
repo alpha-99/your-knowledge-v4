@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-01-027",
+  "title": "How agents are reshaping software engineering",
+  "source": "Google AI Blog",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+  "collected_at": "2026-12-01T12:37:39.324829+00:00",
+  "summary": "文章围绕 Google Antigravity 负责人 Varun Mohan 的观点，介绍 AI Agent 如何改变软件工程流程。Antigravity 将编码、测试、调试、代码审查等任务交给可协作的智能体，开发者从逐行编写转向定义目标、审查结果与编排工作流。其价值在于降低重复性工程劳动、加速迭代，并推动开发工具从编辑器向自主执行环境演进。",
+  "tags": [
+    "AI Agent",
+    "软件工程",
+    "Google Antigravity",
+    "智能编程",
+    "开发者工具"
+  ],
+  "relevance_score": 0.86,
+  "category": "agent",
+  "key_insight": "AI Agent 正在把软件工程从人工编码推向目标驱动的智能体协作与结果审查模式。"
+}

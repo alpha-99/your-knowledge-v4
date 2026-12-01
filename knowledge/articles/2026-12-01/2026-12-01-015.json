@@ -1,18 +1,18 @@
 {
   "id": "2026-12-01-015",
-  "title": "Migrating our Messages API to Rust - Anthropic",
-  "source": "Anthropic News (Google News RSS)",
-  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91blh2eENvd0hsR25fTlhrSkktUlc3djUxb3NYdGo2dm1maGJfZlhvU3NhSS1rWk45WDczZnpiUzVrOEFWVVA1aDRfSXo3YkpfY0RuSzdESDVlU1FqN1VBV1N3Mm5ZdTQ?oc=5",
-  "collected_at": "2026-12-01T12:13:12.528020+00:00",
-  "summary": "Anthropic 工程团队将其核心 Messages API 从原有语言迁移至 Rust 实现。这一迁移旨在提升 API 的性能、内存安全性和系统可靠性。Messages API 是开发者与 Claude 模型交互的核心接口，承载高并发请求处理。选择 Rust 反映了 Anthropic 对基础设施层稳定性和效率的重视，利用 Rust 的所有权系统和零成本抽象来消除运行时错误，同时保持高性能的并发处理能力。",
+  "title": "StateForge: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents via State-Change Supervision",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2611.38108",
+  "collected_at": "2026-12-01T12:37:39.324829+00:00",
+  "summary": "StateForge通过构建可执行状态空间与工具，用状态变化监督统一数据合成、SFT和RL。依赖引导的工具工作流生成可达目标，三种轨迹模式保持同一目标，并依据精确状态变化过滤SFT、设计RL奖励。生成544环境、1697任务、平均69次调用；4B模型在τ²-Bench等工具使用基准取得SOTA，说明可验证状态变化比调用匹配更适合长程智能体训练。",
   "tags": [
-    "Rust",
-    "API基础设施",
-    "系统迁移",
-    "Anthropic",
-    "工程实践"
+    "智能体训练",
+    "工具调用",
+    "强化学习",
+    "数据合成",
+    "状态验证"
   ],
-  "relevance_score": 0.75,
-  "category": "framework",
-  "key_insight": "Anthropic 将核心 API 迁移至 Rust，体现了 AI 基础设施从快速迭代向高可靠性、高性能系统架构演进的趋势。"
+  "relevance_score": 0.92,
+  "category": "agent",
+  "key_insight": "用可验证的状态变化而非工具调用匹配来监督长程智能体，能同时保证目标可达、结果可判和训练信号可靠。"
 }

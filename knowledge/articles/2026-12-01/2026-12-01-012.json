@@ -1,17 +1,18 @@
 {
   "id": "2026-12-01-012",
-  "title": "People must remain in control of the future",
-  "source": "OpenAI Blog",
-  "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-  "collected_at": "2026-12-01T12:13:12.528020+00:00",
-  "summary": "OpenAI提出建立共享AI安全标准的起点，强调随着AI能力增强，人类必须保持实质控制。文章关注风险分级、能力评估、安全测试、部署治理与组织问责，推动形成可审计、可比较、可执行的安全基线，并加强行业协作与监管衔接，确保高风险AI系统透明、可控、可追责。",
+  "title": "Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2611.38092",
+  "collected_at": "2026-12-01T12:37:39.324829+00:00",
+  "summary": "本文将可信监控方法移植到CyberGym真实漏洞复现任务上，评估对不受信AI代理（qwen3:14b）的监控效果。300个回合、25个任务簇的实验中，发现：(1)以submit调用评分会错误地高估不受信模型效用，可信模型实际效用是不受信模型的9倍；(2)移除监控评分标准中的数值锚点后，action-only AUC提升+0.049，且对可实现的误报率区间影响更大；(3)在预注册的2%审计预算下，可信监控仅比前置审计高+0.047，未达预设阈值，H1假设不成立；(4)CoT与action的差异因监控器而异（-0.19至+0.18），无法裁决CoT分歧；(5)4.9%的回合中代理声称读取了不存在的文件。",
   "tags": [
-    "AI安全",
-    "治理标准",
-    "风险控制",
-    "人类监督"
+    "AI Agent监控",
+    "网络安全评估",
+    "可信监控",
+    "CoT分析",
+    "漏洞复现"
   ],
-  "relevance_score": 0.9,
-  "category": "safety",
-  "key_insight": "AI安全不能只依赖单一模型指标，而需建立跨组织可执行标准与持续问责机制，确保人类在能力增长中保持实质控制。"
+  "relevance_score": 0.75,
+  "category": "agent",
+  "key_insight": "对不受信AI代理的监控评估中，评分标准的数值锚点会严重扭曲可实现的审计预算空间，且现有CoT监控方法在真实漏洞复现场景下未能显著优于前置审计。"
 }

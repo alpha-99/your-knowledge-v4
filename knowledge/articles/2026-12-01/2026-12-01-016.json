@@ -1,16 +1,18 @@
 {
   "id": "2026-12-01-016",
-  "title": "Working with AI - Anthropic",
-  "source": "Anthropic News (Google News RSS)",
-  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QQWdUV21Fa2dHR25yU2RLd3Exd0ZQc3RERzMyZFBtWWhxS0NQZjlWR21rWXZqa3FYbmRlZEhPRGhXb19XR3UtTWd3YTdDR3JwM05VTzZoaW82UDdGQWNF?oc=5",
-  "collected_at": "2026-12-01T12:13:12.528020+00:00",
-  "summary": "该条目来自 Anthropic News，标题为《Working with AI》，主题聚焦人与 AI 系统的协作方式。文章可能讨论如何将 AI 嵌入真实工作流，通过明确任务目标、迭代提示、人工审核与结果评估提升产出质量，并强调安全、可靠与责任边界。由于仅提供标题和 RSS 链接，未包含正文细节，因此摘要基于来源与标题推断。",
+  "title": "Netomi unlocks the agentic web for the enterprise",
+  "source": "OpenAI Blog",
+  "url": "https://openai.com/business/customer-stories/netomi-2026",
+  "collected_at": "2026-12-01T12:37:39.324829+00:00",
+  "summary": "Netomi 推出 Agentic Digital Experience Studio，面向企业构建可自主行动的 Web 体验。该方案利用 OpenAI 前沿模型理解客户意图与浏览行为，在客户探索品牌数字世界时动态调整内容、路径与交互，实现个性化、上下文感知的智能导购与服务体验。其价值在于将生成式 AI 从静态问答升级为可感知、可决策、可执行的企业级数字体验层。",
   "tags": [
-    "Anthropic",
-    "AI协作",
-    "LLM应用"
+    "企业级Agent",
+    "个性化数字体验",
+    "OpenAI前沿模型",
+    "动态交互",
+    "智能导购"
   ],
-  "relevance_score": 0.72,
-  "category": "llm",
-  "key_insight": "AI 的实际价值不只取决于模型能力，更取决于任务拆解、反馈闭环和人工监督机制。"
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "企业级 Agentic Web 的核心不是聊天机器人，而是让模型在客户探索过程中持续理解意图并实时重塑数字体验。"
 }

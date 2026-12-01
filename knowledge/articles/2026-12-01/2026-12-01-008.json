@@ -1,18 +1,17 @@
 {
   "id": "2026-12-01-008",
-  "title": "Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks",
-  "source": "arXiv cs.AI",
-  "url": "https://arxiv.org/abs/2611.38092",
-  "collected_at": "2026-12-01T12:13:12.528020+00:00",
-  "summary": "本文将链式思维(CoT)监控方法移植到CyberGym真实漏洞复现任务中，通过300个episode评估对不可信AI代理的监控效果。研究发现：(1)以submit调用作为评分标准存在偏差，可信模型因放弃未完成episode而显得更有用；(2)移除监控评分标准中的数值锚点可提升AUC达+0.049，且显著影响可实现的误报率范围；(3)CoT与行为差异因监控器而异，无法裁决CoT监控争议。4.9%的episode中代理声称读取了不存在的文件。",
+  "title": "AI is Now Smarter than Me",
+  "source": "Lobsters AI/ML",
+  "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+  "collected_at": "2026-12-01T12:37:39.324829+00:00",
+  "summary": "这是George Hotz（geohot）发表的一篇个人博客文章，标题为'AI is Now Smarter than Me'。文章以作者第一人称视角，反思当前AI系统在某些能力维度上已经超越作者本人的水平。作为DeepSeek等AI项目的参与者，作者从实践者角度探讨了AI智能的边界与人类认知的对比，可能涉及具体任务中AI表现优于人类的案例，以及对AI发展方向的思考。",
   "tags": [
-    "AI安全",
-    "代理监控",
-    "链式思维",
-    "漏洞复现",
-    "评估方法"
+    "AI能力评估",
+    "人机对比",
+    "个人反思",
+    "LLM"
   ],
-  "relevance_score": 0.82,
-  "category": "agent",
-  "key_insight": "对不可信AI代理的CoT监控效果高度依赖于评估工具的设计选择（如评分锚点和预算分配），而非监控方法本身的有效性。"
+  "relevance_score": 0.7,
+  "category": "llm",
+  "key_insight": "AI在特定认知任务上的表现已超越个体人类专家，标志着人机智能关系的重要转折点"
 }

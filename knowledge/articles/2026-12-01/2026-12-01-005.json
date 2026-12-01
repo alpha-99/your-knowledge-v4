@@ -1,18 +1,18 @@
 {
   "id": "2026-12-01-005",
-  "title": "AI is Now Smarter than Me",
-  "source": "Lobsters AI/ML",
-  "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
-  "collected_at": "2026-12-01T12:13:12.528020+00:00",
-  "summary": "本文由知名技术专家geohot（George Hotz）撰写，以个人视角探讨AI在特定领域已超越人类专家智能的现象。文章结合作者自身在工程、逆向工程和AI领域的深厚经验，反思当前大语言模型及AI系统在推理、代码生成、知识整合等方面展现出的能力已超出作者个人水平，引发对AI能力边界、人类专家角色定位以及人机协作模式的深层思考。",
+  "title": "CrowdGPT – A Collaboratively Trained AI",
+  "source": "Hacker News Best",
+  "url": "https://www.crowdgpt.net/",
+  "collected_at": "2026-12-01T12:37:39.324829+00:00",
+  "summary": "CrowdGPT 是一个协作训练的 AI 项目，核心理念是通过众包/社区协作的方式共同训练大语言模型。该项目探索了一种去中心化的 AI 训练范式，让多个参与者贡献数据、计算资源或反馈来共同优化模型。项目在 Hacker News 上获得 502 分、193 条评论的讨论，引发了关于 AI 训练民主化、数据隐私、模型质量与协作机制等方面的广泛讨论。",
   "tags": [
-    "AI能力评估",
-    "人机对比",
+    "协作训练",
     "大语言模型",
-    "技术反思",
-    "geohot"
+    "众包AI",
+    "去中心化",
+    "联邦学习"
   ],
   "relevance_score": 0.75,
   "category": "llm",
-  "key_insight": "当AI在特定任务上超越顶级人类专家时，人类的价值应从'执行者'转向'问题定义者与方向把控者'。"
+  "key_insight": "通过众包协作方式训练 AI 模型，探索了 AI 训练民主化和去中心化的可能性，挑战了传统由少数大型机构垄断模型训练的模式。"
 }

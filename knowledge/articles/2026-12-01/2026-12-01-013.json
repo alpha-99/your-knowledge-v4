@@ -1,18 +1,18 @@
 {
   "id": "2026-12-01-013",
-  "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-  "source": "OpenAI Blog",
-  "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-  "collected_at": "2026-12-01T12:13:12.528020+00:00",
-  "summary": "Smart Biz iT 利用 Dots 构建面向中小企业的网络安全教练与运营助手。Dots 可自动协调任务、跟踪客户跟进、识别潜在问题，帮助小团队在开发 SecuriNav 的同时持续服务客户。该项目体现了 AI Agent 在网络安全咨询、客户运营和内部流程自动化中的落地价值，可降低人工协调成本并提升响应效率。",
+  "title": "Beyond Group Size: The Spectral Geometry of Plackett-Luce Supervision",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2611.38105",
+  "collected_at": "2026-12-01T12:37:39.324829+00:00",
+  "summary": "本文研究LLM后训练中Plackett-Luce完整排序监督的信息几何。作者证明完整排序的Fisher信息具有精确图表示，由成对可区分性与列表式暴露组成；后者取决于其他候选如何影响该对共同存活时间。通用界将其联系到奖励差图，图连通性决定最弱相对分数方向。组大小与奖励范围不能确定该方向，实例显示曲率可差数千倍。",
   "tags": [
-    "AI Agent",
-    "中小企业",
-    "网络安全",
-    "自动化运营",
-    "客户案例"
+    "Plackett-Luce",
+    "信息几何",
+    "LLM后训练",
+    "排序学习",
+    "Fisher信息"
   ],
-  "relevance_score": 0.78,
-  "category": "agent",
-  "key_insight": "AI Agent 可作为中小企业的网络安全教练与运营协调中枢，在支持产品开发的同时提升客户服务效率。"
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "完整排序监督的信息量不仅取决于成对分数差异，还取决于候选在排序中共同存活的时间；奖励差图连通性可刻画最弱识别方向。"
 }

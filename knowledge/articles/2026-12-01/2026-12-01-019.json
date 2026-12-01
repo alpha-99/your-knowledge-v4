@@ -1,18 +1,18 @@
 {
   "id": "2026-12-01-019",
-  "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-  "source": "Hugging Face Blog",
-  "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-  "collected_at": "2026-12-01T12:13:12.528020+00:00",
-  "summary": "Granite Docling V2 是 IBM 推出的紧凑型视觉语言模型（VLM），专为端到端文档转换任务设计。该模型能够直接从文档图像或PDF中理解内容布局，并将其转换为结构化格式（如Markdown、JSON等），无需依赖传统的多阶段OCR+版面分析流水线。作为Granite系列的一部分，该模型强调轻量化部署和高效率，支持多种文档类型的解析，包括表格、公式、图表等复杂元素，适合企业级文档数字化场景。",
+  "title": "Migrating our Messages API to Rust - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91blh2eENvd0hsR25fTlhrSkktUlc3djUxb3NYdGo2dm1maGJfZlhvU3NhSS1rWk45WDczZnpiUzVrOEFWVVA1aDRfSXo3YkpfY0RuSzdESDVlU1FqN1VBV1N3Mm5ZdTQ?oc=5",
+  "collected_at": "2026-12-01T12:37:39.324829+00:00",
+  "summary": "Anthropic 将其 Messages API 的核心基础设施从原有语言迁移至 Rust 实现。此次迁移旨在提升 API 服务的性能、内存安全性和并发处理能力。Rust 的所有权系统和零成本抽象使 Anthropic 能够在高并发场景下减少运行时错误，同时保持与现有 API 的向后兼容。该迁移涉及请求处理、流式响应、认证等关键路径的重构，体现了 Anthropic 对基础设施可靠性和延迟优化的持续投入。",
   "tags": [
-    "视觉语言模型",
-    "文档解析",
-    "VLM",
-    "IBM Granite",
-    "文档数字化"
+    "Rust",
+    "API基础设施",
+    "性能优化",
+    "系统编程",
+    "Anthropic"
   ],
   "relevance_score": 0.75,
-  "category": "llm",
-  "key_insight": "通过端到端的视觉语言模型替代传统多阶段文档处理流水线，实现更简洁、更鲁棒的文档结构化转换。"
+  "category": "framework",
+  "key_insight": "Anthropic 选择 Rust 重写 Messages API 核心服务，反映了 AI 基础设施层对内存安全和极致性能的双重追求，Rust 正在成为高并发 AI 服务平台的首选系统语言。"
 }

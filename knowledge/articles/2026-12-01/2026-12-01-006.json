@@ -1,18 +1,18 @@
 {
   "id": "2026-12-01-006",
-  "title": "The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents",
-  "source": "Lobsters AI/ML",
-  "url": "https://arxiv.org/html/2605.10754",
-  "collected_at": "2026-12-01T12:13:12.528020+00:00",
-  "summary": "本文提出'Agent Cybernetics'（智能体控制论）作为基础智能体（Foundation Agents）缺失的科学学科。论文探讨智能体如何使用其他智能体（Agent Beings），将控制论原理应用于多智能体系统的交互与协作机制，旨在为基于基础模型构建的AI智能体提供系统性的理论框架，解决当前智能体研究中缺乏统一科学方法论的问题。",
+  "title": "A Visual Guide to Agent Harnesses",
+  "source": "Hacker News Best",
+  "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+  "collected_at": "2026-12-01T12:37:39.324829+00:00",
+  "summary": "本文通过可视化方式系统介绍了Agent Harness（智能体框架/脚手架）的概念与架构。Agent Harness是连接LLM与外部环境的编排层，负责管理工具调用、上下文维护、记忆系统、规划推理和执行循环等核心功能。文章以图表形式展示了不同Agent框架的设计模式，包括ReAct、Plan-and-Execute等范式，以及工具注册、状态管理、错误处理和输出验证等关键组件的工作机制，帮助开发者理解如何构建可靠的AI智能体系统。",
   "tags": [
-    "agent",
-    "cybernetics",
-    "multi-agent-system",
-    "foundation-model",
-    "theory"
+    "AI Agent",
+    "Agent Harness",
+    "LLM编排",
+    "工具调用",
+    "智能体架构"
   ],
-  "relevance_score": 0.75,
+  "relevance_score": 0.92,
   "category": "agent",
-  "key_insight": "智能体之间的交互与协作需要一门独立的控制论科学来系统研究，当前基础智能体领域缺乏这样的理论基石。"
+  "key_insight": "Agent Harness是LLM从'对话模型'进化为'自主智能体'的关键基础设施层，其设计质量直接决定了智能体的可靠性、可扩展性和任务完成率。"
 }

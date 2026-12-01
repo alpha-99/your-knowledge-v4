@@ -1,18 +1,17 @@
 {
   "id": "2026-12-01-011",
-  "title": "Netomi unlocks the agentic web for the enterprise",
-  "source": "OpenAI Blog",
-  "url": "https://openai.com/business/customer-stories/netomi-2026",
-  "collected_at": "2026-12-01T12:13:12.528020+00:00",
-  "summary": "Netomi 推出面向企业的 Agentic Digital Experience Studio，利用 OpenAI 前沿模型构建可自主理解用户意图、检索品牌内容并动态调整页面的智能体系统。它把网站从静态信息展示转为按客户探索路径实时生成的个性化数字体验，支持企业通过统一平台编排品牌内容、交互逻辑与转化目标，实现规模化个性化营销与客户服务。",
+  "title": "TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2611.38066",
+  "collected_at": "2026-12-01T12:37:39.324829+00:00",
+  "summary": "TextCanvasBench提出包含1600个样本的复杂长文本图像生成基准，覆盖8个领域、38个子类，文本长度从短标签到超过1000字符。基准标注文本块及其角色，并从字形质量、文本内容正确性、布局风格、提示-图像语义对齐四个维度评估，兼顾图像级与文本块/区域级属性。在9个先进文生图模型上的实验表明，该基准能覆盖更真实场景，区分其他基准中得分相近的模型，且排名更贴近人类判断。",
   "tags": [
-    "企业级Agent",
-    "个性化数字体验",
-    "OpenAI前沿模型",
-    "智能体编排",
-    "动态网页"
+    "图像生成",
+    "基准评测",
+    "长文本渲染",
+    "布局理解"
   ],
   "relevance_score": 0.85,
-  "category": "agent",
-  "key_insight": "企业可将品牌数字资产转化为可被智能体实时编排的个性化体验，而非仅静态页面。"
+  "category": "benchmark",
+  "key_insight": "现有文生图评测偏重短文本和OCR聚合指标，难以反映真实复杂版式；块级多维评测能更准确区分模型能力。"
 }

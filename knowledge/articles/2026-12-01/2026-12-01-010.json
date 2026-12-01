@@ -1,18 +1,18 @@
 {
   "id": "2026-12-01-010",
-  "title": "StateForge: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents via State-Change Supervision",
-  "source": "arXiv cs.AI",
-  "url": "https://arxiv.org/abs/2611.38108",
-  "collected_at": "2026-12-01T12:13:12.528020+00:00",
-  "summary": "StateForge提出基于状态变化监督的长程工具智能体数据合成框架。它构建可执行环境、显式状态空间和状态查询/变换工具，通过依赖引导的工具工作流生成可达状态目标，并用于任务合成与一致性校验。框架统一SFT与RL：三种轨迹模式保持目标一致，利用精确状态匹配过滤训练轨迹，并设计奖励以鼓励必要状态变化、惩罚意外修改。最终生成544个环境和1697个任务，4B模型在工具使用基准上取得领先表现。",
+  "title": "The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents",
+  "source": "Lobsters AI/ML",
+  "url": "https://arxiv.org/html/2605.10754",
+  "collected_at": "2026-12-01T12:37:39.324829+00:00",
+  "summary": "本文提出'Agent Cybernetics'（智能体控制论）作为基础智能体领域缺失的科学框架。论文探讨了AI智能体如何使用其他智能体（Agent Beings），主张需要一套系统化的理论来研究智能体之间的交互模式、控制关系和反馈机制。该框架旨在为多智能体系统的协作、嵌套调用和自主决策提供理论基础，填补当前AI智能体研究中缺乏统一控制论视角的空白。",
   "tags": [
-    "Agent",
-    "数据合成",
-    "强化学习",
-    "工具调用",
-    "状态监督"
+    "agent",
+    "cybernetics",
+    "multi-agent",
+    "foundation-model",
+    "theory"
   ],
-  "relevance_score": 0.92,
+  "relevance_score": 0.85,
   "category": "agent",
-  "key_insight": "用可达状态变化作为任务、轨迹过滤和奖励的共同目标，解决工具调用成功不等于任务完成的问题。"
+  "key_insight": "智能体之间的交互需要一套独立的控制论科学来系统化研究，而非仅依赖工程实践。"
 }

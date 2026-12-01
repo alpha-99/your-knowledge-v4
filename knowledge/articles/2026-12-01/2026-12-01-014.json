@@ -1,17 +1,19 @@
 {
   "id": "2026-12-01-014",
-  "title": "Finding and fixing an 18-year-old vulnerability in server firmware - Anthropic",
-  "source": "Anthropic News (Google News RSS)",
-  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SR29fMi11UzZFdUpsMW9VNFBlNnQ0MUpEMUNYZzhWSlFjN0ViTVAyeEVjbHFhV005QjM0VzNvTTNNMGkwYzNwc0M0c2d1UmNCdG5zRFVFUWVUZDE1U1piNUpyWWllUjlPWTd1UVp1VXp3QQ?oc=5",
-  "collected_at": "2026-12-01T12:13:12.528020+00:00",
-  "summary": "Anthropic 披露团队在服务器固件中发现并修复一个存在约 18 年的安全缺陷。文章围绕固件代码审计、漏洞定位、影响评估与补丁修复展开，说明长期未更新的底层固件可能隐藏高风险问题；该案例也体现 AI 或自动化审计在复杂遗留代码中发现隐蔽漏洞的价值。",
+  "title": "Weaving 3D Physics and Property Models on a Self-Improving Molecular Loom",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2611.38107",
+  "collected_at": "2026-12-01T12:37:39.324829+00:00",
+  "summary": "Loom 提出可组合的3D分子生成与性质预测框架，将属性预测器、可热插拔原子间势和三维生成器接入物理约束的递归自改进闭环。通过统一资产协议、适用域与应变门控、异方差高斯过程区分生成器分散与认知不确定性，并将盲区交给量子校准；结合尺度解耦拓扑策略优化与零位移价键约束，抑制奖励作弊、电荷伪影和跨尺度梯度干扰。在OE62等基准中显著提升校准、命中率和量子验证收益。",
   "tags": [
-    "安全研究",
-    "固件漏洞",
-    "AI辅助审计",
-    "漏洞修复"
+    "3D分子生成",
+    "原子间势",
+    "递归自改进",
+    "不确定性量化",
+    "强化学习",
+    "量子化学校准"
   ],
-  "relevance_score": 0.78,
-  "category": "security",
-  "key_insight": "AI 辅助安全审计可帮助发现并修复长期潜伏在遗留固件中的高危漏洞。"
+  "relevance_score": 0.86,
+  "category": "framework",
+  "key_insight": "把不可重训的预测器、力场和生成器通过适用域门控与不确定性路由组合成可自改进闭环，是提升分子发现可靠性的关键。"
 }

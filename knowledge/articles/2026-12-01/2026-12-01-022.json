@@ -1,17 +1,18 @@
 {
   "id": "2026-12-01-022",
-  "title": "How to build a knowledge factory for AI agents",
-  "source": "LangChain Blog",
-  "url": "https://www.langchain.com/blog/knowledge-factory",
-  "collected_at": "2026-12-01T12:13:12.528020+00:00",
-  "summary": "LangChain 提出“知识工厂”模式，用于持续维护 AI Agent 的企业知识。业务 Agent 在执行任务时发现知识缺失、过期或冲突，会主动标记问题；后台 Curator Agent 根据标记、来源与评估结果自动检索、生成、更新和校验知识条目，形成闭环。该方案将知识维护从人工离线流程转为可观测、可审计的自动化流水线，提升 Agent 回答准确性与长期可用性。",
+  "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/allenai/olmicro",
+  "collected_at": "2026-12-01T12:37:39.324829+00:00",
+  "summary": "Olmicro是由Allen Institute for AI（AI2）开源发布的一系列小型高效混合架构语言模型。该系列模型专注于在有限计算资源下实现高性能，采用混合架构设计（结合不同模型组件的优势），能够在消费级硬件上高效运行。Olmicro强调开放透明开发流程，提供多种规模的模型选择，旨在为资源受限场景提供实用的语言模型解决方案，同时保持与更大模型相当的推理能力。",
   "tags": [
-    "AI Agent",
-    "知识管理",
-    "LangChain",
-    "自动化运维"
+    "小语言模型",
+    "混合架构",
+    "高效推理",
+    "开源模型",
+    "AI2"
   ],
-  "relevance_score": 0.85,
-  "category": "agent",
-  "key_insight": "让 Agent 自己发现知识缺口，并由后台 Curator Agent 自动修复，形成持续学习闭环。"
+  "relevance_score": 0.75,
+  "category": "llm",
+  "key_insight": "通过混合架构设计，小型语言模型可以在保持高效推理的同时实现接近大模型的实用性能，为边缘部署和资源受限场景提供可行方案。"
 }

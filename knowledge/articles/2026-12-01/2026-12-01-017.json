@@ -1,18 +1,17 @@
 {
   "id": "2026-12-01-017",
-  "title": "State of Open Source on Hugging Face: Fall 2026",
-  "source": "Hugging Face Blog",
-  "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-  "collected_at": "2026-12-01T12:13:12.528020+00:00",
-  "summary": "Hugging Face发布的2026年秋季开源生态报告，分析了平台上开源AI模型、数据集和工具的发展趋势。报告涵盖开源大语言模型（LLM）的演进、多模态模型增长、社区贡献活跃度、模型许可证分布变化以及开源与闭源模型之间的竞争格局。作为行业风向标，该报告反映了开源AI社区在模型规模、推理效率和部署工具链方面的最新进展。",
+  "title": "People must remain in control of the future",
+  "source": "OpenAI Blog",
+  "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+  "collected_at": "2026-12-01T12:37:39.324829+00:00",
+  "summary": "OpenAI提出建立共享AI安全标准的起点，强调随着AI能力增强，必须保持人类对系统行为、部署决策和后果的控制。文章关注模型评估、风险分级、部署治理、透明度与问责机制，主张通过行业共同规范降低失控风险，使AI发展在可监督、可审计、可纠正的框架下推进。",
   "tags": [
-    "开源生态",
-    "Hugging Face",
-    "AI趋势报告",
-    "开源模型",
-    "社区分析"
+    "AI安全",
+    "治理规范",
+    "人类控制",
+    "模型评估"
   ],
-  "relevance_score": 0.75,
-  "category": "framework",
-  "key_insight": "开源AI生态正从单纯的模型开源向工具链、推理优化和部署基础设施的全面开源演进，开源与闭源模型的边界日益模糊。"
+  "relevance_score": 0.86,
+  "category": "safety",
+  "key_insight": "AI能力越强，越需要可审计的评估、部署治理和人类问责机制来确保控制。"
 }

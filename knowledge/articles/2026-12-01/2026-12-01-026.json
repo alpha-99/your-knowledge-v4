@@ -1,17 +1,18 @@
 {
   "id": "2026-12-01-026",
-  "title": "The College Board says SAT test taker data was breached with help from AI",
-  "source": "The Verge (AI)",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-  "collected_at": "2026-12-01T12:13:12.528020+00:00",
-  "summary": "College Board 报告 SAT/AP 相关数据泄露，学生和从业者的姓名、邮箱等信息被暴露。官方称攻击者可能使用“复杂 AI 工具”访问系统，推测 AI 被用于自动化侦察、钓鱼或凭证窃取。事件显示 AI 正降低攻击门槛，使身份验证和数据保护面临更大压力，需加强多因素认证、异常登录监控与 AI 安全意识。",
+  "title": "How to build a knowledge factory for AI agents",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/knowledge-factory",
+  "collected_at": "2026-12-01T12:37:39.324829+00:00",
+  "summary": "LangChain 提出“知识工厂”模式，用于持续维护 AI Agent 的企业知识。Agent 在执行任务时主动标记缺失、过期或不可靠的知识，随后由专门的 curator agent 在后台进行检索、验证、整理和更新，形成闭环知识治理机制。该方案强调知识可追溯、权限控制与人工审核，使 Agent 能基于最新、可信的公司知识持续改进，而非依赖一次性静态知识库。",
   "tags": [
-    "AI安全",
-    "数据泄露",
-    "身份认证",
-    "SAT"
+    "AI Agent",
+    "知识治理",
+    "LangChain",
+    "RAG",
+    "持续学习"
   ],
-  "relevance_score": 0.78,
-  "category": "ai_security",
-  "key_insight": "AI 工具可自动化侦察与社会工程攻击，使凭证泄露迅速演变为大规模数据泄露。"
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "通过“Agent 发现问题 + Curator Agent 修复知识”的闭环，将企业知识维护从静态 RAG 升级为持续治理系统。"
 }
