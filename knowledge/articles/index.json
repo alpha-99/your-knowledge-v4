@@ -4191,5 +4191,194 @@
     "category": "tool",
     "relevance_score": 0.8,
     "path": "knowledge/articles/2026-11-30/2026-11-30-023.json"
+  },
+  {
+    "id": "2026-12-01-000",
+    "title": "NousResearch/hermes-agent",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-01/2026-12-01-000.json"
+  },
+  {
+    "id": "2026-12-01-001",
+    "title": "firecrawl/firecrawl",
+    "category": "tool",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-01/2026-12-01-001.json"
+  },
+  {
+    "id": "2026-12-01-002",
+    "title": "langgenius/dify",
+    "category": "framework",
+    "relevance_score": 0.95,
+    "path": "knowledge/articles/2026-12-01/2026-12-01-002.json"
+  },
+  {
+    "id": "2026-12-01-003",
+    "title": "langchain-ai/langchain",
+    "category": "framework",
+    "relevance_score": 0.95,
+    "path": "knowledge/articles/2026-12-01/2026-12-01-003.json"
+  },
+  {
+    "id": "2026-12-01-004",
+    "title": "Shubhamsaboo/awesome-llm-apps",
+    "category": "agent",
+    "relevance_score": 0.95,
+    "path": "knowledge/articles/2026-12-01/2026-12-01-004.json"
+  },
+  {
+    "id": "2026-12-01-005",
+    "title": "AI is Now Smarter than Me",
+    "category": "llm",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-01/2026-12-01-005.json"
+  },
+  {
+    "id": "2026-12-01-006",
+    "title": "The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents",
+    "category": "agent",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-01/2026-12-01-006.json"
+  },
+  {
+    "id": "2026-12-01-007",
+    "title": "TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation",
+    "category": "benchmark",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-01/2026-12-01-007.json"
+  },
+  {
+    "id": "2026-12-01-008",
+    "title": "Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks",
+    "category": "agent",
+    "relevance_score": 0.82,
+    "path": "knowledge/articles/2026-12-01/2026-12-01-008.json"
+  },
+  {
+    "id": "2026-12-01-009",
+    "title": "Weaving 3D Physics and Property Models on a Self-Improving Molecular Loom",
+    "category": "framework",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-01/2026-12-01-009.json"
+  },
+  {
+    "id": "2026-12-01-010",
+    "title": "StateForge: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents via State-Change Supervision",
+    "category": "agent",
+    "relevance_score": 0.92,
+    "path": "knowledge/articles/2026-12-01/2026-12-01-010.json"
+  },
+  {
+    "id": "2026-12-01-011",
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-01/2026-12-01-011.json"
+  },
+  {
+    "id": "2026-12-01-012",
+    "title": "People must remain in control of the future",
+    "category": "safety",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-01/2026-12-01-012.json"
+  },
+  {
+    "id": "2026-12-01-013",
+    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "category": "agent",
+    "relevance_score": 0.78,
+    "path": "knowledge/articles/2026-12-01/2026-12-01-013.json"
+  },
+  {
+    "id": "2026-12-01-014",
+    "title": "Finding and fixing an 18-year-old vulnerability in server firmware - Anthropic",
+    "category": "security",
+    "relevance_score": 0.78,
+    "path": "knowledge/articles/2026-12-01/2026-12-01-014.json"
+  },
+  {
+    "id": "2026-12-01-015",
+    "title": "Migrating our Messages API to Rust - Anthropic",
+    "category": "framework",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-01/2026-12-01-015.json"
+  },
+  {
+    "id": "2026-12-01-016",
+    "title": "Working with AI - Anthropic",
+    "category": "llm",
+    "relevance_score": 0.72,
+    "path": "knowledge/articles/2026-12-01/2026-12-01-016.json"
+  },
+  {
+    "id": "2026-12-01-017",
+    "title": "State of Open Source on Hugging Face: Fall 2026",
+    "category": "framework",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-01/2026-12-01-017.json"
+  },
+  {
+    "id": "2026-12-01-018",
+    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-01/2026-12-01-018.json"
+  },
+  {
+    "id": "2026-12-01-019",
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "category": "llm",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-01/2026-12-01-019.json"
+  },
+  {
+    "id": "2026-12-01-020",
+    "title": "The Agent Lake",
+    "category": "agent",
+    "relevance_score": 0.86,
+    "path": "knowledge/articles/2026-12-01/2026-12-01-020.json"
+  },
+  {
+    "id": "2026-12-01-021",
+    "title": "How We Achieved ISO 42001 with LangSmith",
+    "category": "framework",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-01/2026-12-01-021.json"
+  },
+  {
+    "id": "2026-12-01-022",
+    "title": "How to build a knowledge factory for AI agents",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-01/2026-12-01-022.json"
+  },
+  {
+    "id": "2026-12-01-023",
+    "title": "How agents are reshaping software engineering",
+    "category": "agent",
+    "relevance_score": 0.86,
+    "path": "knowledge/articles/2026-12-01/2026-12-01-023.json"
+  },
+  {
+    "id": "2026-12-01-024",
+    "title": "How Gemini is changing the game for Golden State's organization and fans.",
+    "category": "llm",
+    "relevance_score": 0.72,
+    "path": "knowledge/articles/2026-12-01/2026-12-01-024.json"
+  },
+  {
+    "id": "2026-12-01-025",
+    "title": "Anthropic says its AI hasn’t broken current encryption standards",
+    "category": "safety",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-01/2026-12-01-025.json"
+  },
+  {
+    "id": "2026-12-01-026",
+    "title": "The College Board says SAT test taker data was breached with help from AI",
+    "category": "ai_security",
+    "relevance_score": 0.78,
+    "path": "knowledge/articles/2026-12-01/2026-12-01-026.json"
   }
 ]

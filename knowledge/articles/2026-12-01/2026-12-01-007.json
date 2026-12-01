@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-01-007",
+  "title": "TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2611.38066",
+  "collected_at": "2026-12-01T12:13:12.528020+00:00",
+  "summary": "TextCanvasBench提出1600个规范引导样本，覆盖8个领域、38个子类真实富文本视觉，文本长度从短标签到1000+字符，并标注文本块角色。评估字形质量、文本正确性、布局风格与提示-图像语义对齐，兼顾图像级及块/区域级位置、方向、阅读顺序、排版和事实关联。在9个SOTA T2I模型上显示其能区分其他基准得分相近的模型，排名更贴近人类判断。",
+  "tags": [
+    "文本图像生成",
+    "基准评测",
+    "多区域布局",
+    "OCR评估"
+  ],
+  "relevance_score": 0.85,
+  "category": "benchmark",
+  "key_insight": "富文本图像生成需要块级和区域级评测，才能有效区分模型在长文本、多区域布局和语义对齐上的真实能力。"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-01-015",
+  "title": "Migrating our Messages API to Rust - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91blh2eENvd0hsR25fTlhrSkktUlc3djUxb3NYdGo2dm1maGJfZlhvU3NhSS1rWk45WDczZnpiUzVrOEFWVVA1aDRfSXo3YkpfY0RuSzdESDVlU1FqN1VBV1N3Mm5ZdTQ?oc=5",
+  "collected_at": "2026-12-01T12:13:12.528020+00:00",
+  "summary": "Anthropic 工程团队将其核心 Messages API 从原有语言迁移至 Rust 实现。这一迁移旨在提升 API 的性能、内存安全性和系统可靠性。Messages API 是开发者与 Claude 模型交互的核心接口，承载高并发请求处理。选择 Rust 反映了 Anthropic 对基础设施层稳定性和效率的重视，利用 Rust 的所有权系统和零成本抽象来消除运行时错误，同时保持高性能的并发处理能力。",
+  "tags": [
+    "Rust",
+    "API基础设施",
+    "系统迁移",
+    "Anthropic",
+    "工程实践"
+  ],
+  "relevance_score": 0.75,
+  "category": "framework",
+  "key_insight": "Anthropic 将核心 API 迁移至 Rust，体现了 AI 基础设施从快速迭代向高可靠性、高性能系统架构演进的趋势。"
+}

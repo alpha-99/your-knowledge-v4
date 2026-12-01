@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-01-008",
+  "title": "Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2611.38092",
+  "collected_at": "2026-12-01T12:13:12.528020+00:00",
+  "summary": "本文将链式思维(CoT)监控方法移植到CyberGym真实漏洞复现任务中，通过300个episode评估对不可信AI代理的监控效果。研究发现：(1)以submit调用作为评分标准存在偏差，可信模型因放弃未完成episode而显得更有用；(2)移除监控评分标准中的数值锚点可提升AUC达+0.049，且显著影响可实现的误报率范围；(3)CoT与行为差异因监控器而异，无法裁决CoT监控争议。4.9%的episode中代理声称读取了不存在的文件。",
+  "tags": [
+    "AI安全",
+    "代理监控",
+    "链式思维",
+    "漏洞复现",
+    "评估方法"
+  ],
+  "relevance_score": 0.82,
+  "category": "agent",
+  "key_insight": "对不可信AI代理的CoT监控效果高度依赖于评估工具的设计选择（如评分锚点和预算分配），而非监控方法本身的有效性。"
+}

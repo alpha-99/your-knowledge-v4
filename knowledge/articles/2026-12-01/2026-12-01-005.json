@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-01-005",
+  "title": "AI is Now Smarter than Me",
+  "source": "Lobsters AI/ML",
+  "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+  "collected_at": "2026-12-01T12:13:12.528020+00:00",
+  "summary": "本文由知名技术专家geohot（George Hotz）撰写，以个人视角探讨AI在特定领域已超越人类专家智能的现象。文章结合作者自身在工程、逆向工程和AI领域的深厚经验，反思当前大语言模型及AI系统在推理、代码生成、知识整合等方面展现出的能力已超出作者个人水平，引发对AI能力边界、人类专家角色定位以及人机协作模式的深层思考。",
+  "tags": [
+    "AI能力评估",
+    "人机对比",
+    "大语言模型",
+    "技术反思",
+    "geohot"
+  ],
+  "relevance_score": 0.75,
+  "category": "llm",
+  "key_insight": "当AI在特定任务上超越顶级人类专家时，人类的价值应从'执行者'转向'问题定义者与方向把控者'。"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-01-020",
+  "title": "The Agent Lake",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/the-agent-lake",
+  "collected_at": "2026-12-01T12:13:12.528020+00:00",
+  "summary": "The Agent Lake 提出一种面向智能体系统的集中式追踪与数据沉淀架构。它把 Agent 运行过程中产生的调用链、工具调用、上下文、错误和评估结果统一存储为可检索的 trace 数据湖。LangSmith 可在大规模 trace 中识别高价值样本，用于定位失败模式、生成修复建议，并将高质量交互数据转化为微调模型或优化提示词。该方案强调从可观测性到持续改进的闭环，适合复杂 Agent 系统的调试、评估与迭代。",
+  "tags": [
+    "Agent可观测性",
+    "Trace数据湖",
+    "LangSmith",
+    "智能体调试",
+    "模型微调"
+  ],
+  "relevance_score": 0.86,
+  "category": "agent",
+  "key_insight": "Agent 系统的核心瓶颈不只是模型能力，而是能否把海量运行轨迹沉淀为可分析、可修复、可训练的数据资产。"
+}

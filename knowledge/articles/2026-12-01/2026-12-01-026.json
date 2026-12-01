@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-01-026",
+  "title": "The College Board says SAT test taker data was breached with help from AI",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+  "collected_at": "2026-12-01T12:13:12.528020+00:00",
+  "summary": "College Board 报告 SAT/AP 相关数据泄露，学生和从业者的姓名、邮箱等信息被暴露。官方称攻击者可能使用“复杂 AI 工具”访问系统，推测 AI 被用于自动化侦察、钓鱼或凭证窃取。事件显示 AI 正降低攻击门槛，使身份验证和数据保护面临更大压力，需加强多因素认证、异常登录监控与 AI 安全意识。",
+  "tags": [
+    "AI安全",
+    "数据泄露",
+    "身份认证",
+    "SAT"
+  ],
+  "relevance_score": 0.78,
+  "category": "ai_security",
+  "key_insight": "AI 工具可自动化侦察与社会工程攻击，使凭证泄露迅速演变为大规模数据泄露。"
+}

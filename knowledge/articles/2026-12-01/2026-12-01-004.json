@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-01-004",
+  "title": "Shubhamsaboo/awesome-llm-apps",
+  "source": "github",
+  "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+  "collected_at": "2026-12-01T12:13:12.522145+00:00",
+  "summary": "这是一个开源的LLM应用集合仓库，包含100+个基于大语言模型的AI智能体（AI Agents）、智能体技能（Agent Skills）和RAG（检索增强生成）应用。项目涵盖多种实用场景，如文档问答、数据分析、代码生成、多智能体协作等，为开发者提供了丰富的参考实现和学习资源。所有应用均免费开源，支持快速部署和二次开发，是LLM应用开发领域的重要参考库。",
+  "tags": [
+    "LLM",
+    "AI Agent",
+    "RAG",
+    "开源应用",
+    "多智能体"
+  ],
+  "relevance_score": 0.95,
+  "category": "agent",
+  "key_insight": "该仓库是LLM应用开发领域最全面的开源实践参考库之一，系统性地展示了AI智能体、技能编排和RAG架构的多种落地模式。"
+}

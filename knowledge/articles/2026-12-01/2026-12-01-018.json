@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-01-018",
+  "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/allenai/olmicro",
+  "collected_at": "2026-12-01T12:13:12.528020+00:00",
+  "summary": "Olmicro 是 AllenAI 开源的小型高效混合模型系列，结合 Mamba/状态空间模型与 Transformer 注意力，主打低成本训练与推理。项目公开模型权重、训练代码、数据配方和实验记录，强调可复现与可审计。其 1B/3B 级模型支持长上下文，在保持小模型效率的同时提升序列建模能力。",
+  "tags": [
+    "混合架构",
+    "小模型",
+    "开源模型",
+    "Mamba",
+    "长上下文"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "混合 Mamba 与 Transformer 可在小模型规模兼顾效率与长上下文能力，并以全开放训练提升可复现性。"
+}

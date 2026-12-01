@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-01-014",
+  "title": "Finding and fixing an 18-year-old vulnerability in server firmware - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SR29fMi11UzZFdUpsMW9VNFBlNnQ0MUpEMUNYZzhWSlFjN0ViTVAyeEVjbHFhV005QjM0VzNvTTNNMGkwYzNwc0M0c2d1UmNCdG5zRFVFUWVUZDE1U1piNUpyWWllUjlPWTd1UVp1VXp3QQ?oc=5",
+  "collected_at": "2026-12-01T12:13:12.528020+00:00",
+  "summary": "Anthropic 披露团队在服务器固件中发现并修复一个存在约 18 年的安全缺陷。文章围绕固件代码审计、漏洞定位、影响评估与补丁修复展开，说明长期未更新的底层固件可能隐藏高风险问题；该案例也体现 AI 或自动化审计在复杂遗留代码中发现隐蔽漏洞的价值。",
+  "tags": [
+    "安全研究",
+    "固件漏洞",
+    "AI辅助审计",
+    "漏洞修复"
+  ],
+  "relevance_score": 0.78,
+  "category": "security",
+  "key_insight": "AI 辅助安全审计可帮助发现并修复长期潜伏在遗留固件中的高危漏洞。"
+}

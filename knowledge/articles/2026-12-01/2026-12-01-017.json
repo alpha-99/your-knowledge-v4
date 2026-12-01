@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-01-017",
+  "title": "State of Open Source on Hugging Face: Fall 2026",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+  "collected_at": "2026-12-01T12:13:12.528020+00:00",
+  "summary": "Hugging Face发布的2026年秋季开源生态报告，分析了平台上开源AI模型、数据集和工具的发展趋势。报告涵盖开源大语言模型（LLM）的演进、多模态模型增长、社区贡献活跃度、模型许可证分布变化以及开源与闭源模型之间的竞争格局。作为行业风向标，该报告反映了开源AI社区在模型规模、推理效率和部署工具链方面的最新进展。",
+  "tags": [
+    "开源生态",
+    "Hugging Face",
+    "AI趋势报告",
+    "开源模型",
+    "社区分析"
+  ],
+  "relevance_score": 0.75,
+  "category": "framework",
+  "key_insight": "开源AI生态正从单纯的模型开源向工具链、推理优化和部署基础设施的全面开源演进，开源与闭源模型的边界日益模糊。"
+}

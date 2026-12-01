@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-01-010",
+  "title": "StateForge: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents via State-Change Supervision",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2611.38108",
+  "collected_at": "2026-12-01T12:13:12.528020+00:00",
+  "summary": "StateForge提出基于状态变化监督的长程工具智能体数据合成框架。它构建可执行环境、显式状态空间和状态查询/变换工具，通过依赖引导的工具工作流生成可达状态目标，并用于任务合成与一致性校验。框架统一SFT与RL：三种轨迹模式保持目标一致，利用精确状态匹配过滤训练轨迹，并设计奖励以鼓励必要状态变化、惩罚意外修改。最终生成544个环境和1697个任务，4B模型在工具使用基准上取得领先表现。",
+  "tags": [
+    "Agent",
+    "数据合成",
+    "强化学习",
+    "工具调用",
+    "状态监督"
+  ],
+  "relevance_score": 0.92,
+  "category": "agent",
+  "key_insight": "用可达状态变化作为任务、轨迹过滤和奖励的共同目标，解决工具调用成功不等于任务完成的问题。"
+}
