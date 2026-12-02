@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-02-015",
+  "title": "Finding and fixing an 18-year-old vulnerability in server firmware - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SR29fMi11UzZFdUpsMW9VNFBlNnQ0MUpEMUNYZzhWSlFjN0ViTVAyeEVjbHFhV005QjM0VzNvTTNNMGkwYzNwc0M0c2d1UmNCdG5zRFVFUWVUZDE1U1piNUpyWWllUjlPWTd1UVp1VXp3QQ?oc=5",
+  "collected_at": "2026-12-02T18:48:59.733256+00:00",
+  "summary": "Anthropic 发现并修复了一个存在 18 年之久的服务器固件漏洞。该漏洞位于固件更新机制中，可能允许攻击者获得持久化、难以检测的访问权限。文章详述了漏洞的发现过程、潜在影响及修复策略，强调固件安全长期被忽视，需要持续监控和主动审计。",
+  "tags": [
+    "固件安全",
+    "漏洞修复",
+    "服务器安全"
+  ],
+  "relevance_score": 0.7,
+  "category": "security",
+  "key_insight": "18 年固件漏洞揭示供应链安全长期风险，需主动固件审计。"
+}

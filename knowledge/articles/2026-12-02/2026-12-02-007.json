@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-02-007",
+  "title": "Awareness-Enabled Physics for Missing-Mechanism Discovery in Battery Ageing Dynamics",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.00004",
+  "collected_at": "2026-12-02T18:48:59.733256+00:00",
+  "summary": "提出A2PN（感知使能关联物理网络），用于电池老化动力学中缺失机制的自主发现。模型通过节点级感知（Awareness）检测模型失配，在循环级时间尺度上驱动候选机制竞争，并整合跨电池记忆。无需预设退化源演化，仅用前100个周期初始化，即可在47个验证电池上预测后续SoH轨迹，平均误差0.016，并在边缘平台实现在线运行。",
+  "tags": [
+    "物理信息学习",
+    "电池老化",
+    "自适应模型",
+    "机制发现",
+    "边缘计算"
+  ],
+  "relevance_score": 0.75,
+  "category": "framework",
+  "key_insight": "通过引入感知状态使物理模型能感知自身结构不足，自主演化缺失机制，实现跨电池泛化。"
+}

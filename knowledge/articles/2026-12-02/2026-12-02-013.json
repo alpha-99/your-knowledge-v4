@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-02-013",
+  "title": "OpenAI and AWS expand partnership at re:Invent",
+  "source": "OpenAI Blog",
+  "url": "https://openai.com/index/openai-aws-reinvent-2026",
+  "collected_at": "2026-12-02T18:48:59.733256+00:00",
+  "summary": "OpenAI与AWS在re:Invent大会上宣布扩大合作伙伴关系，旨在帮助企业强化网络防御并推动AI从实验走向生产。合作将结合OpenAI的先进模型与AWS的云基础设施，为企业提供安全、可扩展的AI解决方案，重点覆盖威胁检测、自动化响应和合规性管理。此举反映了AI厂商与云服务商深度绑定，加速企业级AI落地。",
+  "tags": [
+    "OpenAI",
+    "AWS",
+    "网络安全",
+    "企业AI",
+    "云服务"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "OpenAI与AWS的深度合作表明，AI模型与云基础设施的整合正成为企业安全与生产级AI部署的关键路径。"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-02-008",
+  "title": "When Road IDs Do Not Transfer: Road-Set-Adaptive Trajectory Recovery Across Cities",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.00012",
+  "collected_at": "2026-12-02T18:48:59.733256+00:00",
+  "summary": "Roamer是一个道路集自适应框架，用于跨城市道路级轨迹恢复。它通过无ID的道路评分机制编码道路属性、几何和连通性，避免依赖城市特定道路ID。利用行程条件道路表增强道路表示，并通过方向性间隙到地图检索模块获取道路证据，最后用LoRA适配的预训练语言模型联合恢复缺失道路和移动比率。实验表明，跨城市恢复准确率提升18.75%-44.64%，MAE降低23.73%-51.83%，优于最强基线。",
+  "tags": [
+    "轨迹恢复",
+    "跨城市",
+    "LoRA"
+  ],
+  "relevance_score": 0.8,
+  "category": "llm",
+  "key_insight": "通过无ID道路编码和LLM增强，实现无需城市特定输出层的跨城市道路级轨迹恢复。"
+}

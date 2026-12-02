@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-02-017",
+  "title": "Working with AI - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QQWdUV21Fa2dHR25yU2RLd3Exd0ZQc3RERzMyZFBtWWhxS0NQZjlWR21rWXZqa3FYbmRlZEhPRGhXb19XR3UtTWd3YTdDR3JwM05VTzZoaW82UDdGQWNF?oc=5",
+  "collected_at": "2026-12-02T18:48:59.733256+00:00",
+  "summary": "Anthropic 发布《Working with AI》报告，探讨人类与 AI 协作的新范式。文章聚焦于如何设计工作流程以最大化 AI 辅助效率，涵盖提示工程、任务分解、人机交互边界等关键议题。报告强调，AI 不应仅被视为工具，而应作为协作伙伴，通过明确目标、迭代反馈和上下文管理来提升产出质量。同时，文章分析了不同角色（如开发者、分析师）与 AI 协作的最佳实践，并指出未来组织需重新定义岗位技能与责任分配。",
+  "tags": [
+    "人机协作",
+    "工作流程",
+    "Anthropic"
+  ],
+  "relevance_score": 0.75,
+  "category": "llm",
+  "key_insight": "AI 协作的核心在于将 AI 视为伙伴而非工具，通过结构化交互流程释放其潜力。"
+}

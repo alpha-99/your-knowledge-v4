@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-02-021",
+  "title": "Fine-tuning an open model on our docs agent's traces",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces",
+  "collected_at": "2026-12-02T18:48:59.733256+00:00",
+  "summary": "LangChain 利用其文档代理的生产追踪数据，对开源模型 GLM 5.3 Flash 进行微调。在基准测试中，微调后的模型性能几乎与 GPT-6.1 Sol 相当，但成本降低了 83%，并已正式投入生产。这一实践表明，通过真实代理交互数据微调开源模型，可以以极低成本获得接近顶级闭源模型的效果，为构建高效、经济的 AI 代理提供了可行路径。",
+  "tags": [
+    "微调",
+    "开源模型",
+    "成本优化",
+    "代理追踪",
+    "生产部署"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "利用生产环境代理追踪数据微调开源模型，能以显著更低的成本获得接近闭源模型的性能。"
+}

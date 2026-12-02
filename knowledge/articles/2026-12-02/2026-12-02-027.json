@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-02-027",
+  "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+  "collected_at": "2026-12-02T18:48:59.733256+00:00",
+  "summary": "Meta宣布扩大AI标签要求，将照片级逼真图像纳入标注范围，并禁止未标注的AI生成内容进入Instagram和Facebook的推荐流。此举旨在减少用户无意中看到未经明确标识的AI伪造内容，提升内容透明度。新规将影响平台推荐算法，要求创作者主动披露AI生成或编辑的逼真图像，否则内容将无法获得推荐曝光。",
+  "tags": [
+    "AI内容标注",
+    "社交媒体治理",
+    "内容推荐算法"
+  ],
+  "relevance_score": 0.75,
+  "category": "tool",
+  "key_insight": "平台通过限制未标注AI内容的推荐曝光，将AI内容治理从事后审核前置到内容分发环节，以算法手段倒逼创作者主动标注。"
+}

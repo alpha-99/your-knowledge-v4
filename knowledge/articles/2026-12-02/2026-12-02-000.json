@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-02-000",
+  "title": "NousResearch/hermes-agent",
+  "source": "github",
+  "url": "https://github.com/NousResearch/hermes-agent",
+  "collected_at": "2026-12-02T18:48:59.725928+00:00",
+  "summary": "Hermes Agent 是 NousResearch 推出的自适应智能体框架，强调与用户共同成长。它通过持续学习机制，能够根据用户交互历史动态调整行为策略，实现个性化服务。该框架支持模块化扩展，可集成多种工具和记忆系统，适用于长期交互场景，如个人助理、教育辅导等。其核心在于将用户反馈融入模型更新，使智能体不断进化，提升长期任务完成能力。",
+  "tags": [
+    "agent",
+    "adaptive",
+    "personalization"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "通过持续学习机制，使智能体能够随着用户交互不断进化，实现个性化服务。"
+}

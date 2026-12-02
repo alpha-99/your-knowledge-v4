@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-02-024",
+  "title": "How agents are reshaping software engineering",
+  "source": "Google AI Blog",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+  "collected_at": "2026-12-02T18:48:59.733256+00:00",
+  "summary": "文章介绍了Google Antigravity项目负责人Varun Mohan的观点，探讨AI代理如何重塑软件工程。代理不再只是代码补全工具，而是能理解整个代码库、自主规划并执行复杂开发任务的协作伙伴。Google Antigravity旨在让开发者通过自然语言指令，让代理完成从设计到测试的端到端工作，显著提升开发效率，同时强调人类监督与代理自主性的平衡。",
+  "tags": [
+    "AI代理",
+    "软件工程",
+    "Google Antigravity",
+    "开发者工具"
+  ],
+  "relevance_score": 0.9,
+  "category": "agent",
+  "key_insight": "AI代理正从辅助工具演变为能自主规划并执行复杂开发任务的协作伙伴，重塑软件工程流程。"
+}

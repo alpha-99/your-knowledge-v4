@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-02-005",
+  "title": "An Introduction to Probabilistic Programming (2021)",
+  "source": "Lobsters AI/ML",
+  "url": "https://arxiv.org/abs/1809.10756",
+  "collected_at": "2026-12-02T18:48:59.733256+00:00",
+  "summary": "概率编程是一种将概率模型表示为程序并自动进行贝叶斯推断的编程范式。本文介绍其核心概念、代表性语言（如Stan、Pyro、Church）及推断方法（如MCMC、变分推断），并讨论在机器学习、因果推断等领域的应用。文章旨在为初学者提供入门指南，强调概率编程在自动化建模与不确定性量化中的优势。",
+  "tags": [
+    "概率编程",
+    "贝叶斯推断",
+    "机器学习"
+  ],
+  "relevance_score": 0.8,
+  "category": "framework",
+  "key_insight": "概率编程通过将模型编码为程序，实现了贝叶斯推断的自动化，从而简化了复杂概率模型的构建与推理。"
+}

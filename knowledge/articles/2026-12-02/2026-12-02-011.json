@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-02-011",
+  "title": "When to Speculate, When to Learn: Workload-Aware Control for Online Self-Evolving Speculative Decoding",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.00081",
+  "collected_at": "2026-12-02T18:48:59.733256+00:00",
+  "summary": "该研究提出一种工作负载感知的控制器，用于在线自进化投机解码。控制器联合决定何时投机、分配多少GPU时间用于训练以及何时停止训练，以在延迟目标下最大化吞吐。它结合负载相关的性能前沿和校准学习曲线，将可达到的接受率映射到服务吞吐，并以输出token表达未来收益和即时训练成本。在轻负载时利用空闲容量训练，在竞争时预测净收益。在vLLM和SGLang中实现，实验显示饱和吞吐提升18.0%、87.7%和8.0%，且吞吐接近最优策略。",
+  "tags": [
+    "投机解码",
+    "在线训练",
+    "负载感知",
+    "吞吐优化",
+    "LLM推理"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "通过负载感知的控制器动态权衡训练成本与未来收益，在轻负载时利用空闲容量训练，在竞争时预测净收益，从而显著提升在线自进化投机解码的饱和吞吐。"
+}

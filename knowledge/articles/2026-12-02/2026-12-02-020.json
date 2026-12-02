@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-02-020",
+  "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+  "collected_at": "2026-12-02T18:48:59.733256+00:00",
+  "summary": "本文探讨了配置驱动工程化的理念，以VAKRA项目为案例，分享其如何通过配置管理简化复杂系统开发，并指导CUGA项目改进。重点在于将业务逻辑与基础设施解耦，通过声明式配置实现可复用、可测试的工程实践。文章提供了具体经验教训，适用于需要高度可配置的AI/ML系统。",
+  "tags": [
+    "配置驱动",
+    "工程化",
+    "最佳实践"
+  ],
+  "relevance_score": 0.8,
+  "category": "framework",
+  "key_insight": "配置优先于代码，通过声明式配置降低系统耦合度，提升工程效率。"
+}

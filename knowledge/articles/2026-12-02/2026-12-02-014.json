@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-02-014",
+  "title": "Netomi unlocks the agentic web for the enterprise",
+  "source": "OpenAI Blog",
+  "url": "https://openai.com/business/customer-stories/netomi-2026",
+  "collected_at": "2026-12-02T18:48:59.733256+00:00",
+  "summary": "Netomi 推出 Agentic Digital Experience Studio，利用 OpenAI 的前沿智能（frontier intelligence）构建代理式数字体验平台。该平台能够根据每位客户的探索行为，实时动态塑造品牌数字世界，实现个性化交互。通过融合大模型推理、意图识别与自主决策，Netomi 将传统客户旅程转化为由 AI 代理驱动的自适应流程，提升企业客户参与度与转化效率。该方案展示了代理式 AI 在企业级场景中的落地路径，强调从被动响应到主动引导的范式转变。",
+  "tags": [
+    "agentic AI",
+    "customer experience",
+    "OpenAI",
+    "personalization",
+    "enterprise"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "代理式 AI 将客户体验从被动响应升级为主动塑造，通过实时推理动态定制品牌交互路径。"
+}

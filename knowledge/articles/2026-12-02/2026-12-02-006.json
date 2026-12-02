@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-02-006",
+  "title": "The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents",
+  "source": "Lobsters AI/ML",
+  "url": "https://arxiv.org/html/2605.10754",
+  "collected_at": "2026-12-02T18:48:59.733256+00:00",
+  "summary": "本文提出将控制论（cybernetics）引入基础代理（foundation agents）研究，认为当前AI代理缺乏统一的理论框架。作者主张将代理视为控制论系统，通过反馈、调节和目的性行为来理解其运作机制，从而构建一门“代理控制论”科学。该视角有助于解决代理的自主性、可解释性和安全性问题，并为多代理协作提供理论基础。",
+  "tags": [
+    "agent",
+    "cybernetics",
+    "foundation-model",
+    "control-theory",
+    "multi-agent"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "将控制论原理应用于基础代理，可填补代理科学缺失的理论基础，提升自主系统的可控性与协作性。"
+}

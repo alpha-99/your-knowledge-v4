@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-02-022",
+  "title": "The Agent Lake",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/the-agent-lake",
+  "collected_at": "2026-12-02T18:48:59.733256+00:00",
+  "summary": "The Agent Lake 是 LangSmith 提出的概念，将智能体运行过程中产生的所有 trace 集中存储于一个数据湖中。通过聚合和分析这些海量 trace，开发者可以从中筛选出高信号样本，用于快速定位和修复智能体故障，或构建微调数据集以优化模型性能。文章阐述了如何利用 LangSmith 的可观测性能力，将原始日志转化为可操作的洞察，从而加速智能体应用的迭代与改进。",
+  "tags": [
+    "agent",
+    "trace",
+    "observability",
+    "debugging",
+    "fine-tuning"
+  ],
+  "relevance_score": 0.9,
+  "category": "agent",
+  "key_insight": "将智能体的全部运行轨迹沉淀为数据湖，是系统化调试与持续优化智能体性能的关键基础设施。"
+}

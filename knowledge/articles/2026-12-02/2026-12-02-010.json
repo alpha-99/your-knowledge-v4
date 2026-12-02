@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-02-010",
+  "title": "Relational State Memory: Remembering What Relationships Become",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.00020",
+  "collected_at": "2026-12-02T18:48:59.733256+00:00",
+  "summary": "本文提出关系状态记忆（RSM），一种持久化关系层，用于更新信任、尊重、依赖和冲突，同时保留情节证据。通过对比在线RSM与一次性重建，发现两者在32-40%的决策上不同，且RSM补充情节证据后与人类参考的一致性更高。RSM使社交代理能记住关系演变，而不仅是事件历史。",
+  "tags": [
+    "memory",
+    "agent",
+    "relationship",
+    "trust",
+    "social"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "RSM通过持久化关系状态（信任、尊重、依赖、冲突）并保留情节证据，使社交代理能理解关系演变，而不仅是事件历史。"
+}

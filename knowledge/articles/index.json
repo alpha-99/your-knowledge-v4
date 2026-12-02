@@ -4401,5 +4401,215 @@
     "category": "security",
     "relevance_score": 0.78,
     "path": "knowledge/articles/2026-12-01/2026-12-01-029.json"
+  },
+  {
+    "id": "2026-12-02-000",
+    "title": "NousResearch/hermes-agent",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-02/2026-12-02-000.json"
+  },
+  {
+    "id": "2026-12-02-001",
+    "title": "firecrawl/firecrawl",
+    "category": "tool",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-02/2026-12-02-001.json"
+  },
+  {
+    "id": "2026-12-02-002",
+    "title": "langgenius/dify",
+    "category": "framework",
+    "relevance_score": 0.95,
+    "path": "knowledge/articles/2026-12-02/2026-12-02-002.json"
+  },
+  {
+    "id": "2026-12-02-003",
+    "title": "langchain-ai/langchain",
+    "category": "framework",
+    "relevance_score": 0.95,
+    "path": "knowledge/articles/2026-12-02/2026-12-02-003.json"
+  },
+  {
+    "id": "2026-12-02-004",
+    "title": "Shubhamsaboo/awesome-llm-apps",
+    "category": "tool",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-02/2026-12-02-004.json"
+  },
+  {
+    "id": "2026-12-02-005",
+    "title": "An Introduction to Probabilistic Programming (2021)",
+    "category": "framework",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-02/2026-12-02-005.json"
+  },
+  {
+    "id": "2026-12-02-006",
+    "title": "The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-02/2026-12-02-006.json"
+  },
+  {
+    "id": "2026-12-02-007",
+    "title": "Awareness-Enabled Physics for Missing-Mechanism Discovery in Battery Ageing Dynamics",
+    "category": "framework",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-02/2026-12-02-007.json"
+  },
+  {
+    "id": "2026-12-02-008",
+    "title": "When Road IDs Do Not Transfer: Road-Set-Adaptive Trajectory Recovery Across Cities",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-02/2026-12-02-008.json"
+  },
+  {
+    "id": "2026-12-02-009",
+    "title": "From Internal Evidence to Behavioral Commitment in Embodied Skill Selection",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-02/2026-12-02-009.json"
+  },
+  {
+    "id": "2026-12-02-010",
+    "title": "Relational State Memory: Remembering What Relationships Become",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-02/2026-12-02-010.json"
+  },
+  {
+    "id": "2026-12-02-011",
+    "title": "When to Speculate, When to Learn: Workload-Aware Control for Online Self-Evolving Speculative Decoding",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-02/2026-12-02-011.json"
+  },
+  {
+    "id": "2026-12-02-012",
+    "title": "Bringing dots to more people in ChatGPT",
+    "category": "agent",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-02/2026-12-02-012.json"
+  },
+  {
+    "id": "2026-12-02-013",
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-02/2026-12-02-013.json"
+  },
+  {
+    "id": "2026-12-02-014",
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-02/2026-12-02-014.json"
+  },
+  {
+    "id": "2026-12-02-015",
+    "title": "Finding and fixing an 18-year-old vulnerability in server firmware - Anthropic",
+    "category": "security",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-02/2026-12-02-015.json"
+  },
+  {
+    "id": "2026-12-02-016",
+    "title": "Migrating our Messages API to Rust - Anthropic",
+    "category": "framework",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-02/2026-12-02-016.json"
+  },
+  {
+    "id": "2026-12-02-017",
+    "title": "Working with AI - Anthropic",
+    "category": "llm",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-02/2026-12-02-017.json"
+  },
+  {
+    "id": "2026-12-02-018",
+    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-02/2026-12-02-018.json"
+  },
+  {
+    "id": "2026-12-02-019",
+    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "category": "framework",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-02/2026-12-02-019.json"
+  },
+  {
+    "id": "2026-12-02-020",
+    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+    "category": "framework",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-02/2026-12-02-020.json"
+  },
+  {
+    "id": "2026-12-02-021",
+    "title": "Fine-tuning an open model on our docs agent's traces",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-02/2026-12-02-021.json"
+  },
+  {
+    "id": "2026-12-02-022",
+    "title": "The Agent Lake",
+    "category": "agent",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-02/2026-12-02-022.json"
+  },
+  {
+    "id": "2026-12-02-023",
+    "title": "How We Achieved ISO 42001 with LangSmith",
+    "category": "tool",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-02/2026-12-02-023.json"
+  },
+  {
+    "id": "2026-12-02-024",
+    "title": "How agents are reshaping software engineering",
+    "category": "agent",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-02/2026-12-02-024.json"
+  },
+  {
+    "id": "2026-12-02-025",
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "category": "privacy",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-02/2026-12-02-025.json"
+  },
+  {
+    "id": "2026-12-02-026",
+    "title": "How Gemini is changing the game for Golden State's organization and fans.",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-02/2026-12-02-026.json"
+  },
+  {
+    "id": "2026-12-02-027",
+    "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+    "category": "tool",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-02/2026-12-02-027.json"
+  },
+  {
+    "id": "2026-12-02-028",
+    "title": "OpenAI just dropped the cost of Dots by $80 a month",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-02/2026-12-02-028.json"
+  },
+  {
+    "id": "2026-12-02-029",
+    "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
+    "category": "tool",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-02/2026-12-02-029.json"
   }
 ]

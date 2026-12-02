@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-02-016",
+  "title": "Migrating our Messages API to Rust - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91blh2eENvd0hsR25fTlhrSkktUlc3djUxb3NYdGo2dm1maGJfZlhvU3NhSS1rWk45WDczZnpiUzVrOEFWVVA1aDRfSXo3YkpfY0RuSzdESDVlU1FqN1VBV1N3Mm5ZdTQ?oc=5",
+  "collected_at": "2026-12-02T18:48:59.733256+00:00",
+  "summary": "Anthropic 将其 Messages API 从原有实现迁移到 Rust 语言，旨在提升性能、降低延迟并增强系统稳定性。Rust 的内存安全特性和高性能并发能力，使 API 能够更高效地处理大规模请求，同时减少资源消耗。此次迁移体现了 Rust 在构建高吞吐量、低延迟的 LLM 服务基础设施方面的优势，为未来扩展和优化奠定了基础。",
+  "tags": [
+    "Rust",
+    "性能优化",
+    "API迁移"
+  ],
+  "relevance_score": 0.85,
+  "category": "framework",
+  "key_insight": "采用 Rust 重写核心 API 可显著提升 LLM 服务的吞吐量和响应速度，是基础设施优化的关键路径。"
+}

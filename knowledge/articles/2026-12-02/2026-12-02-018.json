@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-02-018",
+  "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/allenai/molmoweb2",
+  "collected_at": "2026-12-02T18:48:59.733256+00:00",
+  "summary": "MolmoWeb 2 是艾伦人工智能研究所（AI2）推出的开放视觉网页代理模型，通过强化学习（RL）训练，使模型能够理解网页截图并执行复杂交互任务。相比前代，它利用RL优化决策策略，显著提升了在真实网页环境中的任务完成率和泛化能力。该模型基于多模态大语言模型，结合视觉编码器与网页操作接口，实现了从感知到行动的端到端学习。其开源特性为研究社区提供了强大的基线，推动了视觉代理在自动化网页操作、无障碍辅助等领域的应用。",
+  "tags": [
+    "multimodal",
+    "web agent",
+    "reinforcement learning",
+    "open-source",
+    "vision-language"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "通过强化学习训练开放视觉网页代理，实现了从视觉感知到网页操作的高效决策，为自动化网页交互提供了新范式。"
+}
