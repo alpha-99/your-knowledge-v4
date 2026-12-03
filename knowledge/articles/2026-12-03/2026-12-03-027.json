@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-03-027",
+  "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+  "collected_at": "2026-12-03T22:32:15.150406+00:00",
+  "summary": "OpenAI因AI数据中心高能耗导致的气候污染，被投诉至联合国人权理事会。投诉指控OpenAI未能采取充分措施预防或减轻对气候变化的人权伤害，凸显AI发展与环境可持续性的冲突。",
+  "tags": [
+    "AI能耗",
+    "气候变化",
+    "人权",
+    "数据中心",
+    "OpenAI"
+  ],
+  "relevance_score": 0.7,
+  "category": "llm",
+  "key_insight": "AI模型的高能耗引发人权与气候争议，凸显可持续AI发展的必要性。"
+}

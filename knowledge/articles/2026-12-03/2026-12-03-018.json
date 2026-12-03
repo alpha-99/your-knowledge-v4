@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-03-018",
+  "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/allenai/molmo3",
+  "collected_at": "2026-12-03T22:32:15.150406+00:00",
+  "summary": "Molmo 3 是艾伦人工智能研究所推出的开放视觉语言模型，在 Molmo 系列基础上引入 3D 理解与定位能力。该模型能够对图像中的物体进行三维空间定位，并支持指向式交互，如通过点选或框选进行细粒度视觉问答。它结合了大规模多模态预训练与强化学习，在保持开放权重的同时，在 3D 感知和接地任务上达到接近闭源模型的性能，为机器人操作、AR/VR 等需要空间推理的应用提供了可复现的基础模型。",
+  "tags": [
+    "视觉语言模型",
+    "3D理解",
+    "开放权重",
+    "接地",
+    "多模态"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "Molmo 3 将开放视觉语言模型的能力从 2D 扩展到 3D，通过指向式交互实现空间定位，为具身智能提供了可复现的基座。"
+}

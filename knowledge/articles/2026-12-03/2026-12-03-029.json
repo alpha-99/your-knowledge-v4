@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-03-029",
+  "title": "My AI shopping agent failed me on Black Friday",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+  "collected_at": "2026-12-03T22:32:15.150406+00:00",
+  "summary": "文章报道了在黑色星期五期间，多家科技公司推出的AI购物代理（agentic AI）在实际应用中表现不佳。这些代理旨在通过读取邮件、浏览网页并自主完成购买，但测试发现它们难以应对复杂的电商网站结构、支付流程和用户意图变化。问题包括：无法正确识别商品、结账时出错、过度依赖人工批准、隐私泄露风险等。文章强调，尽管AI代理在理想环境下可行，但在真实世界的动态购物场景中，其可靠性和安全性仍需大幅提升。",
+  "tags": [
+    "AI agent",
+    "e-commerce",
+    "autonomous shopping",
+    "failure analysis",
+    "Black Friday"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "AI购物代理在真实电商环境中因网页交互复杂性和用户意图对齐不足而频繁失败，表明自主代理技术尚未成熟。"
+}

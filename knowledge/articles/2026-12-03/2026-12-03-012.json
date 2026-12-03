@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-03-012",
+  "title": "Language models as blind estimators of real-world health data",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.02538",
+  "collected_at": "2026-12-03T22:32:15.150406+00:00",
+  "summary": "该研究测试了19个当前和8个早期LLM配置能否估计真实世界健康数据中未发表的数值（如NHANES、MIMIC-IV、All of Us），并评估其不确定性。模型通过API无工具作答，每问题给出点估计和90%区间。结果显示，Claude Fable 5.2误差最小（误差比0.56），最佳配置49%问题误差在10%以内，且90%区间校准良好（89-91%覆盖）。推理努力增加最多降低14%误差但成本增至5.3倍。错误随发布日期稳步下降，且多为系统性、跨厂商共享。",
+  "tags": [
+    "LLM评估",
+    "健康数据",
+    "不确定性量化",
+    "基准测试"
+  ],
+  "relevance_score": 0.8,
+  "category": "llm",
+  "key_insight": "前沿LLM能估计未发表的健康数据，且校准良好，但错误系统性，表明其具备一定的数据推断能力。"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-03-019",
+  "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+  "collected_at": "2026-12-03T22:32:15.150406+00:00",
+  "summary": "VisionPsy2 是面向端侧设备的视觉语言模型，通过架构优化、量化压缩与推理加速，将参数量压至10亿以下，实现亚B级部署。该模型在保持多模态理解能力的同时，显著降低内存占用与延迟，适用于手机、边缘设备等资源受限场景。其技术路径包括高效注意力、蒸馏训练及混合精度推理，为端侧AI提供新范式。",
+  "tags": [
+    "VLM",
+    "端侧部署",
+    "模型压缩"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "通过极致压缩与推理优化，首次将VLM推向亚10亿参数级别，使多模态能力在端侧实用化成为可能。"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-03-005",
+  "title": "A fictional, and simplified, account of an AI-enabled attack",
+  "source": "Hacker News Best",
+  "url": "https://ai-killchain.airwars.org",
+  "collected_at": "2026-12-03T22:32:15.150406+00:00",
+  "summary": "该文章以虚构叙事形式，描绘了一个AI赋能攻击的完整流程，从目标识别、决策辅助到执行打击，展示了AI在军事杀伤链中的潜在角色。文章通过简化场景，揭示了自动化武器系统可能带来的伦理困境、误判风险以及人类监督缺失的后果，旨在引发对AI军事应用边界的讨论。",
+  "tags": [
+    "AI安全",
+    "军事AI",
+    "伦理",
+    "杀伤链",
+    "自动化武器"
+  ],
+  "relevance_score": 0.75,
+  "category": "ai",
+  "key_insight": "AI赋能攻击的虚构叙事警示：自动化决策可能放大误判风险，人类监督不可或缺。"
+}

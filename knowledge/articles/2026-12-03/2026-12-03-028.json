@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-03-028",
+  "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+  "collected_at": "2026-12-03T22:32:15.150406+00:00",
+  "summary": "Google推出实验性AI游戏制作工具Pillowfort，基于Gemini 4模型家族，旨在实现与AI的‘共同创作’。该工具允许用户构建、迭代并发布2D和3D游戏，并已吸引包括Ustwo在内的多家工作室参与。Pillowfort通过自然语言交互和生成式AI，帮助开发者快速生成游戏资产、关卡设计及逻辑，降低游戏开发门槛，探索人机协作在创意产业中的新范式。",
+  "tags": [
+    "AI游戏制作",
+    "Gemini 4",
+    "人机协作",
+    "2D/3D游戏",
+    "实验性工具"
+  ],
+  "relevance_score": 0.8,
+  "category": "tool",
+  "key_insight": "Google的Pillowfort利用Gemini 4模型，将AI融入游戏开发流程，通过‘共同创作’模式显著降低游戏制作的技术门槛，推动创意民主化。"
+}

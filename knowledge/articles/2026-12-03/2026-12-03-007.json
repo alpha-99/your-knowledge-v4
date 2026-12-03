@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-03-007",
+  "title": "Anthropic and OpenAI should release their secret internal models",
+  "source": "Hacker News Best",
+  "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+  "collected_at": "2026-12-03T22:32:15.150406+00:00",
+  "summary": "文章探讨了Anthropic和OpenAI等AI实验室内部使用的模型与公开发布模型之间的能力差距。作者Dwarkesh Patel认为，这些内部模型通常更强大，但公众无法访问，导致外部研究者难以评估其潜在风险。他呼吁实验室公开这些内部模型，以促进透明度、安全研究和公众监督。文章基于对AI实验室实践的观察，提出公开内部模型有助于缩小信息不对称，并推动更负责任的AI发展。",
+  "tags": [
+    "AI透明度",
+    "内部模型",
+    "Anthropic",
+    "OpenAI",
+    "模型评估"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "公开内部模型能揭示AI实验室的真实能力，是提升安全评估和公众信任的关键。"
+}

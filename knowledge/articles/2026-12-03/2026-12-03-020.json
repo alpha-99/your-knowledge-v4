@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-03-020",
+  "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+  "collected_at": "2026-12-03T22:32:15.150406+00:00",
+  "summary": "本文介绍了 EVA-Bench 的多语言扩展，旨在评估多模态模型在不同语言环境下的性能。研究发现，仅依赖英语基准分数会高估模型的实际能力，因为模型在非英语语言上表现显著下降。文章通过多语言评估揭示了模型的语言偏差，并强调需要更全面的评估体系。",
+  "tags": [
+    "多模态",
+    "评估基准",
+    "多语言",
+    "EVA-Bench",
+    "语言偏差"
+  ],
+  "relevance_score": 0.8,
+  "category": "framework",
+  "key_insight": "英语分数不能代表多模态模型在多语言环境下的真实能力，多语言评估揭示了显著的语言偏差。"
+}

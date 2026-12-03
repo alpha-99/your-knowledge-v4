@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-03-011",
+  "title": "A possible path towards intelligence",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.02533",
+  "collected_at": "2026-12-03T22:32:15.150406+00:00",
+  "summary": "该研究提出智能的关键在于神经网络处于结构相变临界点，介于高度循环（大世界）与完全随机（小世界）架构之间。通过玩具模型和生物启发式算法，发现临界区网络自组织为特征尺度的随机铺砌，包含富环区域与远距离长连接。临界区谱维度为2-2.22，对应人类连接组的扩散维度。临界性实现细节与长程特征的最优学习，并产生概念间莱维跳跃分布，即创造性特征。",
+  "tags": [
+    "criticality",
+    "neural network",
+    "phase transition",
+    "intelligence"
+  ],
+  "relevance_score": 0.75,
+  "category": "framework",
+  "key_insight": "智能可能源于神经网络在结构相变临界点上的自组织，该状态同时优化局部细节与全局特征的学习，并产生创造性跳跃思维。"
+}

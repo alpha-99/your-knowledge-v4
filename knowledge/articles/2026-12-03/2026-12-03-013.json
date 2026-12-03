@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-03-013",
+  "title": "Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.02543",
+  "collected_at": "2026-12-03T22:32:15.150406+00:00",
+  "summary": "该研究指出，在奥数级数学题上，仅以最终答案正确率评估LLM推理能力存在严重缺陷：模型可能猜对答案而无有效推导。作者提出每题的验证差距（答案正确率减解题过程正确率），并设计多阶段过滤流程，从4000道NuminaMath题中筛选出881道难以仅凭猜测答对的题目，构建Numina-HARD-guess基准。在8个模型上，相对验证差距为21.4%，显著低于AIME基线41.74%。三重评判共识与人工评分高度一致（Pearson r=0.820）。该工作提供了更可信的数学推理评估协议。",
+  "tags": [
+    "LLM评估",
+    "数学推理",
+    "验证差距",
+    "基准测试"
+  ],
+  "relevance_score": 0.9,
+  "category": "llm",
+  "key_insight": "答案正确不等于推理正确，需结合解题过程验证，用验证差距协议过滤可猜测题目，才能可靠评估LLM的数学推理能力。"
+}
