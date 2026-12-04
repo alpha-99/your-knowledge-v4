@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-04-010",
+  "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.04464",
+  "collected_at": "2026-12-04T11:49:52.289316+00:00",
+  "summary": "ORGWorld 是一个评估 AI 代理在模拟公司环境中自主完成组织工作的基准。它构建了 56 个模拟公司，每个包含完整的九小时工作日、九个业务系统、公司手册和 15 个模拟同事，要求代理在时间约束下推断义务、动态重排任务并与同事协作。通过专家审查和程序化验证，只有完成所有职责且无违规行为才算通过。结果显示，Claude Fable 5.2 解决 69.6% 的工作日，Gemini 4 Carbon 解决 55.4%，而 13 个前沿模型低于 20%，表明当前代理在自主组织工作可靠性上仍有巨大差距。",
+  "tags": [
+    "agent benchmark",
+    "organizational work",
+    "multi-agent collaboration",
+    "reliability"
+  ],
+  "relevance_score": 0.9,
+  "category": "agent",
+  "key_insight": "当前前沿 AI 代理在模拟公司环境中自主完成全天组织工作的可靠性远低于实际需求，多数模型成功率不足 20%。"
+}

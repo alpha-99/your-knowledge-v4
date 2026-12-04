@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-04-027",
+  "title": "Rumors of the encryption AI apocalypse keep coming",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+  "collected_at": "2026-12-04T11:49:52.289316+00:00",
+  "summary": "文章报道了关于AI可能破解加密算法的传言愈演愈烈。Cloudflare CEO在X上发出严厉警告，称不应忽视或低估此威胁；有热门帖子宣称比特币可能因此终结。多家全球科技巨头联合呼吁尽快采用更先进的加密标准。尽管传言尚未得到证实，但业界对AI在密码分析领域的潜在能力表示担忧，并强调提前布局量子安全加密等新型标准的重要性。",
+  "tags": [
+    "加密",
+    "AI",
+    "安全",
+    "传言"
+  ],
+  "relevance_score": 0.8,
+  "category": "ai",
+  "key_insight": "AI可能威胁现有加密体系，但传言需谨慎对待，业界应加速推进更先进的加密标准。"
+}

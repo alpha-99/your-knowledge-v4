@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-04-025",
+  "title": "The latest AI news we announced in November 2026",
+  "source": "Google AI Blog",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+  "collected_at": "2026-12-04T11:49:52.289316+00:00",
+  "summary": "2026年11月，Google AI博客发布了一系列最新AI新闻，涵盖多模态模型升级、生成式AI工具改进以及AI代理应用。这些更新展示了Google在端到端AI生态上的持续投入，强调模型能力与实际产品落地的结合。通过视觉化卡片形式呈现，突出了从基础研究到开发者工具的多层次创新。整体上，Google AI正加速推进更智能、更实用的AI解决方案。",
+  "tags": [
+    "多模态",
+    "生成式AI",
+    "AI代理"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "Google AI通过多模态与代理式技术的协同，推动AI从单一模型向综合应用生态演进。"
+}

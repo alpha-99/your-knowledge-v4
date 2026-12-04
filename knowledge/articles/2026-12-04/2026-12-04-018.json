@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-04-018",
+  "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/qwen4",
+  "collected_at": "2026-12-04T11:49:52.289316+00:00",
+  "summary": "Qwen 4是阿里通义千问最新一代模型，主打端侧部署能力，在保持高性能的同时优化了模型体积与推理效率，使前沿智能可直接运行于手机、PC等设备。该模型通过量化、蒸馏及架构创新，实现了低延迟、低功耗的本地推理，兼顾隐私保护与离线可用性，为端侧AI应用（如语音助手、图像理解）提供新范式。",
+  "tags": [
+    "端侧AI",
+    "Qwen 4",
+    "模型压缩"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "Qwen 4将前沿大模型能力下沉至终端设备，标志着端侧智能从轻量级任务向复杂推理的跨越。"
+}

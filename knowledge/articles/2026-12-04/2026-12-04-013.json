@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-04-013",
+  "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+  "source": "OpenAI Blog",
+  "url": "https://openai.com/business/customer-stories/intuit",
+  "collected_at": "2026-12-04T11:49:52.289316+00:00",
+  "summary": "NightFalcon是Intuit与OpenAI合作开发的AI安全系统，将Intuit的业务上下文与OpenAI的网络防御能力相结合，用于自动化安全调查并指导修复流程。该系统能够理解复杂工作流中的业务逻辑，自动识别异常行为，生成可操作的修复建议，从而缩短响应时间并提升安全运营效率。",
+  "tags": [
+    "AI安全",
+    "自动化调查",
+    "工作流安全"
+  ],
+  "relevance_score": 0.9,
+  "category": "agent",
+  "key_insight": "通过融合业务上下文与AI网络能力，NightFalcon实现了安全调查的自动化与修复指导，显著提升复杂工作流的安全性。"
+}

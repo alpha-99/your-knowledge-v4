@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-04-020",
+  "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+  "collected_at": "2026-12-04T11:49:52.289316+00:00",
+  "summary": "VisionPsy2 是一个面向设备端视觉语言模型（VLM）的先进技术，旨在将模型参数压缩至10亿以下（Sub-1B）的同时保持高性能。该模型通过创新的架构设计、知识蒸馏和量化技术，实现了在移动设备上的高效推理，支持图像理解、视觉问答等任务。其核心优势在于极低的计算成本和内存占用，使得高级视觉AI能力能够普及到边缘设备，为实时应用提供可能。",
+  "tags": [
+    "VLM",
+    "On-Device",
+    "Sub-1B"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "通过架构优化和蒸馏，Sub-1B VLM可以在设备端实现接近大模型的视觉理解能力，开启边缘AI新纪元。"
+}

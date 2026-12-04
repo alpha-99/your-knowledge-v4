@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-04-014",
+  "title": "Pillsbury is rethinking access to its collective legal knowledge",
+  "source": "OpenAI Blog",
+  "url": "https://openai.com/business/customer-stories/pillsbury",
+  "collected_at": "2026-12-04T11:49:52.289316+00:00",
+  "summary": "Pillsbury律师事务所的首席AI官Oz Benamram探讨了如何利用AI（如OpenAI的模型）帮助律师访问公司积累的集体法律知识，包括过往案例、备忘录和合同。AI系统能够快速检索和总结相关先例，提高工作效率，但最终的法律判断仍由律师掌握。文章强调AI作为辅助工具，增强而非替代律师的专业判断，并讨论了实施中的挑战与机遇。",
+  "tags": [
+    "法律AI",
+    "知识管理",
+    "RAG"
+  ],
+  "relevance_score": 0.85,
+  "category": "rag",
+  "key_insight": "AI赋能律师高效利用集体法律知识，但法律判断权始终保留在人类手中。"
+}

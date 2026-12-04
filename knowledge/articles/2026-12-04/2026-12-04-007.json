@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-04-007",
+  "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.04372",
+  "collected_at": "2026-12-04T11:49:52.289316+00:00",
+  "summary": "该研究通过Lean证明助手Mathlib库，定义知识压缩的三个维度（概念、技术、演绎）及压缩债务，衡量数学证明是否拆分为可重用引理。比较OpenAI AI代理生成的192个定理、51个人类项目及Mathlib全部156,127个定理，发现所有作者均倾向于避免高压缩债务的定理，但AI代理贡献的定理压缩债务远高于人类，其证明长度约为人类作者的20倍。未来审查仅能小幅降低人类压缩债务，不足以弥合差距。研究揭示了AI在累积知识使用和贡献上的系统性不足。",
+  "tags": [
+    "知识压缩",
+    "形式化数学",
+    "AI代理"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "AI代理贡献的数学定理压缩债务远高于人类，证明冗长，表明AI在知识重用方面存在系统性差距。"
+}

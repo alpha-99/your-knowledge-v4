@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-04-008",
+  "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.04420",
+  "collected_at": "2026-12-04T11:49:52.289316+00:00",
+  "summary": "本文挑战了AI对齐的传统框架，认为对齐并非固定目标，而是多利益相关者之间持续、资源受限的互动与修订过程。通过社会选择理论和重复训练模型的不可能性结果，证明任何对齐过程都无法同时满足所有理想属性，必须做出明确权衡。因此，AI安全不能仅依赖对齐，而需要系统级安全机制来容忍对齐失败。文章为多智能体系统社区提出了五个研究挑战。",
+  "tags": [
+    "AI alignment",
+    "multi-agent systems",
+    "impossibility theorem"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "AI对齐无法同时满足所有理想属性，必须做出权衡，安全不能仅依赖对齐本身。"
+}

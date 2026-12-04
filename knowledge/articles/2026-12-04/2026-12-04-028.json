@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-04-028",
+  "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+  "collected_at": "2026-12-04T11:49:52.289316+00:00",
+  "summary": "OpenAI因AI数据中心的高能耗加剧气候变化，被向联合国人权理事会投诉，指控其未能采取充分措施预防或减轻对气候相关人权（如健康、生存环境）的损害。投诉强调，训练和运行ChatGPT等大模型所需的庞大电力消耗，正加剧全球变暖，而OpenAI作为领先AI公司，负有责任但行动不足。此案凸显AI产业扩张与气候目标之间的尖锐冲突，也反映AI治理中人权维度的缺失。",
+  "tags": [
+    "AI伦理",
+    "气候变化",
+    "数据中心能耗",
+    "人权投诉"
+  ],
+  "relevance_score": 0.75,
+  "category": "ai-ethics",
+  "key_insight": "AI算力扩张的环境外部性正上升为国际人权议题，企业需将气候影响纳入AI治理框架。"
+}

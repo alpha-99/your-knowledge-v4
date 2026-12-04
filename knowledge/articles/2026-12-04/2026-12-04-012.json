@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-04-012",
+  "title": "How we measure alignment",
+  "source": "OpenAI Blog",
+  "url": "https://openai.com/index/how-we-measure-alignment",
+  "collected_at": "2026-12-04T11:49:52.289316+00:00",
+  "summary": "本文介绍OpenAI如何衡量AI模型的对齐性，通过静态评估、训练和部署期间的监控、以及对抗性审计三种方法。静态评估用于测试模型在特定任务上的表现，但可能无法覆盖所有情况；监控可实时检测训练和部署中的异常行为，但难以捕捉微妙偏差；对抗性审计通过刻意设计输入发现潜在风险，但受限于审计者的想象力。文章强调每种方法均有局限，需综合运用以全面评估对齐。",
+  "tags": [
+    "alignment",
+    "evaluation",
+    "safety"
+  ],
+  "relevance_score": 0.9,
+  "category": "llm",
+  "key_insight": "对齐测量需结合静态评估、动态监控和对抗性审计，单一方法无法全面覆盖。"
+}

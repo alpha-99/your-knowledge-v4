@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-04-011",
+  "title": "TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.04470",
+  "collected_at": "2026-12-04T11:49:52.289316+00:00",
+  "summary": "TagOut是一种无需训练即可在运行时强制实施单一允许工具列表的防御机制，通过移除受限工具定义并添加简短重定向通知，让模型明确知晓哪些工具不可用以及如何替代帮助。在三个智能体域中，TagOut实现了零受限调用并消除了虚假承诺，相比提示词禁令，它能把死胡同转化为有用响应，并将OR-Bench-Hard上的错误拒绝率降至低于无限制智能体的水平。",
+  "tags": [
+    "AI Agent",
+    "工具安全",
+    "运行时防御",
+    "提示词注入",
+    "工具调用"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "通过动态更新模型可见的工具列表并附加重定向提示，TagOut在无需训练的情况下同时解决了工具滥用和虚假承诺问题。"
+}

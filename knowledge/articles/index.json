@@ -4821,5 +4821,208 @@
     "category": "agent",
     "relevance_score": 0.85,
     "path": "knowledge/articles/2026-12-03/2026-12-03-029.json"
+  },
+  {
+    "id": "2026-12-04-000",
+    "title": "NousResearch/hermes-agent",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-04/2026-12-04-000.json"
+  },
+  {
+    "id": "2026-12-04-001",
+    "title": "firecrawl/firecrawl",
+    "category": "tool",
+    "relevance_score": 0.95,
+    "path": "knowledge/articles/2026-12-04/2026-12-04-001.json"
+  },
+  {
+    "id": "2026-12-04-002",
+    "title": "langgenius/dify",
+    "category": "framework",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-04/2026-12-04-002.json"
+  },
+  {
+    "id": "2026-12-04-003",
+    "title": "langchain-ai/langchain",
+    "category": "framework",
+    "relevance_score": 0.95,
+    "path": "knowledge/articles/2026-12-04/2026-12-04-003.json"
+  },
+  {
+    "id": "2026-12-04-004",
+    "title": "Shubhamsaboo/awesome-llm-apps",
+    "category": "agent",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-04/2026-12-04-004.json"
+  },
+  {
+    "id": "2026-12-04-005",
+    "title": "Ephyra: A new agentic property-based testing library to find the bugs you missed",
+    "category": "framework",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-04/2026-12-04-005.json"
+  },
+  {
+    "id": "2026-12-04-006",
+    "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-04/2026-12-04-006.json"
+  },
+  {
+    "id": "2026-12-04-007",
+    "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-04/2026-12-04-007.json"
+  },
+  {
+    "id": "2026-12-04-008",
+    "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-04/2026-12-04-008.json"
+  },
+  {
+    "id": "2026-12-04-009",
+    "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-04/2026-12-04-009.json"
+  },
+  {
+    "id": "2026-12-04-010",
+    "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+    "category": "agent",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-04/2026-12-04-010.json"
+  },
+  {
+    "id": "2026-12-04-011",
+    "title": "TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-04/2026-12-04-011.json"
+  },
+  {
+    "id": "2026-12-04-012",
+    "title": "How we measure alignment",
+    "category": "llm",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-04/2026-12-04-012.json"
+  },
+  {
+    "id": "2026-12-04-013",
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "category": "agent",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-04/2026-12-04-013.json"
+  },
+  {
+    "id": "2026-12-04-014",
+    "title": "Pillsbury is rethinking access to its collective legal knowledge",
+    "category": "rag",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-04/2026-12-04-014.json"
+  },
+  {
+    "id": "2026-12-04-015",
+    "title": "Looking back on the 2026 midterms - Anthropic",
+    "category": "llm",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-04/2026-12-04-015.json"
+  },
+  {
+    "id": "2026-12-04-016",
+    "title": "Containing AI agents with honeytokens - Anthropic",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-04/2026-12-04-016.json"
+  },
+  {
+    "id": "2026-12-04-017",
+    "title": "Joint statement on transition to post-quantum cryptography - Anthropic",
+    "category": "security",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-04/2026-12-04-017.json"
+  },
+  {
+    "id": "2026-12-04-018",
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-04/2026-12-04-018.json"
+  },
+  {
+    "id": "2026-12-04-019",
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-04/2026-12-04-019.json"
+  },
+  {
+    "id": "2026-12-04-020",
+    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-04/2026-12-04-020.json"
+  },
+  {
+    "id": "2026-12-04-021",
+    "title": "Toward goal-oriented agent improvement with LangSmith Engine",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-04/2026-12-04-021.json"
+  },
+  {
+    "id": "2026-12-04-022",
+    "title": "Fine-tuning an open model on our docs agent's traces",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-04/2026-12-04-022.json"
+  },
+  {
+    "id": "2026-12-04-023",
+    "title": "Evaluating OpenWiki with WikiBench",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-04/2026-12-04-023.json"
+  },
+  {
+    "id": "2026-12-04-024",
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-04/2026-12-04-024.json"
+  },
+  {
+    "id": "2026-12-04-025",
+    "title": "The latest AI news we announced in November 2026",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-04/2026-12-04-025.json"
+  },
+  {
+    "id": "2026-12-04-026",
+    "title": "3 Gemini holiday trends — and prompts to try",
+    "category": "llm",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-04/2026-12-04-026.json"
+  },
+  {
+    "id": "2026-12-04-027",
+    "title": "Rumors of the encryption AI apocalypse keep coming",
+    "category": "ai",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-04/2026-12-04-027.json"
+  },
+  {
+    "id": "2026-12-04-028",
+    "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+    "category": "ai-ethics",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-04/2026-12-04-028.json"
   }
 ]

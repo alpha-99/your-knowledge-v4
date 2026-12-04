@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-04-017",
+  "title": "Joint statement on transition to post-quantum cryptography - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpVDM3YUpPdzNMNnQxZEFFZUh6TDN4X254UGZuQUYwLWFiZk9SRUgwTHkxczJKeTh6ZnpKRkhNNmNvWk9xTWdsb0UxTjFNNTVjVVNMcVZnempLR1JiN1JLRzY1M3JtR3VIOUVMZE1ScngwLUpJWEpFOHZuNEY?oc=5",
+  "collected_at": "2026-12-04T11:49:52.289316+00:00",
+  "summary": "Anthropic 联合多家机构发布关于向抗量子密码学（PQC）过渡的联合声明。声明指出，量子计算机的快速发展对现有公钥加密体系构成严重威胁，呼吁行业、政府和标准组织协同行动，加速制定并部署后量子密码标准，同时规划迁移路径，以保障长期数据安全。",
+  "tags": [
+    "后量子密码学",
+    "量子计算",
+    "网络安全",
+    "密码学迁移",
+    "Anthropic"
+  ],
+  "relevance_score": 0.8,
+  "category": "security",
+  "key_insight": "量子计算威胁现有加密体系，行业需协同推进抗量子密码学迁移以保障未来数据安全。"
+}

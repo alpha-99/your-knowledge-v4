@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-04-009",
+  "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.04441",
+  "collected_at": "2026-12-04T11:49:52.289316+00:00",
+  "summary": "SKILLTIDE是腾讯用于管理机器学习平台LLM代理的技能演化系统。针对生产环境反馈碎片化、无标签、技能编辑无范围、评估集不可重放等问题，提出基于证据的案例构建、受控技能演化、持续评估三大机制，形成数据飞轮。六个月部署中，技能相关缺陷率从15.29%降至3.05%，无缺陷任务占比升至89.19%，修复效率提升89.8%。",
+  "tags": [
+    "LLM Agent",
+    "技能演化",
+    "生产反馈"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "通过从生产反馈中持续演化技能，解决真实场景下技能过时与评估失效问题，形成闭环数据飞轮。"
+}
