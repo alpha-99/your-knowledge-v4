@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-05-027",
+  "title": "Introducing mid-conversation instructions in the Gemini API",
+  "source": "Google AI Blog",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+  "collected_at": "2026-12-05T04:54:50.450694+00:00",
+  "summary": "Google AI Blog 宣布 Gemini API 推出对话中指令（mid-conversation instructions）和工具变更的预览功能。该功能允许开发者在多轮对话过程中动态更新系统指令或工具定义，而无需重新启动会话。这解决了以往需要固定系统提示词和工具集的限制，使智能体能够根据对话进展灵活调整行为，例如在用户提出新需求时切换工具或改变回复风格。该更新增强了 Gemini API 的灵活性和实用性，为构建更动态、更适应性的对话式 AI 应用提供了新能力。",
+  "tags": [
+    "Gemini API",
+    "对话中指令",
+    "工具变更"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "对话中指令功能让 AI 智能体能在单次会话内动态调整系统提示和工具集，极大提升了多轮交互的适应性和灵活性。"
+}

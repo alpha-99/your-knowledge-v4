@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-05-030",
+  "title": "DoorDash systems were hacked using ‘automated AI tools’",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+  "collected_at": "2026-12-05T04:54:50.450694+00:00",
+  "summary": "DoorDash披露了一起数据泄露事件，黑客在11月使用自动化AI工具入侵其系统，获取了用户的地址和联系方式等敏感信息。受影响用户已被直接通知。此次事件凸显了AI工具在网络攻击中的滥用风险，以及企业加强AI安全防护的紧迫性。",
+  "tags": [
+    "AI安全",
+    "数据泄露",
+    "自动化攻击"
+  ],
+  "relevance_score": 0.7,
+  "category": "tool",
+  "key_insight": "AI工具正被用于自动化网络攻击，凸显了AI安全防护的重要性。"
+}

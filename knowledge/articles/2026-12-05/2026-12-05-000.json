@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-05-000",
+  "title": "NousResearch/hermes-agent",
+  "source": "github",
+  "url": "https://github.com/NousResearch/hermes-agent",
+  "collected_at": "2026-12-05T04:54:50.446819+00:00",
+  "summary": "hermes-agent 是 NousResearch 推出的开源智能体框架，旨在构建能够随用户共同成长的个性化 AI 助手。它支持模块化设计，允许用户通过配置和扩展来定制智能体的能力、记忆与行为，并具备持续学习与自我优化机制。该框架与 Hermes 系列模型深度集成，可灵活接入多种工具和外部数据源，适用于个人助理、自动化工作流等场景。",
+  "tags": [
+    "智能体",
+    "自适应",
+    "开源框架"
+  ],
+  "relevance_score": 0.82,
+  "category": "agent",
+  "key_insight": "通过模块化与持续学习机制，让智能体动态适应用户需求，实现真正的个性化成长。"
+}

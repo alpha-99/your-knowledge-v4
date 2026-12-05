@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-05-023",
+  "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/allenai/molmo3",
+  "collected_at": "2026-12-05T04:54:50.450694+00:00",
+  "summary": "Molmo 3 是 AllenAI 推出的开源视觉语言模型，在 Molmo 基础上引入 3D 理解与定位能力。模型通过大规模 3D 场景数据训练，支持点云与图像融合，实现 3D 物体检测、分割和指代定位。其核心创新在于将 2D 视觉编码器与 3D 点云编码器对齐，并通过统一接口处理多模态输入，同时保持轻量级推理效率。该模型在 3D 视觉问答和 grounding 基准上表现优异，为机器人导航和 AR 应用提供开放基础。",
+  "tags": [
+    "vision-language-model",
+    "3D-understanding",
+    "grounding",
+    "open-source",
+    "multimodal"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "Molmo 3 通过将 2D 视觉与 3D 点云统一建模，首次在开源 VLM 中实现可扩展的 3D 定位能力，降低了 3D 感知任务的门槛。"
+}

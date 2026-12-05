@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-05-006",
+  "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+  "source": "Hacker News Best",
+  "url": "https://an.dywa.ng/ecc.html",
+  "collected_at": "2026-12-05T04:54:50.450694+00:00",
+  "summary": "本文报道了AI（可能通过搜索或优化算法）独立发现了一种针对椭圆曲线密码（ECC）的攻击方法，而该攻击早在2015年就已被NSA所知。这揭示了AI在密码分析中的强大能力，也引发了对现有加密安全性的重新评估。",
+  "tags": [
+    "AI",
+    "密码学",
+    "ECC",
+    "网络安全",
+    "NSA"
+  ],
+  "relevance_score": 0.8,
+  "category": "tool",
+  "key_insight": "AI能够独立重新发现已知的密码攻击，表明AI在安全研究中的潜力，也提示保密信息可能被AI推导。"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-05-031",
+  "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+  "collected_at": "2026-12-05T04:54:50.450694+00:00",
+  "summary": "文章探讨了AI视频生成技术的最新进展：2026年，视频工具能够以真实世界拍摄的镜头为锚点，生成看似真实但来自虚构相机角度的视频。这种技术（如World Labs、Atlas、Higgsfield、Seedance等）利用高斯泼溅等3D重建方法，从真实视频中提取场景结构，再生成全新视角，使得真假视频的界限愈发模糊。这不仅是生成能力的提升，更对真实性验证和媒体信任构成严峻挑战。",
+  "tags": [
+    "AI视频生成",
+    "深度伪造",
+    "高斯泼溅",
+    "世界模型",
+    "媒体真实性"
+  ],
+  "relevance_score": 0.9,
+  "category": "video_generation",
+  "key_insight": "AI视频生成正从纯合成转向基于真实镜头的场景重构，使伪造视频与真实视频的区分变得几乎不可能。"
+}

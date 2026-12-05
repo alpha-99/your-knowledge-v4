@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-05-001",
+  "title": "firecrawl/firecrawl",
+  "source": "github",
+  "url": "https://github.com/firecrawl/firecrawl",
+  "collected_at": "2026-12-05T04:54:50.446835+00:00",
+  "summary": "Firecrawl是一个开源的知识基础设施，旨在为AI智能体提供连接网络和知识库（Alexandria）的能力。它提供网页抓取、爬虫、搜索和内容提取功能，将网页转换为适合LLM的格式（如Markdown），支持RAG和智能体应用。通过API和SDK，开发者可以轻松集成，使智能体能够访问实时网络信息和大规模知识库，提升智能体的认知能力。",
+  "tags": [
+    "web scraping",
+    "knowledge infrastructure",
+    "RAG",
+    "agent",
+    "crawler",
+    "markdown",
+    "search"
+  ],
+  "relevance_score": 0.85,
+  "category": "tool",
+  "key_insight": "Firecrawl将网页抓取与知识库结合，为AI智能体提供实时网络访问和结构化知识检索的基础设施。"
+}

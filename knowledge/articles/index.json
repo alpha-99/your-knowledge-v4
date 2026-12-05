@@ -5024,5 +5024,229 @@
     "category": "ai-ethics",
     "relevance_score": 0.75,
     "path": "knowledge/articles/2026-12-04/2026-12-04-028.json"
+  },
+  {
+    "id": "2026-12-05-000",
+    "title": "NousResearch/hermes-agent",
+    "category": "agent",
+    "relevance_score": 0.82,
+    "path": "knowledge/articles/2026-12-05/2026-12-05-000.json"
+  },
+  {
+    "id": "2026-12-05-001",
+    "title": "firecrawl/firecrawl",
+    "category": "tool",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-05/2026-12-05-001.json"
+  },
+  {
+    "id": "2026-12-05-002",
+    "title": "langgenius/dify",
+    "category": "framework",
+    "relevance_score": 0.95,
+    "path": "knowledge/articles/2026-12-05/2026-12-05-002.json"
+  },
+  {
+    "id": "2026-12-05-003",
+    "title": "langchain-ai/langchain",
+    "category": "framework",
+    "relevance_score": 0.95,
+    "path": "knowledge/articles/2026-12-05/2026-12-05-003.json"
+  },
+  {
+    "id": "2026-12-05-004",
+    "title": "Shubhamsaboo/awesome-llm-apps",
+    "category": "agent",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-05/2026-12-05-004.json"
+  },
+  {
+    "id": "2026-12-05-005",
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-05/2026-12-05-005.json"
+  },
+  {
+    "id": "2026-12-05-006",
+    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "category": "tool",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-05/2026-12-05-006.json"
+  },
+  {
+    "id": "2026-12-05-007",
+    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+    "category": "tool",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-05/2026-12-05-007.json"
+  },
+  {
+    "id": "2026-12-05-008",
+    "title": "Ephyra: A new agentic property-based testing library to find the bugs you missed",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-05/2026-12-05-008.json"
+  },
+  {
+    "id": "2026-12-05-009",
+    "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-05/2026-12-05-009.json"
+  },
+  {
+    "id": "2026-12-05-010",
+    "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-05/2026-12-05-010.json"
+  },
+  {
+    "id": "2026-12-05-011",
+    "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-05/2026-12-05-011.json"
+  },
+  {
+    "id": "2026-12-05-012",
+    "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-05/2026-12-05-012.json"
+  },
+  {
+    "id": "2026-12-05-013",
+    "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+    "category": "agent",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-05/2026-12-05-013.json"
+  },
+  {
+    "id": "2026-12-05-014",
+    "title": "TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-05/2026-12-05-014.json"
+  },
+  {
+    "id": "2026-12-05-015",
+    "title": "Expanding AI access for California’s public servants",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-05/2026-12-05-015.json"
+  },
+  {
+    "id": "2026-12-05-016",
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "category": "agent",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-05/2026-12-05-016.json"
+  },
+  {
+    "id": "2026-12-05-017",
+    "title": "How we measure alignment",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-05/2026-12-05-017.json"
+  },
+  {
+    "id": "2026-12-05-018",
+    "title": "Measuring model capabilities for pacing the frontier - Anthropic",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-05/2026-12-05-018.json"
+  },
+  {
+    "id": "2026-12-05-019",
+    "title": "Looking back on the 2026 midterms - Anthropic",
+    "category": "llm",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-05/2026-12-05-019.json"
+  },
+  {
+    "id": "2026-12-05-020",
+    "title": "Containing AI agents with honeytokens - Anthropic",
+    "category": "agent",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-05/2026-12-05-020.json"
+  },
+  {
+    "id": "2026-12-05-021",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "category": "model",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-05/2026-12-05-021.json"
+  },
+  {
+    "id": "2026-12-05-022",
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-05/2026-12-05-022.json"
+  },
+  {
+    "id": "2026-12-05-023",
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-05/2026-12-05-023.json"
+  },
+  {
+    "id": "2026-12-05-024",
+    "title": "Toward goal-oriented agent improvement with LangSmith Engine",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-05/2026-12-05-024.json"
+  },
+  {
+    "id": "2026-12-05-025",
+    "title": "Fine-tuning an open model on our docs agent's traces",
+    "category": "llm",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-05/2026-12-05-025.json"
+  },
+  {
+    "id": "2026-12-05-026",
+    "title": "Evaluating OpenWiki with WikiBench",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-05/2026-12-05-026.json"
+  },
+  {
+    "id": "2026-12-05-027",
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-05/2026-12-05-027.json"
+  },
+  {
+    "id": "2026-12-05-028",
+    "title": "The latest AI news we announced in November 2026",
+    "category": "framework",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-05/2026-12-05-028.json"
+  },
+  {
+    "id": "2026-12-05-029",
+    "title": "3 Gemini holiday trends — and prompts to try",
+    "category": "llm",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-05/2026-12-05-029.json"
+  },
+  {
+    "id": "2026-12-05-030",
+    "title": "DoorDash systems were hacked using ‘automated AI tools’",
+    "category": "tool",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-05/2026-12-05-030.json"
+  },
+  {
+    "id": "2026-12-05-031",
+    "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+    "category": "video_generation",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-05/2026-12-05-031.json"
   }
 ]

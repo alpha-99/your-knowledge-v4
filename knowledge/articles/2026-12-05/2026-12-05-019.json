@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-05-019",
+  "title": "Looking back on the 2026 midterms - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qX0RRaWRJUzB0V2FOd1ltZWtfTUI4eENWTlZLSHBLMVNjZjFPYmx2TjRRUHAyVVRlbng1dF9hb0R4OTlrcE43NkhFQzI1SUdtdnZ2QmpmTXpPWXpi?oc=5",
+  "collected_at": "2026-12-05T04:54:50.450694+00:00",
+  "summary": "本文是Anthropic对2026年中期选举的回顾，探讨了AI大模型在选举周期中的影响。文章分析了AI生成内容对选民信息环境的干扰，以及Anthropic在选举期间采取的安全措施，如限制政治相关查询、加强内容检测等。同时，文章反思了AI在民主进程中的双重角色：既是提高效率的工具，也是传播虚假信息的潜在风险。最后，Anthropic呼吁行业合作，建立选举AI安全标准。",
+  "tags": [
+    "election",
+    "AI safety",
+    "misinformation"
+  ],
+  "relevance_score": 0.7,
+  "category": "llm",
+  "key_insight": "AI在选举中既是工具也是风险，需平衡创新与安全。"
+}

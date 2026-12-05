@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-05-004",
+  "title": "Shubhamsaboo/awesome-llm-apps",
+  "source": "github",
+  "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+  "collected_at": "2026-12-05T04:54:50.446840+00:00",
+  "summary": "这是一个精选的免费开源项目集合，包含100多个基于大语言模型（LLM）的AI代理、代理技能和检索增强生成（RAG）应用。项目旨在为开发者提供可直接使用的示例和工具，涵盖从简单聊天机器人到复杂多代理系统的各种应用场景。每个示例都附有代码和说明，便于学习和快速原型开发。该项目是探索LLM应用开发、了解最新AI技术趋势的宝贵资源。",
+  "tags": [
+    "llm",
+    "agent",
+    "rag",
+    "open-source",
+    "awesome-list"
+  ],
+  "relevance_score": 0.9,
+  "category": "agent",
+  "key_insight": "一个涵盖100多个免费开源LLM代理和RAG应用的精选列表，是快速学习和构建AI应用的实用资源库。"
+}
