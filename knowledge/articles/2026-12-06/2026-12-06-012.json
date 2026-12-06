@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-06-012",
+  "title": "Sierra completes 3 months of work in 2 days with Codex",
+  "source": "OpenAI Blog",
+  "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+  "collected_at": "2026-12-06T04:32:40.399425+00:00",
+  "summary": "Sierra公司利用OpenAI的Codex编码代理，在短短2天内完成了原本预计3个月的内部AI平台开发工作。该平台旨在帮助员工快速查找信息、准备会议、发布代码等，显著提升了内部运营效率。通过Codex的自动化能力，Sierra成功构建并扩展了AI平台，展示了AI编码代理在加速软件开发、降低工程成本方面的巨大潜力。",
+  "tags": [
+    "Codex",
+    "AI平台",
+    "内部工具",
+    "效率提升",
+    "编码代理"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "利用AI编码代理可大幅缩短内部平台开发周期，将数月工作压缩至数天。"
+}

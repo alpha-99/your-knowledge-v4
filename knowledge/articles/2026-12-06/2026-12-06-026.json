@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-06-026",
+  "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+  "collected_at": "2026-12-06T04:32:40.399425+00:00",
+  "summary": "Odyssey CEO Oliver Cameron在AWS re:Invent大会的Decoder播客中，介绍了其公司开发的世界模型技术。该技术旨在让AI理解物理世界，并控制机器人和机械装置。Cameron拥有多年自动驾驶经验，他探讨了从自动驾驶到通用机器人控制的演进，强调世界模型在预测物理交互和规划动作中的核心作用，并展望了AI在现实世界自动化中的广阔应用前景。",
+  "tags": [
+    "世界模型",
+    "机器人控制",
+    "自动驾驶"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "世界模型是连接AI与物理世界的关键，通过预测环境动态实现机器人自主控制。"
+}

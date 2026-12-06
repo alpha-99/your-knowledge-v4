@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-06-008",
+  "title": "Ephyra: A new agentic property-based testing library to find the bugs you missed",
+  "source": "Lobsters AI/ML",
+  "url": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/",
+  "collected_at": "2026-12-06T04:32:40.399425+00:00",
+  "summary": "Ephyra 是 Datadog 推出的新型代理式属性测试库，结合大语言模型（LLM）与属性测试（property-based testing）方法，自动生成测试用例并探索程序边界条件，以发现传统测试遗漏的缺陷。它利用智能体（agent）自主推理、生成输入、执行测试并分析失败原因，减少人工编写测试的工作量，提高测试覆盖率与缺陷检测效率。该库面向 AI 辅助软件测试场景，尤其适合复杂状态机、协议解析器及数据密集型应用。",
+  "tags": [
+    "agentic-testing",
+    "property-based-testing",
+    "LLM",
+    "software-testing",
+    "Datadog"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "Ephyra 将 LLM 驱动的智能体与属性测试结合，实现自动化测试用例生成与边界探索，显著提升缺陷发现能力。"
+}

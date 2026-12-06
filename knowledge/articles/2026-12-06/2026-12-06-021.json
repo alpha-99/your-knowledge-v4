@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-06-021",
+  "title": "Evaluating OpenWiki with WikiBench",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/evaluating-openwiki-with-wikibench",
+  "collected_at": "2026-12-06T04:32:40.399425+00:00",
+  "summary": "LangChain 博客介绍了 WikiBench，一个用于评估生成的 wiki 文档是否有助于编码代理的基准。实验表明，将生成的 wiki 与源代码配对使用，相比仅使用源代码，编码代理的得分更高，且成本更低。这表明为编码代理提供结构化的文档（如 wiki）能显著提升其性能，同时降低推理成本。",
+  "tags": [
+    "coding agent",
+    "wiki",
+    "evaluation",
+    "RAG",
+    "documentation"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "为编码代理提供生成的 wiki 文档可提升性能并降低成本。"
+}

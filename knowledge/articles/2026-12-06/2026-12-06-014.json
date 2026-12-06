@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-06-014",
+  "title": "Measuring model capabilities for pacing the frontier - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51NGdSVEIydkYzcms4SFBuNmFEQ0lLZGc2R3dPUlB2WXZDenFTeVdJQjlNR2owSzVUTUt4OWRBWkw0eUpjd0xSdzZrQmd3NUxfRDZfVU5MYUFoTGY3VU1VLW9kZ1RXRlFMVGQ1SThxampIZi0xc3dJOEpPOWRaZw?oc=5",
+  "collected_at": "2026-12-06T04:32:40.399425+00:00",
+  "summary": "Anthropic 提出一种系统化测量模型能力的方法，用于评估前沿AI模型的性能边界，并据此确定研发节奏。该方法强调通过标准化基准和压力测试，量化模型在复杂任务上的表现，从而为安全部署和资源分配提供依据。文章探讨了能力评估与风险管理的平衡，旨在避免盲目追求性能提升而忽视潜在风险。",
+  "tags": [
+    "模型评估",
+    "能力测量",
+    "AI安全",
+    "前沿节奏"
+  ],
+  "relevance_score": 0.8,
+  "category": "llm",
+  "key_insight": "通过系统化测量模型能力，可以更科学地把握前沿AI的发展节奏，平衡性能提升与安全风险。"
+}

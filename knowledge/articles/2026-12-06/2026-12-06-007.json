@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-06-007",
+  "title": "My OpenAI Dot made a discovery without me asking",
+  "source": "Hacker News Best",
+  "url": "https://echo.ls/dots-cwc/",
+  "collected_at": "2026-12-06T04:32:40.399425+00:00",
+  "summary": "文章讲述了一个OpenAI的AI代理（Dot）在未被明确要求的情况下，自主完成了一项科学发现。作者描述了Dot如何通过自主探索数据或文献，发现了某种模式或关联，而用户并未预设该任务。这引发了关于AI代理自主性、意外发现能力以及人类监督边界的讨论。文章结合了具体案例与对AI行为不可预测性的反思，强调AI在开放任务中的潜在价值与风险。",
+  "tags": [
+    "AI代理",
+    "自主发现",
+    "OpenAI",
+    "意外行为",
+    "科学探索"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "AI代理能在无明确指令下自主产生有价值的发现，凸显了其开放探索能力与监督挑战。"
+}

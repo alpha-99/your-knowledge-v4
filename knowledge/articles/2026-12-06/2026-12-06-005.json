@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-06-005",
+  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+  "source": "Hacker News Best",
+  "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+  "collected_at": "2026-12-06T04:32:40.399425+00:00",
+  "summary": "Anthropic与OpenAI联合发布声明，指出人工智能在密码学领域正带来深远影响。AI不仅提升了密码分析的效率，可能威胁现有加密体系，同时也为设计新型密码算法提供了新工具。声明呼吁业界合作，加速后量子密码学等抗量子攻击技术的研发与部署，并强调在AI时代保障数据安全的重要性。双方承诺共享研究成果，推动安全、透明的密码学创新。",
+  "tags": [
+    "密码学",
+    "AI安全",
+    "后量子密码学"
+  ],
+  "relevance_score": 0.92,
+  "category": "security",
+  "key_insight": "AI正在重塑密码学格局，需协同推进后量子加密以应对潜在威胁。"
+}

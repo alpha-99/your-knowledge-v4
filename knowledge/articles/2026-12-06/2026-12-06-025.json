@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-06-025",
+  "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+  "collected_at": "2026-12-06T04:32:40.399425+00:00",
+  "summary": "OpenAI和Anthropic联合声明，分别发现互联网安全底层密码学中的弱点，这些缺陷根植于当前密码系统的数学基础。公司立即向美国政府披露，并承认他们是文中提到的“前沿SI公司”。这提示现有加密体系可能面临风险，需推动后量子密码学等新标准。",
+  "tags": [
+    "密码学",
+    "安全",
+    "量子计算"
+  ],
+  "relevance_score": 0.8,
+  "category": "security",
+  "key_insight": "AI巨头发现现有密码学基础存在弱点，凸显了向抗量子加密迁移的紧迫性。"
+}
