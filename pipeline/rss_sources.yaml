@@ -24,13 +24,15 @@ sources:
 
   # ── AI 研究 ──
   - name: "arXiv cs.AI"
-    url: "https://rss.arxiv.org/rss/cs.AI"
+    # 用 export API 而非 rss.arxiv.org：后者返回 1.9MB 全量列表，
+    # 采集器只需 limit 条，慢链路上 15s 超时会拖成间歇性取空
+    url: "https://export.arxiv.org/api/query?search_query=cat:cs.AI&max_results=10&sortBy=submittedDate&sortOrder=descending"
     category: "AI研究"
     enabled: true
-    limit: 5             # 源级配置优先于全局配置：论文量大，固定抓 10 条
+    limit: 10             # 源级配置优先于全局配置：论文量大，固定抓 10 条
 
   - name: "arXiv cs.CL"
-    url: "https://rss.arxiv.org/rss/cs.CL"
+    url: "https://export.arxiv.org/api/query?search_query=cat:cs.CL&max_results=3&sortBy=submittedDate&sortOrder=descending"
     category: "AI研究"
     enabled: false # 量太大，按需开启
     limit: 3
