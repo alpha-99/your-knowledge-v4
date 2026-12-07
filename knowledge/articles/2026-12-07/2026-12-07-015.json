@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-07-015",
+  "title": "Containing AI agents with honeytokens - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LMGRTd0hTMFhiVGZ6bXZQaV9qdlhwTTF6WnNZbndLRWlpY3VZMkZ5MGVNM0JnbDBhVlFkZU1hUDZUZmJYRmNWemtiS0JldnFuWWhaM0E0U0NfQQ?oc=5",
+  "collected_at": "2026-12-07T04:52:52.966357+00:00",
+  "summary": "Anthropic提出一种利用蜜罐令牌（honeytokens）来遏制AI代理的新方法。该方法将诱饵凭证嵌入到代理的上下文中，当代理尝试使用这些令牌时，系统即可检测到异常行为，从而及时阻断潜在恶意操作。这种技术为AI代理的安全防护提供了主动防御手段，有助于防止代理被提示注入攻击或越权访问敏感资源。",
+  "tags": [
+    "AI安全",
+    "蜜罐令牌",
+    "代理遏制"
+  ],
+  "relevance_score": 0.9,
+  "category": "agent",
+  "key_insight": "通过蜜罐令牌检测AI代理的越权行为，实现主动安全遏制。"
+}

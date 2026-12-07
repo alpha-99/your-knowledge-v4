@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-07-008",
+  "title": "Intel Xe3 vs Apple M2 bfloat16 gap",
+  "source": "Lobsters AI/ML",
+  "url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/",
+  "collected_at": "2026-12-07T04:52:52.966357+00:00",
+  "summary": "本文分析了Intel Xe3 GPU与Apple M2芯片在bfloat16精度下的性能差距。通过基准测试发现，Intel Xe3在矩阵运算吞吐量上显著低于Apple M2，主要归因于架构设计差异、内存带宽瓶颈以及软件栈优化不足。文章深入探讨了硬件规格对比、功耗效率以及AI工作负载的实际表现，并提出了针对Intel未来架构的改进建议。该研究对理解异构计算平台在AI推理中的性能差异具有参考价值。",
+  "tags": [
+    "Intel Xe3",
+    "Apple M2",
+    "bfloat16",
+    "GPU性能",
+    "AI加速"
+  ],
+  "relevance_score": 0.7,
+  "category": "hardware",
+  "key_insight": "Intel Xe3在bfloat16性能上落后于Apple M2，主要源于架构和软件优化差距。"
+}

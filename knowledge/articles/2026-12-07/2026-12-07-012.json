@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-07-012",
+  "title": "Sierra completes 3 months of work in 2 days with Codex",
+  "source": "OpenAI Blog",
+  "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+  "collected_at": "2026-12-07T04:52:52.966357+00:00",
+  "summary": "Sierra利用OpenAI的Codex在两天内完成了原本需三个月的内部AI平台开发工作。该平台帮助员工快速查找信息、准备会议、辅助代码编写等，显著提升了内部运营效率。案例展示了Codex在加速企业级AI应用落地中的潜力，通过自动化编码和集成能力，大幅缩短开发周期。",
+  "tags": [
+    "Codex",
+    "内部AI平台",
+    "效率提升"
+  ],
+  "relevance_score": 0.85,
+  "category": "tool",
+  "key_insight": "Codex将三个月的开发工作压缩至两天，证明AI编码工具能极大加速企业级AI应用的构建与扩展。"
+}

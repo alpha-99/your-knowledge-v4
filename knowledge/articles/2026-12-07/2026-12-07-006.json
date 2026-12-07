@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-07-006",
+  "title": "LLM UI smells and how to avoid them",
+  "source": "Hacker News Best",
+  "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+  "collected_at": "2026-12-07T04:52:52.966357+00:00",
+  "summary": "本文探讨了LLM（大语言模型）用户界面中常见的“坏味道”（smells），即设计缺陷或反模式，例如过度依赖聊天窗口、缺乏上下文管理、输出不透明、无错误恢复机制等。文章列举了具体问题，并提出了改进建议，如采用结构化输出、提供可解释性、允许用户编辑和迭代、以及设计更符合任务需求的交互模式。目标是帮助开发者构建更直观、可控且高效的LLM应用界面，避免用户困惑和挫败感。",
+  "tags": [
+    "LLM UI",
+    "设计模式",
+    "反模式"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "LLM UI设计应避免将模型视为黑盒，需通过可解释性、用户控制和迭代反馈来提升可用性。"
+}

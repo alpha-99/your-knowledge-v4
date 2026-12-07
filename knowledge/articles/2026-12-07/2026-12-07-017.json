@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-07-017",
+  "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/qwen4",
+  "collected_at": "2026-12-07T04:52:52.966357+00:00",
+  "summary": "Qwen 4是新一代端侧大模型，旨在将前沿智能部署在设备上。文章介绍了该模型通过架构优化、量化压缩和推理加速技术，在保持强大语言理解与生成能力的同时，显著降低计算资源和内存占用，使其能够流畅运行于手机、PC等终端设备。模型支持多模态输入，并针对端侧场景进行了专项调优，在多项基准测试中展现出与云端大模型接近的性能，同时具备低延迟、高隐私保护的优势。文章还提供了部署指南和性能数据，为开发者将Qwen 4集成到实际应用提供了参考。",
+  "tags": [
+    "Qwen",
+    "端侧模型",
+    "高效推理"
+  ],
+  "relevance_score": 0.9,
+  "category": "llm",
+  "key_insight": "Qwen 4通过架构与推理优化，将大模型能力高效压缩至端侧，实现性能与资源消耗的平衡。"
+}

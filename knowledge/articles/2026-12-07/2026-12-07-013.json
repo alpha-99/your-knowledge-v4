@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-07-013",
+  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90X09tUXlQQnU2emdNdXcycE5xWHVBTDV3aWdtZ1o2VWcxWTVGSk4tTnphU2ltTVVBZmZWbnlraGdSRTdyelNvTEd0M0ZhelpONmVRaHl3alkxUmpmS3p2WUNYQlB5VGZhVkFB?oc=5",
+  "collected_at": "2026-12-07T04:52:52.966357+00:00",
+  "summary": "Anthropic与OpenAI联合发表声明，就近期密码学领域的突破性进展进行讨论。声明强调，随着量子计算等技术的发展，现有加密标准面临严峻挑战，AI公司需提前部署抗量子加密方案，以保护用户数据和模型安全。双方呼吁业界加强合作，共同应对未来安全威胁。",
+  "tags": [
+    "cryptography",
+    "AI safety",
+    "quantum computing"
+  ],
+  "relevance_score": 0.8,
+  "category": "security",
+  "key_insight": "AI公司需提前应对量子计算对现有加密的威胁，确保AI系统安全。"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-07-023",
+  "title": "The latest AI news we announced in November 2026",
+  "source": "Google AI Blog",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+  "collected_at": "2026-12-07T04:52:52.966357+00:00",
+  "summary": "Google AI在2026年11月发布多项更新，涵盖大语言模型、多模态理解、智能体框架及开发工具。重点包括Gemini系列模型的能力提升、Gemma开源模型的迭代、AI Studio新功能以及面向开发者的新API。这些更新旨在增强AI的推理、多模态交互和实际应用能力，推动AI技术更广泛地落地。",
+  "tags": [
+    "Google AI",
+    "多模态",
+    "模型更新"
+  ],
+  "relevance_score": 0.9,
+  "category": "llm",
+  "key_insight": "Google AI持续通过模型与工具双轮驱动，强化多模态与智能体能力。"
+}

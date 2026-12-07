@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-07-025",
+  "title": "YouTube is demonetizing AI music",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+  "collected_at": "2026-12-07T04:52:52.966357+00:00",
+  "summary": "YouTube宣布对其平台上的AI生成音乐进行去货币化处理，继Tidal和Deezer之后，进一步限制完全由AI生成的音乐进入版税池。同时，YouTube推出新的肖像检测工具，用于标记盗用艺术家声音的AI模仿者。此举反映了主流平台对AI生成内容版权问题的关注，通过经济手段和技术工具保护原创艺术家的权益，并推动AI内容监管的标准化。",
+  "tags": [
+    "AI音乐",
+    "版权保护",
+    "内容检测"
+  ],
+  "relevance_score": 0.7,
+  "category": "tool",
+  "key_insight": "平台通过去货币化和肖像检测工具，构建了经济与技术双重防线，以遏制AI生成内容对原创艺术家权益的侵害。"
+}

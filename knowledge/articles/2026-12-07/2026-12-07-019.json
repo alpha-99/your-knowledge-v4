@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-07-019",
+  "title": "The unreasonable effectiveness of ticketing systems for agents",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
+  "collected_at": "2026-12-07T04:52:52.966357+00:00",
+  "summary": "文章探讨了ticketing系统（工单系统）在AI Agent工作流中的意外有效性。作者Harrison Chase指出，工单系统能有效管理任务状态、优先级和归属，尤其适合需要人类与Agent协作的场景。当人类创建工单、Agent执行时，系统提供了清晰的任务边界和可追溯性；当Agent创建工单、人类执行时，则能实现自主任务分配和异常上报。工单系统本质上是一种结构化记忆和协调机制，能防止Agent陷入混乱，并支持长期运行、可恢复的工作流。",
+  "tags": [
+    "ticketing",
+    "agent",
+    "workflow",
+    "human-in-the-loop",
+    "task management"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "工单系统通过结构化任务状态和归属，为Agent提供了可靠的协调机制，尤其适用于人机协作的复杂工作流。"
+}

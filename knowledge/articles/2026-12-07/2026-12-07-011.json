@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-07-011",
+  "title": "Expanding AI access for California’s public servants",
+  "source": "OpenAI Blog",
+  "url": "https://openai.com/index/expanding-ai-access-california-government",
+  "collected_at": "2026-12-07T04:52:52.966357+00:00",
+  "summary": "OpenAI宣布与加州政府合作，为符合条件的加州州和地方机构提供ChatGPT Enterprise访问，免除每用户每月平台费用，并给予50%的使用折扣。此举旨在降低公共部门采用AI的门槛，提升公务员工作效率。该计划涵盖多个应用场景，如文档处理、数据分析等，并强调数据隐私和安全。通过这一合作，加州政府希望推动AI在公共服务中的广泛应用，同时为其他州提供参考。",
+  "tags": [
+    "ChatGPT Enterprise",
+    "California",
+    "government",
+    "AI access",
+    "public sector"
+  ],
+  "relevance_score": 0.7,
+  "category": "llm",
+  "key_insight": "OpenAI通过免除平台费和折扣，降低政府采用AI的门槛，推动公共部门AI应用。"
+}

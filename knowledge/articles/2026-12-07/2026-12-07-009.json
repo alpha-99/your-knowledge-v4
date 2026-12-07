@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-07-009",
+  "title": "How we sped up Forester by 10x",
+  "source": "Lobsters AI/ML",
+  "url": "https://www.forester-notes.org/K9UX/",
+  "collected_at": "2026-12-07T04:52:52.966357+00:00",
+  "summary": "Forester 是一个笔记管理工具，团队通过系统性的性能分析，定位到数据库查询和渲染瓶颈，采用索引优化、缓存策略和异步处理等手段，成功将响应速度提升 10 倍。文章详细记录了优化前后的对比数据，并分享了可复用的性能调优方法论。",
+  "tags": [
+    "性能优化",
+    "数据库",
+    "缓存",
+    "索引",
+    "笔记工具"
+  ],
+  "relevance_score": 0.75,
+  "category": "tool",
+  "key_insight": "通过精准定位瓶颈并实施针对性优化（如索引、缓存），可以显著提升工具性能，实现数量级的加速。"
+}

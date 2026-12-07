@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-07-000",
+  "title": "NousResearch/hermes-agent",
+  "source": "github",
+  "url": "https://github.com/NousResearch/hermes-agent",
+  "collected_at": "2026-12-07T04:52:52.961254+00:00",
+  "summary": "NousResearch/hermes-agent 是一个由 NousResearch 开发的开源 AI 代理框架，旨在构建能够随用户共同成长的智能体。该框架基于 Hermes 系列大语言模型，强调个性化记忆与持续学习能力，使代理能够从交互中积累知识、适应用户偏好，并随时间推移提升服务质量。它提供灵活的扩展接口，支持自定义工具、记忆存储和策略优化，适用于个人助理、自动化工作流等场景。项目名称中的“grows with you”体现了其核心设计理念：代理并非静态，而是通过用户反馈和上下文学习不断进化，实现真正的个性化体验。",
+  "tags": [
+    "agent",
+    "framework",
+    "memory",
+    "personalization",
+    "LLM"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "通过持续学习和记忆机制，使 AI 代理能够随用户需求成长，实现个性化交互。"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-07-007",
+  "title": "The bitter lesson for agent memory",
+  "source": "Hacker News Best",
+  "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+  "collected_at": "2026-12-07T04:52:52.966357+00:00",
+  "summary": "文章借用Rich Sutton的《苦涩的教训》观点，探讨智能体记忆系统的设计哲学。作者认为，当前许多智能体记忆方案过度依赖人工设计的复杂结构（如记忆图谱、分层摘要），但真正持久有效的方向应是利用大规模数据驱动的通用学习与检索机制，让模型从经验中自动学习如何记忆和遗忘。文章强调，随着算力和数据增长，通用方法终将超越手工工程，智能体记忆应回归简单、可扩展的底层原则。",
+  "tags": [
+    "agent memory",
+    "bitter lesson",
+    "scaling laws",
+    "memory architecture",
+    "RL"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "智能体记忆应依赖通用学习与检索，而非手工设计的复杂结构，这是扩展定律下的必然选择。"
+}

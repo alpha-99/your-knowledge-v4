@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-07-010",
+  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+  "source": "OpenAI Blog",
+  "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+  "collected_at": "2026-12-07T04:52:52.966357+00:00",
+  "summary": "OpenAI与Anthropic联合声明，指出当前部分在线使用的密码学算法存在弱点，可能受到近期密码学进展的影响。他们强调NIST发布的后量子密码学标准（如ML-KEM、ML-DSA等）不受这些弱点影响，并呼吁业界加速采用这些标准，以提升长期安全性。声明体现了AI前沿实验室对网络安全和未来量子计算威胁的重视，旨在推动行业向抗量子密码学迁移。",
+  "tags": [
+    "post-quantum",
+    "cryptography",
+    "security",
+    "NIST",
+    "OpenAI"
+  ],
+  "relevance_score": 0.7,
+  "category": "security",
+  "key_insight": "后量子密码标准不受近期密码学弱点影响，业界应加速采用以应对量子威胁。"
+}

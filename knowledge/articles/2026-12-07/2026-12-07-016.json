@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-07-016",
+  "title": "Ash: a leading Physical AI model built for the edge",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+  "collected_at": "2026-12-07T04:52:52.966357+00:00",
+  "summary": "Ash是一个面向边缘设备的物理AI模型，旨在实现紧凑高效的机器人智能。它采用轻量级架构，结合多模态感知和强化学习，能在低功耗硬件上实时运行。该模型强调在物理世界中的交互能力，适用于移动机器人、机械臂等场景。通过模型压缩和量化技术，Ash在保持性能的同时大幅降低计算需求，为边缘物理AI应用提供新范式。",
+  "tags": [
+    "物理AI",
+    "边缘计算",
+    "机器人",
+    "轻量模型",
+    "多模态"
+  ],
+  "relevance_score": 0.85,
+  "category": "model",
+  "key_insight": "Ash通过紧凑的架构设计，将物理AI能力部署到边缘设备，实现实时机器人控制。"
+}
