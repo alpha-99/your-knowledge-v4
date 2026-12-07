@@ -31,6 +31,24 @@ def organize_node(state: KBState) -> dict:
 
     qualified = [a for a in analyses if a.get("relevance_score", 0) >= relevance_threshold]
 
+    # 诊断日志：把"抓到了但被门槛滤掉"的条目打出来。
+    # 不打印就没法区分"数据源取空"和"评分不达标被整批丢弃"——
+    # 实测 arXiv 论文常因 relevance_score 低于门槛整天 0 条入库，而抓取日志是干净的。
+    dropped = [a for a in analyses if a.get("relevance_score", 0) < relevance_threshold]
+    for a in dropped:
+        print(
+            f"[Organizer] 低于门槛 {relevance_threshold} 已过滤: "
+            f"[{a.get('source', '?')}] score={a.get('relevance_score', 0)} "
+            f"{a.get('title', '')[:60]}"
+        )
+    if dropped:
+        by_source: dict[str, int] = {}
+        for a in dropped:
+            src = a.get("source", "?")
+            by_source[src] = by_source.get(src, 0) + 1
+        summary = ", ".join(f"{k}={v}" for k, v in sorted(by_source.items()))
+        print(f"[Organizer] 共过滤 {len(dropped)} 条 (门槛 {relevance_threshold}): {summary}")
+
     seen_urls: set[str] = set()
     unique: list[dict] = []
     for item in qualified:
