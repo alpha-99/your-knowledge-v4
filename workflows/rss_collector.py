@@ -5,13 +5,16 @@ RSS 多数据源采集模块 — 读取 pipeline/rss_sources.yaml 配置并抓�
 1. 用 PyYAML 读取数据源配置，只采集 enabled: true 的源
 2. 用标准库 xml.etree.ElementTree 解析 RSS 2.0 / Atom，不引入第三方依赖
 3. 每个源独立容错：单个源网络/解析失败只记录日志并跳过，不中断整个采集
-4. 输出与 GitHub 采集相同的 source 结构，可直接进入 analyze 节点
-5. 文本字段同样经过 tests.security.sanitize_input 清洗（防注入）
-6. 每源采集条数为两层配置：源级 limit 优先，未配置回退全局 per_source_limit
+4. 429 限流 / 5xx / 超时会重试（尊重 Retry-After，等待封顶），避免单个源
+   被限流就整天取空——arXiv export API 按 IP 限流，Actions 出口 IP 池易撞
+5. 输出与 GitHub 采集相同的 source 结构，可直接进入 analyze 节点
+6. 文本字段同样经过 tests.security.sanitize_input 清洗（防注入）
+7. 每源采集条数为两层配置：源级 limit 优先，未配置回退全局 per_source_limit
 """
 
 import os
 import re
+import time
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -165,6 +168,29 @@ def parse_feed(xml_bytes: bytes) -> list[dict]:
 _SNIPPET_TAG_RE = re.compile(r"<[^>]+>")
 _SNIPPET_WS_RE = re.compile(r"\s+")
 
+# ── 重试策略 ────────────────────────────────────────────────────
+# 值得重试的 HTTP 状态码：429（限流）与 5xx（服务端瞬时故障）。
+# arXiv export API 按 IP 限流，而 GitHub Actions 的出口 IP 池是多工作流共用，
+# 很容易被别的作业先撞满配额——此时一次重试往往就能拿到数据。
+_RETRYABLE_HTTP = frozenset({429, 500, 502, 503, 504})
+_MAX_ATTEMPTS = 3      # 每源最多尝试次数（含首次请求）
+_RETRY_AFTER_CAP = 120  # 单次等待上限（秒）：每日任务总超时 15 分钟，不能无限等
+_RETRY_BACKOFF = 5     # 超时/连接失败、或 Retry-After 缺失/非法时的退避秒数
+
+
+def _retry_wait_seconds(error: urllib.error.HTTPError) -> int:
+    """按响应头 Retry-After 计算重试等待秒数
+
+    Retry-After 缺失、不是纯数字（HTTP-date 形式）或超出上限时，
+    回退到固定退避并夹在 [1, _RETRY_AFTER_CAP] 内。
+    """
+    raw = error.headers.get("Retry-After", "") if error.headers else ""
+    try:
+        wait = int(raw)
+    except (TypeError, ValueError):
+        wait = _RETRY_BACKOFF
+    return max(1, min(wait, _RETRY_AFTER_CAP))
+
 
 def _body_snippet(error: urllib.error.HTTPError, limit: int = 200) -> str:
     """取失败响应的正文片段（去标签后的可读文本，最多 limit 字符）
@@ -184,32 +210,49 @@ def fetch_feed(feed: dict, per_feed_limit: int = DEFAULT_PER_FEED_LIMIT) -> tupl
     """抓取单个 feed，返回 (条目列表, 错误码 0/1)
 
     单源容错：任何异常只记录日志，不抛出，避免中断整个采集。
-    失败时把 HTTP 状态码 / Retry-After / 正文片段打进日志，
+    429 限流 / 5xx / 超时会在 _MAX_ATTEMPTS 次内重试（尊重 Retry-After，
+    等待时长封顶 _RETRY_AFTER_CAP），其余错误立即失败。
+    最终失败时把 HTTP 状态码 / Retry-After / 正文片段打进日志，
     这样每日采集的 run log 里就能直接看出是 404、429 限流还是网络超时。
     """
     name = feed.get("name", "?")
     url = feed["url"]
-    try:
-        req = urllib.request.Request(url, headers={"User-Agent": "your-knowledge/4.0"})
-        with urllib.request.urlopen(req, timeout=15) as resp:
-            raw = resp.read()
-        items = parse_feed(raw)
-        return items[:per_feed_limit], 0
-    except urllib.error.HTTPError as e:
-        # HTTP 有应答但非 2xx：把判罚细节记出来
-        retry_after = e.headers.get("Retry-After", "") if e.headers else ""
-        snippet = _body_snippet(e)
-        detail = f"[RSSCollector] 抓取失败 [{name}] {url}: HTTP {e.code} {e.reason}"
-        if retry_after:
-            detail += f", Retry-After={retry_after}s"
-        if snippet:
-            detail += f", body={snippet!r}"
-        print(detail)
-        return [], 1
-    except Exception as e:
-        # 连不上 / 超时 / 解析失败：带上异常类型，日志里能区分网络问题和解析问题
-        print(f"[RSSCollector] 抓取失败 [{name}] {url}: {type(e).__name__}: {e}")
-        return [], 1
+
+    for attempt in range(1, _MAX_ATTEMPTS + 1):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "your-knowledge/4.0"})
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                raw = resp.read()
+            return parse_feed(raw)[:per_feed_limit], 0
+        except urllib.error.HTTPError as e:
+            # HTTP 有应答但非 2xx：限流/服务端故障则重试，其余直接失败
+            retry_after = e.headers.get("Retry-After", "") if e.headers else ""
+            snippet = _body_snippet(e)
+            detail = f"[RSSCollector] 抓取失败 [{name}] {url}: HTTP {e.code} {e.reason}"
+            if retry_after:
+                detail += f", Retry-After={retry_after}s"
+            if snippet:
+                detail += f", body={snippet!r}"
+            if e.code in _RETRYABLE_HTTP and attempt < _MAX_ATTEMPTS:
+                wait = _retry_wait_seconds(e)
+                print(f"[RSSCollector] {detail}; 第 {attempt} 次尝试，{wait}s 后重试"
+                      f" (剩 {_MAX_ATTEMPTS - attempt} 次)")
+                time.sleep(wait)
+                continue
+            print(detail)
+            return [], 1
+        except Exception as e:
+            # 连不上 / 超时 / 解析失败：带上异常类型，日志里能区分网络问题和解析问题
+            if attempt < _MAX_ATTEMPTS:
+                print(f"[RSSCollector] 抓取异常 [{name}] {url}: {type(e).__name__}: {e}; "
+                      f"第 {attempt} 次尝试，{_RETRY_BACKOFF}s 后重试")
+                time.sleep(_RETRY_BACKOFF)
+                continue
+            print(f"[RSSCollector] 抓取失败 [{name}] {url}: {type(e).__name__}: {e}")
+            return [], 1
+
+    # 理论上不可达：循环内必定 return 或 continue 成功
+    return [], 1
 
 
 def collect_rss_sources(per_source_limit: int = DEFAULT_PER_FEED_LIMIT) -> tuple[list[dict], int]:

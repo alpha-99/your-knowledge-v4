@@ -64,9 +64,12 @@ def review_node(state: KBState) -> dict:
     max_iterations = int(plan.get("max_iterations", 3))
 
     if not analyses:
+        # feedback 必须留空：organizer 看到"有 feedback 且 iteration>0"就会把这批
+        # 条目整包发给 LLM 改写，空批也会触发一次无意义的调用
+        print("[Reviewer] 没有 analyses 需要审核，直接通过")
         return {
             "review_passed": True,
-            "review_feedback": "没有 analyses 需要审核",
+            "review_feedback": "",
             "iteration": iteration + 1,
             "cost_tracker": tracker,
         }
@@ -110,6 +113,10 @@ def review_node(state: KBState) -> dict:
         )
         tracker = accumulate_usage(tracker, usage)
 
+        # 模型偶尔返回 JSON 数组而非对象，显式判型，避免下面 .get 抛 AttributeError
+        if not isinstance(result, dict):
+            raise ValueError(f"审核结果不是 JSON 对象 (实际类型 {type(result).__name__})")
+
         feedback = result.get("feedback", "")
         scores = result.get("scores", {})
 
@@ -125,8 +132,12 @@ def review_node(state: KBState) -> dict:
     except Exception as e:
         passed = True
         weighted_score = PASS_THRESHOLD
-        feedback = f"审核 LLM 调用失败: {e}，自动通过"
-        print(f"[Reviewer] 审核失败，自动通过: {e}")
+        # 关键：失败自动通过时 feedback 必须留空。
+        # 否则 organizer 会把"失败原因"当成修改意见，把整批条目发给 LLM 改写
+        # （日志里那句"根据反馈修正失败: Expecting value"就是这么来的），
+        # 一旦哪天改写成功，最终条目就以 LLM 输出为准，条目数量和来源都可能漂移。
+        feedback = ""
+        print(f"[Reviewer] 审核失败，自动通过（不触发条目改写）: {e}")
 
     return {
         "review_passed": passed,
