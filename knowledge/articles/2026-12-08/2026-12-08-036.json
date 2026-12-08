@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-08-036",
+  "title": "Apple could build an App Store for AI agents",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+  "collected_at": "2026-12-08T08:49:38.748190+00:00",
+  "summary": "据彭博社Mark Gurman报道，苹果正加速将Siri升级为完全代理式AI聊天机器人，并计划整合第三方服务。最新消息暗示，苹果可能进一步推出一个专门面向AI代理的App Store，为第三方AI扩展提供独立分发渠道，类似于现有应用商店但针对代理生态。此举或为AI代理的商业化铺路，并强化苹果在AI领域的平台控制力。",
+  "tags": [
+    "Apple",
+    "AI Agent",
+    "App Store"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "苹果拟构建AI代理专属应用商店，通过平台化分发推动代理生态商业化。"
+}

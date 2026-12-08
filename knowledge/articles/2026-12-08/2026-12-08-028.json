@@ -1,17 +1,18 @@
 {
   "id": "2026-12-08-028",
-  "title": "Introducing mid-conversation instructions in the Gemini API",
-  "source": "Google AI Blog",
-  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-  "collected_at": "2026-12-08T07:36:04.242277+00:00",
-  "summary": "Google 在 Gemini API 中引入对话中途指令与工具变更功能（预览版），允许开发者在单次对话流中动态修改系统指令或切换工具，而无需重启会话。该能力基于新的会话状态管理机制，支持在用户与模型交互过程中实时调整行为，例如从检索工具切换到代码执行器，或更新安全策略。这提升了多轮对话的灵活性和任务适应性，为构建复杂代理工作流提供了基础，同时保持上下文连续性。",
+  "title": "The unreasonable effectiveness of ticketing systems for agents",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
+  "collected_at": "2026-12-08T08:49:38.748190+00:00",
+  "summary": "文章探讨了票务系统（ticketing systems）在AI智能体（agents）中的惊人有效性。作者Harrison Chase指出，票务系统之所以有效，关键在于谁创建工单（人类或智能体）以及谁执行工单。当人类创建工单、智能体执行时，系统能有效分解复杂任务并跟踪进度；当智能体创建工单时，则能实现自主任务规划和协调。文章分析了不同组合下的适用场景，并强调票务系统为智能体提供了结构化的任务管理、状态跟踪和错误恢复机制，从而显著提升复杂工作流的可靠性和可扩展性。",
   "tags": [
-    "Gemini API",
-    "对话管理",
-    "工具调用",
-    "动态指令"
+    "agent",
+    "ticketing",
+    "task-management",
+    "workflow",
+    "langchain"
   ],
-  "relevance_score": 0.9,
-  "category": "llm",
-  "key_insight": "对话中途动态修改指令和工具，使模型能根据实时需求调整行为，显著增强代理的灵活性和任务适应性。"
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "票务系统通过结构化的任务创建与执行分离，为智能体提供了可靠的复杂任务分解与协调机制。"
 }

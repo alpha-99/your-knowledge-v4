@@ -1,16 +1,18 @@
 {
   "id": "2026-12-08-016",
-  "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-  "source": "OpenAI Blog",
-  "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-  "collected_at": "2026-12-08T07:36:04.242277+00:00",
-  "summary": "OpenAI与Anthropic联合声明指出，当前部分在线使用的加密算法存在弱点，可能受到量子计算攻击，但NIST发布的后量子密码标准（如ML-KEM、ML-DSA等）不受影响。两家机构呼吁业界加快采用NIST后量子标准，以应对未来量子计算威胁。声明强调，尽管近期密码学进展揭示了现有方案的风险，但后量子标准已足够成熟，应优先部署。此举旨在推动行业标准化进程，确保长期数据安全。",
+  "title": "Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.11691v1",
+  "collected_at": "2026-12-08T08:49:38.748190+00:00",
+  "summary": "研究追踪教师模型自然错误，通过蒸馏、学生自采样本微调及RL三条后训练路径，发现模仿以1-p权重引入学生从未给出的标签，而选择类方法仅作用于学生已采样的标签。蒸馏会导入学生从未犯过的错误，选择则固化师生共有的错误并阻碍纠正，但准确率不降。审计学生部分同意的标签可移除79%额外错误标签，并在新问题上RL提升5.0分。",
   "tags": [
-    "后量子密码",
-    "NIST标准",
-    "量子计算威胁"
+    "知识蒸馏",
+    "错误传播",
+    "后训练",
+    "强化学习",
+    "模型对齐"
   ],
-  "relevance_score": 0.75,
-  "category": "security",
-  "key_insight": "OpenAI与Anthropic联合呼吁业界加速部署NIST后量子密码标准，以应对量子计算对现有加密体系的潜在威胁。"
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "蒸馏会以1-p权重导入学生从未给出的教师错误，而选择类训练只强化学生已采样的错误，审计部分同意的标签可显著减少错误传播。"
 }

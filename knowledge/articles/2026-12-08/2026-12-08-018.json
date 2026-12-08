@@ -1,18 +1,17 @@
 {
   "id": "2026-12-08-018",
-  "title": "Sierra completes 3 months of work in 2 days with Codex",
-  "source": "OpenAI Blog",
-  "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-  "collected_at": "2026-12-08T07:36:04.242277+00:00",
-  "summary": "Sierra公司利用OpenAI的Codex编码代理，在短短2天内完成了原本预计3个月的工作量，成功构建并扩展了一个内部AI平台。该平台旨在帮助员工快速查找信息、准备会议、编写代码等，显著提升了内部工作效率。Codex通过自动化编码和重构，大幅缩短了开发周期，展示了AI代理在加速企业软件交付方面的巨大潜力。",
+  "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.11687v1",
+  "collected_at": "2026-12-08T08:49:38.748190+00:00",
+  "summary": "MedNav是一个基于指南知识图谱的LLM代理系统，用于手术编码。它将LLM推理约束在可执行的知识图谱上，通过工具导航图并引用手术记录中的事实，确定性执行器选择代码并执行规则，遇到未解决事实时向外科医生提问。在1965份真实手术记录上，相比RAG，micro-F1提升3.9-25.0点，达到74.6，无编码违规，且71%笔记包含所有账单代码。系统开源，计划部署。",
   "tags": [
-    "AI编码代理",
-    "内部平台",
-    "效率提升",
-    "OpenAI Codex",
-    "软件开发"
+    "LLM代理",
+    "知识图谱",
+    "医疗编码",
+    "证据推理"
   ],
-  "relevance_score": 0.85,
+  "relevance_score": 0.9,
   "category": "agent",
-  "key_insight": "AI编码代理能将数月的开发工作压缩至数天，极大加速企业内部工具的建设与迭代。"
+  "key_insight": "将LLM推理约束在可执行知识图谱上，实现证据基础的手术编码，提升准确性与合规性。"
 }

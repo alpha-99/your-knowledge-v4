@@ -1,18 +1,18 @@
 {
   "id": "2026-12-08-025",
-  "title": "Toward goal-oriented agent improvement with LangSmith Engine",
-  "source": "LangChain Blog",
-  "url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
-  "collected_at": "2026-12-08T07:36:04.242277+00:00",
-  "summary": "LangChain 在 LangSmith Engine 中引入 Goals 功能，允许用户用自然语言描述期望达成的目标。Engine 会基于该目标自动决定需要调查的方向和应优先进行的改进，从而引导 agent 的优化过程。这一机制将目标设定与工程实践结合，使 agent 改进更具目的性和可操作性，减少人工干预，提升迭代效率。",
+  "title": "Post-quantum SSH on the Hub",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/ssh-post-quantum",
+  "collected_at": "2026-12-08T08:49:38.748190+00:00",
+  "summary": "本文探讨了在SSH协议中引入后量子密码学（PQC）的混合密钥交换机制，以应对量子计算对传统加密算法的威胁。文章详细介绍了NIST标准化的ML-KEM（Kyber）算法，并展示了如何在OpenSSH 9.0+中配置混合密钥交换（如sntrup761x25519-sha512），以同时提供经典安全性和量子安全性。作者还讨论了实际部署中的兼容性、性能影响及密钥交换算法选择策略，强调了渐进式迁移的重要性。",
   "tags": [
-    "agent",
-    "langsmith",
-    "goal-oriented",
-    "improvement",
-    "framework"
+    "post-quantum",
+    "SSH",
+    "ML-KEM",
+    "hybrid key exchange",
+    "cybersecurity"
   ],
   "relevance_score": 0.8,
-  "category": "agent",
-  "key_insight": "通过自然语言目标驱动 agent 的自动调查与改进，实现目标导向的优化闭环。"
+  "category": "tool",
+  "key_insight": "混合密钥交换是当前过渡到后量子安全SSH的务实策略，在保持现有基础设施兼容性的同时，为未来量子威胁做好准备。"
 }

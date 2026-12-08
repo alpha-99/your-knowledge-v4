@@ -1,16 +1,16 @@
 {
   "id": "2026-12-08-024",
-  "title": "The unreasonable effectiveness of ticketing systems for agents",
-  "source": "LangChain Blog",
-  "url": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
-  "collected_at": "2026-12-08T07:36:04.242277+00:00",
-  "summary": "文章探讨了工单系统在AI代理工作流中的意外有效性。作者分析了不同场景：人类创建工单由代理执行、代理创建工单由人类执行、代理创建并执行等。工单系统提供了一种结构化的任务分解和状态管理机制，使得复杂任务可追踪、可干预，并提高了代理的可靠性和可控性。文章强调了工单系统作为人机协作的桥梁，能够平衡自主性与监督。",
+  "title": "Measuring model capabilities for pacing the frontier - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51NGdSVEIydkYzcms4SFBuNmFEQ0lLZGc2R3dPUlB2WXZDenFTeVdJQjlNR2owSzVUTUt4OWRBWkw0eUpjd0xSdzZrQmd3NUxfRDZfVU5MYUFoTGY3VU1VLW9kZ1RXRlFMVGQ1SThxampIZi0xc3dJOEpPOWRaZw?oc=5",
+  "collected_at": "2026-12-08T08:49:38.748190+00:00",
+  "summary": "Anthropic 发布文章探讨如何测量模型能力以把握前沿发展节奏。文章可能提出一套评估框架，用于量化模型在复杂任务上的表现，从而指导研究优先级和资源分配。这种方法有助于识别能力瓶颈，避免盲目追求规模，并推动更安全、更有针对性的模型迭代。",
   "tags": [
-    "ticketing",
-    "agent",
-    "workflow"
+    "模型评估",
+    "前沿研究",
+    "能力测量"
   ],
   "relevance_score": 0.8,
-  "category": "agent",
-  "key_insight": "工单系统通过结构化任务分解和状态管理，使AI代理在复杂工作流中既保持自主性又接受人类监督。"
+  "category": "llm",
+  "key_insight": "系统化测量模型能力是把握前沿进展、优化研究投入的关键手段。"
 }

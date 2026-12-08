@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-08-034",
+  "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+  "collected_at": "2026-12-08T08:49:38.748190+00:00",
+  "summary": "OpenAI、Nvidia、Microsoft和Notion联合支持一项新倡议，旨在通过采用新的及现有的“互操作上下文”（Interoperable Context）标准，实现不同AI代理之间的技能、插件和指令共享，从而让AI代理能够跨平台连接和协作。此举标志着行业巨头开始共同推动AI代理生态系统的标准化，以解决当前代理间缺乏统一通信协议的问题，为更广泛的自动化工作流和智能体网络奠定基础。",
+  "tags": [
+    "AI agents",
+    "interoperability",
+    "standards",
+    "OpenAI",
+    "Nvidia",
+    "Microsoft"
+  ],
+  "relevance_score": 0.9,
+  "category": "agent",
+  "key_insight": "通过统一互操作标准，AI代理可跨平台共享技能和指令，推动智能体生态的互联互通。"
+}

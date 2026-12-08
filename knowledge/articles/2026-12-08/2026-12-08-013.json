@@ -1,16 +1,16 @@
 {
   "id": "2026-12-08-013",
-  "title": "Executable Ontology: Assessing Applicability Limits on a Complex Temporal Task",
+  "title": "Action Decision Models for Computer Use",
   "source": "arXiv cs.AI",
-  "url": "https://arxiv.org/abs/2612.10909v1",
-  "collected_at": "2026-12-08T07:36:04.242277+00:00",
-  "summary": "本文评估可执行本体（以boldsea系统为例）在复杂时间任务中的适用性。任务选自临床实践：从延迟到达的记录流中识别两种疾病及其关联，并修订已有结论。所有需求用BSL语言实现，无领域特定操作符和外部求解器。在MIMIC-IV Demo和合成患者数据上验证，与替代实现比较。模型由LLM代理编写。结果表明BSL表达力足够，但存在局限和计算成本。这是工程研究，不涉及临床有效性。",
+  "url": "https://arxiv.org/abs/2612.11711v1",
+  "collected_at": "2026-12-08T08:49:38.748190+00:00",
+  "summary": "本文提出动作决策模型（ADMs），通过教师-学生框架学习动作偏好，可复用于测试时缩放和actor改进。教师利用特权前瞻比较竞争动作的短延续，学生从当前观察和交互历史学习偏好。在三个web基准上，ADM决策将平均任务成功率提升超过5%（本地浏览器）和7.2%（隐身浏览器），其中WebVoyager提升约10%。Qwen3.5-9B SFT结合ADM在OSWorld-Verified达到60.1%成功率。紧凑的4M参数头匹配4B解码器的web成功率，系统FLOPs减少约40%。复用偏好进行actor学习，通过离线偏好训练提高5.7%，在线RL中比仅结果基线最多提高8%。",
   "tags": [
-    "可执行本体",
-    "时间推理",
-    "LLM代理"
+    "action decision models",
+    "computer use",
+    "preference learning"
   ],
   "relevance_score": 0.8,
-  "category": "framework",
-  "key_insight": "可执行本体（BSL）能处理复杂时间推理任务，且模型可由LLM代理自动生成，但需权衡表达力与计算成本。"
+  "category": "agent",
+  "key_insight": "学习动作偏好可同时提升测试时缩放和actor改进，紧凑模型高效匹配大模型性能。"
 }

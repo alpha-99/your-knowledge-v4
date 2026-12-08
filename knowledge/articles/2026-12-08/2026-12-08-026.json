@@ -1,16 +1,16 @@
 {
   "id": "2026-12-08-026",
-  "title": "Fine-tuning an open model on our docs agent's traces",
-  "source": "LangChain Blog",
-  "url": "https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces",
-  "collected_at": "2026-12-08T07:36:04.242277+00:00",
-  "summary": "LangChain 团队使用其文档代理的生产轨迹微调了开源模型 GLM 5.3 Flash，在基准测试中几乎达到 GPT-6.1 Sol 的性能，但成本降低 83%，并已投入生产。该实践展示了利用真实代理轨迹微调开源模型，以低成本获得接近顶级闭源模型性能的可行路径。",
+  "title": "Harness Adapters for All, Now!",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/harness-adapters-for-all",
+  "collected_at": "2026-12-08T08:49:38.748190+00:00",
+  "summary": "Hugging Face 博客介绍了 lm-evaluation-harness 框架的新特性：为所有模型提供适配器（Adapters）支持。该更新允许评估框架直接加载和运行带有 PEFT 适配器（如 LoRA、Prefix Tuning）的模型，无需额外转换步骤。这简化了评估流程，使得研究人员可以更便捷地测试微调后的模型性能，并支持多种适配器类型。通过统一接口，评估工具现在能够无缝处理基础模型和适配器组合，提升了评估的灵活性和效率。",
   "tags": [
-    "微调",
-    "代理轨迹",
-    "成本优化"
+    "lm-evaluation-harness",
+    "adapters",
+    "PEFT"
   ],
-  "relevance_score": 0.9,
-  "category": "llm",
-  "key_insight": "利用生产环境代理轨迹微调开源模型，能以极低成本逼近顶级闭源模型性能。"
+  "relevance_score": 0.8,
+  "category": "framework",
+  "key_insight": "评估框架统一支持适配器，使得所有微调模型都能直接进行标准化评估，大幅简化了模型评测流程。"
 }

@@ -1,18 +1,16 @@
 {
   "id": "2026-12-08-005",
-  "title": "Understanding is Compression, Problem-Solving is Search, Intuition is Pattern-Matching",
-  "source": "Lobsters AI/ML",
-  "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
-  "collected_at": "2026-12-08T07:36:04.242277+00:00",
-  "summary": "ALEXNOT是一个纯符号AI实验，不使用神经网络，旨在挑战ARC-AGI（流体推理测试）。它受全局工作空间理论和认知科学三原则启发：理解即压缩、问题求解即搜索、直觉即模式匹配。通过离散程序归纳，探索深度学习缺失的符号推理能力，验证在无神经网络条件下能走多远。",
+  "title": "Ask HN: Is learning a waste of time?",
+  "source": "Hacker News Best",
+  "url": "https://news.ycombinator.com/item?id=50797973",
+  "collected_at": "2026-12-08T08:49:38.748190+00:00",
+  "summary": "一位开发者花费3年约3100小时构建时间追踪器，分享后遭人用AI在25分钟内克隆（虽极不完善），引发对学习价值的深刻质疑。作者担心AI若能在5-10年内一键生成完整应用，那么学习编程技能是否还有意义？他反思自己学到的时区处理、离线同步、indexedDB等底层知识是否会被淘汰，并困惑未来应投资哪些技能以保持市场竞争力。帖子引发651分、560条评论的广泛讨论，反映开发者群体对AI冲击职业前景的普遍焦虑。",
   "tags": [
-    "symbolic-AI",
-    "ARC-AGI",
-    "program-induction",
-    "cognitive-science",
-    "compression"
+    "AI",
+    "编程学习",
+    "职业规划"
   ],
-  "relevance_score": 0.75,
-  "category": "framework",
-  "key_insight": "通过纯符号程序归纳，验证认知科学三原则能否在无神经网络条件下解决流体推理任务。"
+  "relevance_score": 0.85,
+  "category": "ai",
+  "key_insight": "AI能快速生成代码，但无法替代对复杂系统边界情况、长期维护和底层原理的深入理解，因此学习应聚焦于问题解决能力和领域知识而非工具本身。"
 }

@@ -1,18 +1,16 @@
 {
   "id": "2026-12-08-000",
-  "title": "firecrawl/firecrawl",
+  "title": "NousResearch/hermes-agent",
   "source": "github",
-  "url": "https://github.com/firecrawl/firecrawl",
-  "collected_at": "2026-12-08T07:36:04.237950+00:00",
-  "summary": "Firecrawl 是一个开源的知识基础设施，旨在让 AI 代理更智能。它通过将代理连接到 Web 以及 Alexandria（一个包含其他所有内容的库），为代理提供实时、结构化的数据抓取与检索能力。该项目提供网页抓取、爬取、搜索和提取功能，并支持将结果转换为适合大语言模型（LLM）使用的格式，从而简化 RAG 流程和代理的数据获取。",
+  "url": "https://github.com/NousResearch/hermes-agent",
+  "collected_at": "2026-12-08T08:49:38.743942+00:00",
+  "summary": "hermes-agent是NousResearch推出的开源智能体框架，旨在构建能够随用户交互持续进化的AI代理。它可能集成记忆机制、工具调用和自我反思能力，使代理能够从历史对话中学习并适应个性化需求。项目强调“与你共同成长”，暗示其具备动态更新知识库、调整行为策略的特性，适用于长期陪伴型助手或自动化工作流。",
   "tags": [
-    "web-scraping",
-    "knowledge-infrastructure",
     "agent",
-    "rag",
-    "crawler"
+    "adaptive",
+    "memory"
   ],
-  "relevance_score": 0.9,
-  "category": "tool",
-  "key_insight": "Firecrawl 通过将网页抓取与知识库集成，为 AI 代理提供了一站式的数据获取基础设施，显著降低了 RAG 和代理应用的开发门槛。"
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "通过持续学习和记忆机制，让AI代理在交互中动态进化，实现个性化服务。"
 }

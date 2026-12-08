@@ -1,18 +1,18 @@
 {
   "id": "2026-12-08-012",
-  "title": "OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination",
+  "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
   "source": "arXiv cs.AI",
-  "url": "https://arxiv.org/abs/2612.10940v1",
-  "collected_at": "2026-12-08T07:36:04.242277+00:00",
-  "summary": "OneExo提出一种真实-仿真-真实框架，利用共享数字孪生，仅需每个任务一个真实操作演示，即可合成3200余条全身轨迹数据。通过粗-细运动合成与身体锚定跨视角对齐（BACA），将渲染的全身姿态作为视觉查询，聚合身体相关场景特征，并借助特权外中心监督学习外中心想象表征。在部署时仅依赖本体观测和本体感知，零样本迁移至物理Unitree G1人形机器人，成功率比有限真实数据训练的策略高17.5%。",
+  "url": "https://arxiv.org/abs/2612.11717v1",
+  "collected_at": "2026-12-08T08:49:38.748190+00:00",
+  "summary": "PointSplatV2提出一种查询式前馈4D高斯重建框架。它利用多视图图像编码器构建潜在场，通过关键时空查询稀疏覆盖场景投影，并借助交叉注意力聚合特征，直接解码4D高斯表示。该方法将时序观测汇聚到共享查询上，避免逐帧离散预测，实现连续稳定的渲染。同时引入边界感知顺序训练策略处理长序列，在质量和紧凑性上优于前馈基线，且保持低延迟。",
   "tags": [
-    "人形机器人",
-    "仿真到真实",
-    "数据合成",
-    "外中心感知",
-    "视觉语言动作"
+    "4D高斯重建",
+    "前馈方法",
+    "动态场景",
+    "查询机制",
+    "时空一致性"
   ],
   "relevance_score": 0.8,
-  "category": "agent",
-  "key_insight": "通过数字孪生和跨视角对齐，从单个演示生成大量合成数据，实现人形机器人全身操作的泛化。"
+  "category": "vision",
+  "key_insight": "通过共享查询聚合多视图时序观测，实现连续紧凑的4D表示，解决前馈方法的时间闪烁和冗余问题。"
 }

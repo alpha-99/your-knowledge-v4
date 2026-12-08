@@ -1,16 +1,16 @@
 {
   "id": "2026-12-08-023",
-  "title": "Harness Adapters for All, Now!",
-  "source": "Hugging Face Blog",
-  "url": "https://huggingface.co/blog/harness-adapters-for-all",
-  "collected_at": "2026-12-08T07:36:04.242277+00:00",
-  "summary": "Hugging Face 博客介绍了新的 Harness Adapters 机制，旨在为所有模型提供统一的评估适配器接口。该方案允许 lm-evaluation-harness 等评估工具通过标准化的适配器无缝支持各类模型，无需为每个模型编写特定代码。这大大简化了模型评估流程，提升了评估框架的通用性和可扩展性，使研究人员能够更高效地比较不同模型的性能。",
+  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90X09tUXlQQnU2emdNdXcycE5xWHVBTDV3aWdtZ1o2VWcxWTVGSk4tTnphU2ltTVVBZmZWbnlraGdSRTdyelNvTEd0M0ZhelpONmVRaHl3alkxUmpmS3p2WUNYQlB5VGZhVkFB?oc=5",
+  "collected_at": "2026-12-08T08:49:38.748190+00:00",
+  "summary": "Anthropic和OpenAI联合发布关于密码学最新进展的声明，强调在AI安全与隐私保护方面的合作。该声明可能涉及同态加密、安全多方计算等前沿技术，旨在提升AI系统的数据隐私和安全性。此举反映了AI巨头在密码学领域的共同关注，可能推动行业标准制定，为未来AI应用提供更坚实的加密基础。",
   "tags": [
-    "llm",
-    "evaluation",
-    "adapter"
+    "密码学",
+    "AI安全",
+    "隐私保护"
   ],
   "relevance_score": 0.8,
-  "category": "llm",
-  "key_insight": "通过统一适配器接口，评估 harness 可以即插即用地支持所有模型，显著降低评估成本。"
+  "category": "framework",
+  "key_insight": "AI巨头联合推进密码学技术，以增强AI系统的安全性和隐私保护。"
 }

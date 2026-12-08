@@ -1,16 +1,16 @@
 {
   "id": "2026-12-08-011",
-  "title": "ADAGE: Automated Discovery of Auto-Bidding via Blueprint Graph Evolution with a Wiki Knowledge Base",
+  "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
   "source": "arXiv cs.AI",
-  "url": "https://arxiv.org/abs/2612.10949v1",
-  "collected_at": "2026-12-08T07:36:04.242277+00:00",
-  "summary": "ADAGE是首个将LLM驱动的算法发现端到端应用于自动出价的方法。它把蓝图图（包含元设计和计算图）作为进化候选，通过元设计指导图级修改，并利用Wiki知识库将进化经验提炼为可重用算法知识。在两个自动出价任务中，最佳出价策略提升GMV 3.1%，最佳环境模型降低MAE 28.3%；11天在线A/B测试实现ROI提升3.25%、GMV提升6.67%。这解决了现有方法直接进化源代码导致设计变更难以实现、搜索经验难以重用的问题。",
+  "url": "https://arxiv.org/abs/2612.11716v1",
+  "collected_at": "2026-12-08T08:49:38.748190+00:00",
+  "summary": "EVATalk 基于经验变分自编码器（EVA），自回归采样音频条件先验的连续运动潜在变量。发现部分潜在变量主要控制头部、上脸或唇部运动，通过分组采样（latent-informed sampling）在各自温度下采样，可增加多样性而不牺牲唇部精度。实验显示，与 DiffPoseTalk 相比唇部顶点误差降低20%，与 ARTalk 相比误差降低4%，同时表情多样性提高1.8倍，头部姿态多样性提高2.7倍。流式变体 EVATalk-RT 将延迟降低12倍，但唇部误差增加5%。",
   "tags": [
-    "LLM",
-    "Auto-bidding",
-    "Algorithm Discovery"
+    "语音驱动动画",
+    "变分自编码器",
+    "3D面部动画"
   ],
   "relevance_score": 0.8,
-  "category": "llm",
-  "key_insight": "通过将蓝图图作为进化候选并利用Wiki知识库提炼经验，ADAGE实现了LLM驱动的自动出价算法发现，显著提升GMV和ROI。"
+  "category": "framework",
+  "key_insight": "通过将潜在变量按面部区域分组并以不同温度采样，可以在保持唇部精度的同时显著提升表情和头部姿态的多样性。"
 }

@@ -1,16 +1,18 @@
 {
   "id": "2026-12-08-017",
-  "title": "Expanding AI access for California’s public servants",
-  "source": "OpenAI Blog",
-  "url": "https://openai.com/index/expanding-ai-access-california-government",
-  "collected_at": "2026-12-08T07:36:04.242277+00:00",
-  "summary": "OpenAI宣布为加州州和地方机构提供ChatGPT Enterprise的优惠方案：免除每用户每月平台费用，使用费减半。该举措旨在扩大AI在公共服务领域的可及性，让政府公务员能够安全、高效地使用企业级AI工具。ChatGPT Enterprise具备企业级安全、隐私保护和管理功能，支持政府机构在合规前提下部署AI应用。通过降低成本，OpenAI希望加速AI在公共部门的采用，提升政府服务效率。",
+  "title": "Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.11688v1",
+  "collected_at": "2026-12-08T08:49:38.748190+00:00",
+  "summary": "论文指出，在检索增强的文本到SQL任务中，公共基准常用的执行匹配（EX）指标会因模型依赖熟悉的表名和键值而高估性能，尤其在检索不完整时。作者通过将BIRD数据集中的表名和标识符键混淆，发现EX高估了Claude Sonnet 5.5约10.0分、GPT-5.4约2.9分，在top-5检索不完整时高估达40.0和14.0分。为此提出GEX（接地执行匹配），要求查询仅读取已展示或证据命名的表，并检查自然键字面量，使混淆副本上的误差降至约1分。进一步提出GDM（接地数据匹配）用于部署风险监控。",
   "tags": [
-    "ChatGPT Enterprise",
-    "Government AI",
-    "Public Sector"
+    "text-to-SQL",
+    "评估指标",
+    "检索增强生成",
+    "基准测试",
+    "执行匹配"
   ],
-  "relevance_score": 0.75,
-  "category": "llm",
-  "key_insight": "通过降低成本和提供企业级安全，OpenAI旨在推动AI在公共部门的规模化应用。"
+  "relevance_score": 0.85,
+  "category": "rag",
+  "key_insight": "公共基准的EX指标在表名和键值混淆时会严重高估RAG text-to-SQL性能，GEX通过接地检查提供更可靠的评估。"
 }

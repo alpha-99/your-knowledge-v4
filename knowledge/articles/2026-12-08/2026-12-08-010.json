@@ -1,19 +1,18 @@
 {
   "id": "2026-12-08-010",
-  "title": "VoLoDSplat: Voxel-based Hierarchical Feed-forward Gaussian Splatting",
-  "source": "arXiv cs.AI",
-  "url": "https://arxiv.org/abs/2612.10951v1",
-  "collected_at": "2026-12-08T07:36:04.242277+00:00",
-  "summary": "VoLoDSplat是一种基于体素的前馈高斯泼溅框架，首次原生生成层次化细节（LoD）表示而无需逐场景优化。它通过信息论致密化策略，动态评估局部特征方差来门控空间致密化，将计算资源集中于复杂几何区域，并结合局部跨层聚合机制解决跨层空间冲突。该方法在室内和大型室外数据集上实现了从有界场景到实时工业级城市模拟的过渡，达到最先进的光度质量并支持高保真实时渲染。",
+  "title": "Understanding is Compression, Problem-Solving is Search, Intuition is Pattern-Matching",
+  "source": "Lobsters AI/ML",
+  "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+  "collected_at": "2026-12-08T08:49:38.748190+00:00",
+  "summary": "ALEXNOT是一个纯符号AI实验，完全摒弃神经网络，旨在解决ARC-AGI流体推理测试。它受全局工作空间理论和认知科学三大原则启发：理解即压缩、问题求解即搜索、直觉即模式匹配。通过离散程序归纳，探索深度学习缺失的符号推理能力，以极简方式验证符号AI在抽象推理中的潜力。",
   "tags": [
-    "3D重建",
-    "高斯泼溅",
-    "前馈",
-    "层次化细节",
-    "城市规模",
-    "实时渲染"
+    "符号AI",
+    "ARC-AGI",
+    "认知科学",
+    "程序归纳",
+    "全局工作空间理论"
   ],
-  "relevance_score": 0.8,
+  "relevance_score": 0.75,
   "category": "framework",
-  "key_insight": "通过信息论致密化动态分配计算资源，实现无优化的层次化高斯泼溅，解决城市尺度深度分辨率困境。"
+  "key_insight": "用纯符号离散程序归纳，基于压缩、搜索和模式匹配三大原则，挑战深度学习在流体推理上的局限。"
 }

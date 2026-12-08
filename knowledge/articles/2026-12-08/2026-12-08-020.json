@@ -1,16 +1,18 @@
 {
   "id": "2026-12-08-020",
-  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography - Anthropic",
-  "source": "Anthropic News (Google News RSS)",
-  "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90X09tUXlQQnU2emdNdXcycE5xWHVBTDV3aWdtZ1o2VWcxWTVGSk4tTnphU2ltTVVBZmZWbnlraGdSRTdyelNvTEd0M0ZhelpONmVRaHl3alkxUmpmS3p2WUNYQlB5VGZhVkFB?oc=5",
-  "collected_at": "2026-12-08T07:36:04.242277+00:00",
-  "summary": "Anthropic与OpenAI联合发布声明，关注近期密码学领域的突破性进展。声明强调，随着AI能力增强，密码学基础面临新的挑战与机遇，双方呼吁加强合作，确保加密算法在量子计算和AI攻击下的安全性，并推动后量子密码学标准化。此举体现前沿AI实验室对底层安全基础设施的重视，旨在保障未来AI系统的长期安全与隐私。",
+  "title": "HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.11675v1",
+  "collected_at": "2026-12-08T08:49:38.748190+00:00",
+  "summary": "HIVE提出一种多智能体语言模型架构，通过持久概率潜在图（probabilistic latent graph）整合分布式经验，并生成个体观察与策略网络的SALM风格适应。该图将潜在节点数与智能体数解耦，支持异构骨干、定向通信和共享不确定性。论文推导了无约束联合分布及其独立一阶、固定连接和确定性特例，并开发了贝叶斯滤波、序贯重要性采样、变分学习和联合策略优化。共享图不确定性可在条件独立策略下诱导动作依赖。该工作为分布式记忆、潜在通信和集体适应提供了理论框架，目前为架构与数学预印本，实证评估进行中。",
   "tags": [
-    "cryptography",
-    "post-quantum",
-    "AI safety"
+    "多智能体",
+    "潜在通信",
+    "概率图模型",
+    "集体适应",
+    "语言模型"
   ],
-  "relevance_score": 0.7,
-  "category": "security",
-  "key_insight": "两大AI巨头联合声明，凸显密码学升级对AI安全生态的紧迫性。"
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "用持久概率潜在图替代语言通信，可改善多智能体系统的信息-计算权衡，并诱导策略依赖。"
 }

@@ -1,18 +1,18 @@
 {
   "id": "2026-12-08-031",
-  "title": "Welcome to the age of AI paranoia",
-  "source": "The Verge (AI)",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
-  "collected_at": "2026-12-08T07:36:04.242277+00:00",
-  "summary": "文章探讨了好莱坞影视行业日益广泛使用AI生成资产，但公众对此类内容表现出强烈抵触情绪，导致许多制片厂对使用AI技术讳莫如深。这种不透明性反而助长了AI偏执文化，人们开始怀疑一切AI痕迹，甚至误判非AI内容。作者指出，缺乏透明度是引发争议的根源，行业需要更开放的沟通来缓解公众焦虑。",
+  "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+  "source": "Google AI Blog",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+  "collected_at": "2026-12-08T08:49:38.748190+00:00",
+  "summary": "Google与Kaggle联合推出AI评估强化课程（AI Evaluation Intensive），旨在帮助开发者系统学习大模型评估方法。课程涵盖评估指标设计、基准测试构建、偏差与鲁棒性分析等核心内容，并通过实战项目强化对模型性能的量化理解。该课程面向希望提升AI系统可信度与可解释性的工程师，强调从理论到实践的完整评估闭环。",
   "tags": [
-    "AI生成内容",
-    "好莱坞",
-    "公众反应",
-    "透明度",
-    "影视产业"
+    "AI评估",
+    "大模型",
+    "Kaggle",
+    "Google",
+    "课程"
   ],
-  "relevance_score": 0.7,
-  "category": "tool",
-  "key_insight": "影视行业对AI使用的不透明性加剧了公众的AI偏执，透明沟通是化解争议的关键。"
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "AI评估是模型可信度的基石，系统化课程能弥合理论指标与业务场景之间的鸿沟。"
 }

@@ -1,16 +1,16 @@
 {
   "id": "2026-12-08-019",
-  "title": "Can coding agents accelerate social science? - Anthropic",
-  "source": "Anthropic News (Google News RSS)",
-  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vOU9uZFo5SmlPNk8xSElwMmlvNkJocGRtNFZZdmYwYUc2OTd2R01PeWZDenZKcWQ5ZFl3eFZpQm9YV3dOeEVWTnVya1pRZW9tMkt4ZTRsbDRxdlJlWFpfRFZ6Zw?oc=5",
-  "collected_at": "2026-12-08T07:36:04.242277+00:00",
-  "summary": "Anthropic 探讨了编码代理（coding agents）在社会科学研究中的潜在应用，旨在通过自动化代码生成和数据分析加速研究流程。文章可能讨论了代理在文献综述、数据清洗、统计建模等任务中的效率提升，同时强调需要平衡自动化与人类判断，确保研究严谨性和伦理合规。",
+  "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.11677v1",
+  "collected_at": "2026-12-08T08:49:38.748190+00:00",
+  "summary": "本文提出AI有效市场假说（AIEMH），认为在给定推理预算下，简单集成方法（投票、路由、验证选择）不应显著超越最佳单一模型。无套利条件迫使模型出现单一文化：投票集成要求错误集中在少数查询并共享大硬核；路由排除专家模型；验证选择导致系统性失败。通过MMLU基准验证，观察到小套利缺口和预测的结构特性。该研究为模型失败相关性提供了市场基础解释。",
   "tags": [
-    "coding agents",
-    "social science",
-    "automation"
+    "AIEMH",
+    "模型集成",
+    "模型单一文化"
   ],
-  "relevance_score": 0.8,
-  "category": "agent",
-  "key_insight": "编码代理能显著加速社会科学中的重复性任务，但需结合人类监督以保障研究质量。"
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "AI模型市场的无套利条件导致模型错误高度相关，形成模型单一文化，解释了模型失败的相关性。"
 }

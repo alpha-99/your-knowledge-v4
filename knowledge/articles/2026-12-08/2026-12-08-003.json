@@ -1,18 +1,18 @@
 {
   "id": "2026-12-08-003",
-  "title": "Shubhamsaboo/awesome-llm-apps",
+  "title": "langchain-ai/langchain",
   "source": "github",
-  "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
-  "collected_at": "2026-12-08T07:36:04.237956+00:00",
-  "summary": "该项目是一个精选的GitHub仓库，汇集了100多个免费开源的AI代理（Agents）、代理技能（Agent Skills）和检索增强生成（RAG）应用示例。它涵盖了从简单聊天机器人到复杂多代理系统的广泛用例，每个示例都配有代码和说明，适合开发者快速上手和参考。项目旨在展示LLM应用的最佳实践，帮助社区学习和构建自己的智能应用。",
+  "url": "https://github.com/langchain-ai/langchain",
+  "collected_at": "2026-12-08T08:49:38.743965+00:00",
+  "summary": "LangChain是一个用于构建大语言模型（LLM）应用的工程平台，提供模块化组件和编排框架，支持链式调用、工具集成、检索增强生成（RAG）及智能体（Agent）开发。它通过标准接口连接模型、向量库、外部工具，简化复杂推理流程的搭建，并包含可观测性和部署支持，是当前LLM应用开发的主流框架之一。",
   "tags": [
-    "AI Agents",
-    "RAG",
-    "Open Source",
-    "LLM",
-    "Examples"
+    "llm",
+    "agent",
+    "framework",
+    "rag",
+    "tool"
   ],
-  "relevance_score": 0.85,
-  "category": "agent",
-  "key_insight": "一个丰富的开源示例库，系统展示了LLM应用从RAG到多代理的多种模式，是学习和构建AI应用的实用资源。"
+  "relevance_score": 0.9,
+  "category": "framework",
+  "key_insight": "LangChain通过模块化抽象和编排层，将LLM、工具、记忆等组件标准化，使开发者能快速构建复杂的智能体应用。"
 }

@@ -1,16 +1,18 @@
 {
   "id": "2026-12-08-021",
-  "title": "Measuring model capabilities for pacing the frontier - Anthropic",
-  "source": "Anthropic News (Google News RSS)",
-  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51NGdSVEIydkYzcms4SFBuNmFEQ0lLZGc2R3dPUlB2WXZDenFTeVdJQjlNR2owSzVUTUt4OWRBWkw0eUpjd0xSdzZrQmd3NUxfRDZfVU5MYUFoTGY3VU1VLW9kZ1RXRlFMVGQ1SThxampIZi0xc3dJOEpPOWRaZw?oc=5",
-  "collected_at": "2026-12-08T07:36:04.242277+00:00",
-  "summary": "Anthropic 提出一种系统化测量模型能力的方法，用于评估和预测前沿 AI 的发展节奏。该方法通过标准化基准和动态测试，追踪模型在复杂任务上的表现，从而为安全部署和资源分配提供依据。文章强调，准确的能力测量有助于识别潜在风险，并指导模型迭代方向，确保技术进步与安全治理同步。",
+  "title": "Sierra completes 3 months of work in 2 days with Codex",
+  "source": "OpenAI Blog",
+  "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+  "collected_at": "2026-12-08T08:49:38.748190+00:00",
+  "summary": "Sierra公司利用OpenAI的Codex编码代理，在短短2天内完成了原本需3个月的工作量，成功构建并扩展了一个内部AI平台。该平台帮助员工快速查找答案、准备会议、交付代码等，显著提升了组织效率。这一案例展示了AI编码代理在加速软件开发、降低工程成本方面的巨大潜力，体现了生成式AI在真实业务场景中的落地价值。",
   "tags": [
-    "模型评估",
-    "能力测量",
-    "前沿AI"
+    "Codex",
+    "AI平台",
+    "效率提升",
+    "软件开发",
+    "OpenAI"
   ],
-  "relevance_score": 0.8,
-  "category": "llm",
-  "key_insight": "通过系统化测量模型能力，可以更准确地把握前沿进展，为安全治理提供量化依据。"
+  "relevance_score": 0.9,
+  "category": "agent",
+  "key_insight": "AI编码代理可将数月的开发工作压缩至数天，大幅提升企业软件交付效率。"
 }

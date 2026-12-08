@@ -1,18 +1,18 @@
 {
   "id": "2026-12-08-014",
-  "title": "StreamScribe: Streaming Audio-Visual Dense Video Captioning for Long Videos",
+  "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
   "source": "arXiv cs.AI",
-  "url": "https://arxiv.org/abs/2612.10902v1",
-  "collected_at": "2026-12-08T07:36:04.242277+00:00",
-  "summary": "StreamScribe 是一个面向长视频的流式音视频密集字幕生成框架。针对现有方法局限于5分钟短片、长视频评估缺失的问题，作者提出 LongAVCap-Bench 基准（260个长视频，平均35.7分钟），并引入流式推理与流一致训练，通过有界可复用 KV 缓存逐帧处理输入流，在检测到的语义边界处生成片段字幕，从而避免全上下文注意力稀释或稀疏采样漏检。实验表明其超越 Gemini 3.6 Flash，并提升下游视频问答性能。",
+  "url": "https://arxiv.org/abs/2612.11710v1",
+  "collected_at": "2026-12-08T08:49:38.748190+00:00",
+  "summary": "该研究系统评估了视觉生成中多种测试时扩展策略（采样器深度缩放、并行采样、逐步构建、迭代细化及混合策略）的权衡。结果表明，最优策略取决于提示复杂度和成本假设：简单提示下并行采样有竞争力，复杂提示下迭代细化更有效；逐步生成因早期视觉决策约束后续编辑，未能继承语言模型逐步推理的优势。在固定预算下，混合策略通过探索、构建和细化组合提供最佳精度-成本权衡，仅用8步Qwen-Image-2.1-Turbo和Inkling 2 Mini即可在GenEval2和T2I-CoReBench上超越GPT-Image-2.6，并匹配Nano Banana 2和Pro。细化受验证器/编辑器可靠性限制，自适应路由可恢复混合策略收益。",
   "tags": [
-    "video-captioning",
-    "streaming",
-    "long-video",
-    "KV-cache",
-    "multimodal"
+    "测试时扩展",
+    "视觉生成",
+    "混合策略",
+    "提示复杂度",
+    "成本权衡"
   ],
   "relevance_score": 0.8,
-  "category": "framework",
-  "key_insight": "通过流式推理与语义边界检测，在有限上下文内实现长视频的密集字幕生成，解决了注意力稀释与事件遗漏的根本矛盾。"
+  "category": "llm",
+  "key_insight": "视觉生成测试时扩展策略的选择取决于提示复杂度和成本假设，混合策略在固定预算下提供最佳精度-成本权衡。"
 }

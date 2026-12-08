@@ -1,18 +1,16 @@
 {
   "id": "2026-12-08-002",
-  "title": "langchain-ai/langchain",
+  "title": "langgenius/dify",
   "source": "github",
-  "url": "https://github.com/langchain-ai/langchain",
-  "collected_at": "2026-12-08T07:36:04.237954+00:00",
-  "summary": "LangChain 是一个用于构建大语言模型（LLM）应用的开源框架，提供模块化抽象、链式调用、代理（Agent）编排、工具集成、记忆管理及检索增强生成（RAG）等核心能力。它通过标准化接口连接模型、向量库、外部工具，支持复杂工作流编排，并强调可观测性与可扩展性。作为“代理工程平台”，LangChain 简化了从原型到生产的全流程，广泛应用于聊天机器人、自动化任务、知识问答等场景。",
+  "url": "https://github.com/langgenius/dify",
+  "collected_at": "2026-12-08T08:49:38.743963+00:00",
+  "summary": "Dify是一个开源平台，专注于构建Agentic workflows和RAG pipelines。它提供丰富的AI模型和工具支持，允许团队在协作工作区中快速开发AI应用。支持云、VPC或自托管部署，使团队能够从原型无缝过渡到生产环境，无需重建技术栈。",
   "tags": [
-    "llm",
-    "agent",
-    "framework",
-    "orchestration",
-    "rag"
+    "Agentic Workflows",
+    "RAG",
+    "LLM"
   ],
   "relevance_score": 0.9,
   "category": "framework",
-  "key_insight": "LangChain 通过模块化抽象与代理编排，成为构建复杂 LLM 应用的标准框架之一。"
+  "key_insight": "Dify通过集成Agentic workflows和RAG pipelines，提供了一个端到端的AI应用开发平台，简化了从原型到生产的过渡。"
 }

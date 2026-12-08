@@ -1,18 +1,18 @@
 {
   "id": "2026-12-08-004",
-  "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-  "source": "Lobsters AI/ML",
-  "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-  "collected_at": "2026-12-08T07:36:04.242277+00:00",
-  "summary": "Vitalik Buterin 探讨了 AI 数学的本质，以 sub-n-log-n 乘法算法为例，说明 AI 如何发现人类未曾想到的算法。文章指出，AI 可以通过搜索和优化找到超越传统数学直觉的解法，并讨论了这种算法对计算复杂性和 AI 推理能力的影响。",
+  "title": "Shubhamsaboo/awesome-llm-apps",
+  "source": "github",
+  "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+  "collected_at": "2026-12-08T08:49:38.743966+00:00",
+  "summary": "这是一个精选的LLM应用集合，包含100多个免费开源的AI代理、代理技能和RAG应用示例。项目涵盖多种场景，如聊天机器人、自动化工具、知识库问答等，适合开发者学习和参考，快速构建自己的AI应用。",
   "tags": [
-    "AI数学",
-    "算法发现",
-    "乘法算法",
-    "计算复杂性",
-    "Vitalik Buterin"
+    "llm",
+    "agent",
+    "rag",
+    "open-source",
+    "examples"
   ],
-  "relevance_score": 0.75,
-  "category": "llm",
-  "key_insight": "AI 能够通过搜索发现超越人类直觉的数学算法，这暗示了 AI 在数学发现中的潜力。"
+  "relevance_score": 0.9,
+  "category": "tool",
+  "key_insight": "该仓库提供了丰富的LLM应用实例，是学习和构建AI代理与RAG系统的宝贵资源。"
 }

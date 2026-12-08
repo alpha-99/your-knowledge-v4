@@ -1,16 +1,18 @@
 {
   "id": "2026-12-08-030",
-  "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-  "source": "The Verge (AI)",
-  "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-  "collected_at": "2026-12-08T07:36:04.242277+00:00",
-  "summary": "OpenAI、Nvidia、Microsoft和Notion联合支持一项新倡议，旨在通过采用新的和现有的“互操作上下文”标准，使不同AI代理之间能够共享技能、插件和指令，实现跨平台的无缝协作。这一举措标志着AI代理生态系统的标准化进程加速，有望打破平台壁垒，促进代理间的互联互通，为未来更复杂的AI协作应用奠定基础。",
+  "title": "Fine-tuning an open model on our docs agent's traces",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces",
+  "collected_at": "2026-12-08T08:49:38.748190+00:00",
+  "summary": "LangChain团队使用其文档智能体（Chat LangChain）的生产轨迹数据，对开源模型GLM 5.3 Flash进行微调。结果显示，微调后的模型在内部基准上几乎达到GPT-6.1 Sol的性能，但成本降低83%，并已投入生产环境。该实践展示了利用真实用户交互数据微调开源模型，以低成本获得接近顶级闭源模型性能的可行路径。",
   "tags": [
-    "AI代理",
-    "互操作性",
-    "行业标准"
+    "微调",
+    "开源模型",
+    "智能体",
+    "成本优化",
+    "生产部署"
   ],
   "relevance_score": 0.85,
-  "category": "agent",
-  "key_insight": "巨头联手推动AI代理互操作标准，将打破平台壁垒，加速代理生态协同。"
+  "category": "llm",
+  "key_insight": "利用生产环境智能体轨迹微调开源模型，能以极低成本获得接近顶级闭源模型的性能。"
 }

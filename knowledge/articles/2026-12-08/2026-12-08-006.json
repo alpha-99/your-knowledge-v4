@@ -1,18 +1,18 @@
 {
   "id": "2026-12-08-006",
-  "title": "EvoSVA: Evolutionary SVA Generation via Skill Learning from Verification Trajectories",
-  "source": "arXiv cs.AI",
-  "url": "https://arxiv.org/abs/2612.10971v1",
-  "collected_at": "2026-12-08T07:36:04.242277+00:00",
-  "summary": "EvoSVA 是一个基于技能学习的多智能体框架，用于进化式生成 SystemVerilog 断言（SVA）。它将 RTL 规范分解为验证义务，生成多样化的候选断言集，并通过语法检查、形式验证和覆盖率反馈进行评估，在进化轮次中保留最有效的候选。框架进一步将成功、失败和未提升的轨迹提炼为可复用技能，指导后续生成。在多个真实设计上实验表明，EvoSVA 实现了高语法有效性和证明成功率，同时获得广泛验证覆盖率。",
+  "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+  "source": "Hacker News Best",
+  "url": "https://news.ycombinator.com/item?id=50796504",
+  "collected_at": "2026-12-08T08:49:38.748190+00:00",
+  "summary": "该讨论质疑AI技能（如工作流、知识库、框架）对最终输出质量的边际价值，认为核心决定因素在于用户的领域知识与模型自身能力。作者指出，只要用户能提供基本上下文，复杂的工具链（如wiki、图数据库、项目管理框架）并不能显著提升输出质量，更多是个人工作习惯的体现。讨论引发289条评论，围绕AI技能是否真实存在、领域知识的重要性以及工具链的实际价值展开辩论。",
   "tags": [
-    "SVA生成",
-    "形式验证",
-    "多智能体",
-    "进化算法",
-    "技能学习"
+    "AI技能",
+    "领域知识",
+    "工作流",
+    "模型能力",
+    "工具链"
   ],
-  "relevance_score": 0.85,
-  "category": "agent",
-  "key_insight": "通过从验证轨迹中学习技能，EvoSVA 将进化搜索与 LLM 生成结合，有效解决了 SVA 生成中空洞断言和覆盖率不足的问题。"
+  "relevance_score": 0.75,
+  "category": "llm",
+  "key_insight": "AI输出质量主要由用户领域知识与模型能力决定，复杂工具链的边际价值有限。"
 }

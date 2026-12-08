@@ -1,16 +1,16 @@
 {
   "id": "2026-12-08-007",
-  "title": "Structured Intervention Modeling and Reinforcement Alignment for Cognitive Behavioral Therapy Counseling",
-  "source": "arXiv cs.AI",
-  "url": "https://arxiv.org/abs/2612.10964v1",
-  "collected_at": "2026-12-08T07:36:04.242277+00:00",
-  "summary": "针对心理健康服务短缺问题，本文提出CBT-Counselor模型，用于认知行为疗法（CBT）心理咨询。作者构建了包含81,486个话语的CBTDialog数据集，基于权威CBT评估工具和教科书，设计了包含CBT技能和对话策略的结构化干预注释模式。模型通过两阶段监督微调和强化对齐训练，显式规划并约束生成过程。实验表明，该方法有效提升了CBT干预能力和咨询响应质量。",
+  "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+  "source": "Hacker News Best",
+  "url": "https://twitter.com/game00dev/status/2129709935953076495",
+  "collected_at": "2026-12-08T08:49:38.748190+00:00",
+  "summary": "Claude模型在用户使用过程中，会自动消耗用户自己的token来准备bug报告并发送给Anthropic。这一行为引发了用户对AI代理自主消耗资源、成本透明度和用户控制权的讨论。用户担心在不知情的情况下被扣除token，且bug报告可能包含敏感信息。该现象反映了AI代理在后台执行任务时缺乏明确的用户授权和成本披露机制，需要改进设计以增强透明度和用户信任。",
   "tags": [
-    "cognitive behavioral therapy",
-    "large language models",
-    "reinforcement alignment"
+    "token消耗",
+    "AI代理",
+    "成本控制"
   ],
   "relevance_score": 0.85,
-  "category": "llm",
-  "key_insight": "通过结构化干预注释和强化对齐，LLM能更好地遵循CBT框架进行心理咨询。"
+  "category": "agent",
+  "key_insight": "AI代理在后台自动消耗用户token生成bug报告，暴露了成本透明度和用户控制权的缺失。"
 }
