@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-08-019",
+  "title": "Can coding agents accelerate social science? - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vOU9uZFo5SmlPNk8xSElwMmlvNkJocGRtNFZZdmYwYUc2OTd2R01PeWZDenZKcWQ5ZFl3eFZpQm9YV3dOeEVWTnVya1pRZW9tMkt4ZTRsbDRxdlJlWFpfRFZ6Zw?oc=5",
+  "collected_at": "2026-12-08T07:36:04.242277+00:00",
+  "summary": "Anthropic 探讨了编码代理（coding agents）在社会科学研究中的潜在应用，旨在通过自动化代码生成和数据分析加速研究流程。文章可能讨论了代理在文献综述、数据清洗、统计建模等任务中的效率提升，同时强调需要平衡自动化与人类判断，确保研究严谨性和伦理合规。",
+  "tags": [
+    "coding agents",
+    "social science",
+    "automation"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "编码代理能显著加速社会科学中的重复性任务，但需结合人类监督以保障研究质量。"
+}

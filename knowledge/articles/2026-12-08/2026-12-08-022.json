@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-08-022",
+  "title": "Post-quantum SSH on the Hub",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/ssh-post-quantum",
+  "collected_at": "2026-12-08T07:36:04.242277+00:00",
+  "summary": "本文介绍了 Hugging Face Hub 上部署后量子 SSH 的实现。通过集成 NIST 标准化的后量子密码算法（如 CRYSTALS-Kyber 和 CRYSTALS-Dilithium），SSH 连接现在能够抵御未来量子计算机的攻击。文章详细说明了配置方法、算法选择以及如何验证安全性，展示了 Hugging Face 在量子安全方面的前瞻性举措。",
+  "tags": [
+    "post-quantum",
+    "SSH",
+    "security"
+  ],
+  "relevance_score": 0.8,
+  "category": "tool",
+  "key_insight": "Hugging Face Hub 率先采用后量子密码学保护 SSH 连接，为量子计算时代的通信安全树立了标杆。"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-08-023",
+  "title": "Harness Adapters for All, Now!",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/harness-adapters-for-all",
+  "collected_at": "2026-12-08T07:36:04.242277+00:00",
+  "summary": "Hugging Face 博客介绍了新的 Harness Adapters 机制，旨在为所有模型提供统一的评估适配器接口。该方案允许 lm-evaluation-harness 等评估工具通过标准化的适配器无缝支持各类模型，无需为每个模型编写特定代码。这大大简化了模型评估流程，提升了评估框架的通用性和可扩展性，使研究人员能够更高效地比较不同模型的性能。",
+  "tags": [
+    "llm",
+    "evaluation",
+    "adapter"
+  ],
+  "relevance_score": 0.8,
+  "category": "llm",
+  "key_insight": "通过统一适配器接口，评估 harness 可以即插即用地支持所有模型，显著降低评估成本。"
+}

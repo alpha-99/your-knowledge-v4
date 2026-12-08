@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-08-006",
+  "title": "EvoSVA: Evolutionary SVA Generation via Skill Learning from Verification Trajectories",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.10971v1",
+  "collected_at": "2026-12-08T07:36:04.242277+00:00",
+  "summary": "EvoSVA 是一个基于技能学习的多智能体框架，用于进化式生成 SystemVerilog 断言（SVA）。它将 RTL 规范分解为验证义务，生成多样化的候选断言集，并通过语法检查、形式验证和覆盖率反馈进行评估，在进化轮次中保留最有效的候选。框架进一步将成功、失败和未提升的轨迹提炼为可复用技能，指导后续生成。在多个真实设计上实验表明，EvoSVA 实现了高语法有效性和证明成功率，同时获得广泛验证覆盖率。",
+  "tags": [
+    "SVA生成",
+    "形式验证",
+    "多智能体",
+    "进化算法",
+    "技能学习"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "通过从验证轨迹中学习技能，EvoSVA 将进化搜索与 LLM 生成结合，有效解决了 SVA 生成中空洞断言和覆盖率不足的问题。"
+}

@@ -5619,5 +5619,236 @@
     "category": "tool",
     "relevance_score": 0.7,
     "path": "knowledge/articles/2026-12-07/2026-12-07-025.json"
+  },
+  {
+    "id": "2026-12-08-000",
+    "title": "firecrawl/firecrawl",
+    "category": "tool",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-08/2026-12-08-000.json"
+  },
+  {
+    "id": "2026-12-08-001",
+    "title": "langgenius/dify",
+    "category": "framework",
+    "relevance_score": 0.95,
+    "path": "knowledge/articles/2026-12-08/2026-12-08-001.json"
+  },
+  {
+    "id": "2026-12-08-002",
+    "title": "langchain-ai/langchain",
+    "category": "framework",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-08/2026-12-08-002.json"
+  },
+  {
+    "id": "2026-12-08-003",
+    "title": "Shubhamsaboo/awesome-llm-apps",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-08/2026-12-08-003.json"
+  },
+  {
+    "id": "2026-12-08-004",
+    "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+    "category": "llm",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-08/2026-12-08-004.json"
+  },
+  {
+    "id": "2026-12-08-005",
+    "title": "Understanding is Compression, Problem-Solving is Search, Intuition is Pattern-Matching",
+    "category": "framework",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-08/2026-12-08-005.json"
+  },
+  {
+    "id": "2026-12-08-006",
+    "title": "EvoSVA: Evolutionary SVA Generation via Skill Learning from Verification Trajectories",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-08/2026-12-08-006.json"
+  },
+  {
+    "id": "2026-12-08-007",
+    "title": "Structured Intervention Modeling and Reinforcement Alignment for Cognitive Behavioral Therapy Counseling",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-08/2026-12-08-007.json"
+  },
+  {
+    "id": "2026-12-08-008",
+    "title": "GUAVA: GUiding Adaptation to Virtually Any Modality",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-08/2026-12-08-008.json"
+  },
+  {
+    "id": "2026-12-08-009",
+    "title": "CrossReplay: Prefix Caching Across Hybrid Language Models",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-08/2026-12-08-009.json"
+  },
+  {
+    "id": "2026-12-08-010",
+    "title": "VoLoDSplat: Voxel-based Hierarchical Feed-forward Gaussian Splatting",
+    "category": "framework",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-08/2026-12-08-010.json"
+  },
+  {
+    "id": "2026-12-08-011",
+    "title": "ADAGE: Automated Discovery of Auto-Bidding via Blueprint Graph Evolution with a Wiki Knowledge Base",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-08/2026-12-08-011.json"
+  },
+  {
+    "id": "2026-12-08-012",
+    "title": "OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-08/2026-12-08-012.json"
+  },
+  {
+    "id": "2026-12-08-013",
+    "title": "Executable Ontology: Assessing Applicability Limits on a Complex Temporal Task",
+    "category": "framework",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-08/2026-12-08-013.json"
+  },
+  {
+    "id": "2026-12-08-014",
+    "title": "StreamScribe: Streaming Audio-Visual Dense Video Captioning for Long Videos",
+    "category": "framework",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-08/2026-12-08-014.json"
+  },
+  {
+    "id": "2026-12-08-015",
+    "title": "DiscoMol: A Novel Meta-Learning Framework for Discovering Training Rules of Molecular Property Predictors",
+    "category": "framework",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-08/2026-12-08-015.json"
+  },
+  {
+    "id": "2026-12-08-016",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "category": "security",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-08/2026-12-08-016.json"
+  },
+  {
+    "id": "2026-12-08-017",
+    "title": "Expanding AI access for California’s public servants",
+    "category": "llm",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-08/2026-12-08-017.json"
+  },
+  {
+    "id": "2026-12-08-018",
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-08/2026-12-08-018.json"
+  },
+  {
+    "id": "2026-12-08-019",
+    "title": "Can coding agents accelerate social science? - Anthropic",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-08/2026-12-08-019.json"
+  },
+  {
+    "id": "2026-12-08-020",
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography - Anthropic",
+    "category": "security",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-08/2026-12-08-020.json"
+  },
+  {
+    "id": "2026-12-08-021",
+    "title": "Measuring model capabilities for pacing the frontier - Anthropic",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-08/2026-12-08-021.json"
+  },
+  {
+    "id": "2026-12-08-022",
+    "title": "Post-quantum SSH on the Hub",
+    "category": "tool",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-08/2026-12-08-022.json"
+  },
+  {
+    "id": "2026-12-08-023",
+    "title": "Harness Adapters for All, Now!",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-08/2026-12-08-023.json"
+  },
+  {
+    "id": "2026-12-08-024",
+    "title": "The unreasonable effectiveness of ticketing systems for agents",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-08/2026-12-08-024.json"
+  },
+  {
+    "id": "2026-12-08-025",
+    "title": "Toward goal-oriented agent improvement with LangSmith Engine",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-08/2026-12-08-025.json"
+  },
+  {
+    "id": "2026-12-08-026",
+    "title": "Fine-tuning an open model on our docs agent's traces",
+    "category": "llm",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-08/2026-12-08-026.json"
+  },
+  {
+    "id": "2026-12-08-027",
+    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-08/2026-12-08-027.json"
+  },
+  {
+    "id": "2026-12-08-028",
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "category": "llm",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-08/2026-12-08-028.json"
+  },
+  {
+    "id": "2026-12-08-029",
+    "title": "The latest AI news we announced in November 2026",
+    "category": "llm",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-08/2026-12-08-029.json"
+  },
+  {
+    "id": "2026-12-08-030",
+    "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-08/2026-12-08-030.json"
+  },
+  {
+    "id": "2026-12-08-031",
+    "title": "Welcome to the age of AI paranoia",
+    "category": "tool",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-08/2026-12-08-031.json"
+  },
+  {
+    "id": "2026-12-08-032",
+    "title": "Apple could build an App Store for AI agents",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-08/2026-12-08-032.json"
   }
 ]

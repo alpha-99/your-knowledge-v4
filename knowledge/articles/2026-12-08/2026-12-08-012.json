@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-08-012",
+  "title": "OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.10940v1",
+  "collected_at": "2026-12-08T07:36:04.242277+00:00",
+  "summary": "OneExo提出一种真实-仿真-真实框架，利用共享数字孪生，仅需每个任务一个真实操作演示，即可合成3200余条全身轨迹数据。通过粗-细运动合成与身体锚定跨视角对齐（BACA），将渲染的全身姿态作为视觉查询，聚合身体相关场景特征，并借助特权外中心监督学习外中心想象表征。在部署时仅依赖本体观测和本体感知，零样本迁移至物理Unitree G1人形机器人，成功率比有限真实数据训练的策略高17.5%。",
+  "tags": [
+    "人形机器人",
+    "仿真到真实",
+    "数据合成",
+    "外中心感知",
+    "视觉语言动作"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "通过数字孪生和跨视角对齐，从单个演示生成大量合成数据，实现人形机器人全身操作的泛化。"
+}

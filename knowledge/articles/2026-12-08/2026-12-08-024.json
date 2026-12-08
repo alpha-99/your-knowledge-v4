@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-08-024",
+  "title": "The unreasonable effectiveness of ticketing systems for agents",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
+  "collected_at": "2026-12-08T07:36:04.242277+00:00",
+  "summary": "文章探讨了工单系统在AI代理工作流中的意外有效性。作者分析了不同场景：人类创建工单由代理执行、代理创建工单由人类执行、代理创建并执行等。工单系统提供了一种结构化的任务分解和状态管理机制，使得复杂任务可追踪、可干预，并提高了代理的可靠性和可控性。文章强调了工单系统作为人机协作的桥梁，能够平衡自主性与监督。",
+  "tags": [
+    "ticketing",
+    "agent",
+    "workflow"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "工单系统通过结构化任务分解和状态管理，使AI代理在复杂工作流中既保持自主性又接受人类监督。"
+}

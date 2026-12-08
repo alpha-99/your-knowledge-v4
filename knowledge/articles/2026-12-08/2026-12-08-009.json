@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-08-009",
+  "title": "CrossReplay: Prefix Caching Across Hybrid Language Models",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.10955v1",
+  "collected_at": "2026-12-08T07:36:04.242277+00:00",
+  "summary": "CrossReplay 提出首个面向混合语言模型的跨模型前缀缓存框架，解决多智能体协作中循环状态在中间前缀边界不可用的问题。通过源重放与目标重放两条路径，在匹配边界按需重建循环缓存，无需存储检查点。在 Qwen3.5 4B↔9B 的七个长上下文任务上，相对完整预填充达到 94.5%-99.8% 的中位效用，合成 64K 前缀的缓存就绪延迟加速 68-98 倍。该框架利用模型计算成本与准确率的异质性，联合优化传输内容与重建位置。",
+  "tags": [
+    "prefix caching",
+    "hybrid models",
+    "multi-agent"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "通过按需重建循环缓存，CrossReplay 实现了混合模型间的高效前缀缓存共享，显著降低多智能体长上下文推理延迟。"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-08-014",
+  "title": "StreamScribe: Streaming Audio-Visual Dense Video Captioning for Long Videos",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.10902v1",
+  "collected_at": "2026-12-08T07:36:04.242277+00:00",
+  "summary": "StreamScribe 是一个面向长视频的流式音视频密集字幕生成框架。针对现有方法局限于5分钟短片、长视频评估缺失的问题，作者提出 LongAVCap-Bench 基准（260个长视频，平均35.7分钟），并引入流式推理与流一致训练，通过有界可复用 KV 缓存逐帧处理输入流，在检测到的语义边界处生成片段字幕，从而避免全上下文注意力稀释或稀疏采样漏检。实验表明其超越 Gemini 3.6 Flash，并提升下游视频问答性能。",
+  "tags": [
+    "video-captioning",
+    "streaming",
+    "long-video",
+    "KV-cache",
+    "multimodal"
+  ],
+  "relevance_score": 0.8,
+  "category": "framework",
+  "key_insight": "通过流式推理与语义边界检测，在有限上下文内实现长视频的密集字幕生成，解决了注意力稀释与事件遗漏的根本矛盾。"
+}

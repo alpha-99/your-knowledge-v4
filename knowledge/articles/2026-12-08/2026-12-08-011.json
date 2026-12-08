@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-08-011",
+  "title": "ADAGE: Automated Discovery of Auto-Bidding via Blueprint Graph Evolution with a Wiki Knowledge Base",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.10949v1",
+  "collected_at": "2026-12-08T07:36:04.242277+00:00",
+  "summary": "ADAGE是首个将LLM驱动的算法发现端到端应用于自动出价的方法。它把蓝图图（包含元设计和计算图）作为进化候选，通过元设计指导图级修改，并利用Wiki知识库将进化经验提炼为可重用算法知识。在两个自动出价任务中，最佳出价策略提升GMV 3.1%，最佳环境模型降低MAE 28.3%；11天在线A/B测试实现ROI提升3.25%、GMV提升6.67%。这解决了现有方法直接进化源代码导致设计变更难以实现、搜索经验难以重用的问题。",
+  "tags": [
+    "LLM",
+    "Auto-bidding",
+    "Algorithm Discovery"
+  ],
+  "relevance_score": 0.8,
+  "category": "llm",
+  "key_insight": "通过将蓝图图作为进化候选并利用Wiki知识库提炼经验，ADAGE实现了LLM驱动的自动出价算法发现，显著提升GMV和ROI。"
+}

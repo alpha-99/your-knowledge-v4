@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-08-027",
+  "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+  "source": "Google AI Blog",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+  "collected_at": "2026-12-08T07:36:04.242277+00:00",
+  "summary": "Google与Kaggle联合推出AI评估强化课程（AI Evaluation Intensive），旨在通过实践项目帮助开发者掌握AI模型评估的核心方法。课程涵盖评估指标设计、基准测试构建、结果分析等关键环节，强调从抽象概念到实际应用的转化。参与者将学习如何系统化评估模型性能，并利用Kaggle平台进行实战演练，提升AI开发中的质量保障能力。",
+  "tags": [
+    "AI评估",
+    "Kaggle",
+    "Google"
+  ],
+  "relevance_score": 0.8,
+  "category": "llm",
+  "key_insight": "通过实践课程将AI评估从抽象概念转化为可操作的技能，是提升模型可靠性的关键路径。"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-08-015",
+  "title": "DiscoMol: A Novel Meta-Learning Framework for Discovering Training Rules of Molecular Property Predictors",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.10898v1",
+  "collected_at": "2026-12-08T07:36:04.242277+00:00",
+  "summary": "DiscoMol提出一种元学习框架，用于自动发现分子性质预测器的训练更新规则。它融合传统分子特征与GNN表示构建多模态特征空间，将任务重构为双层元学习问题：内循环用LSTM元网络生成目标训练基学习器，外循环优化元网络作为可迁移的更新规则。通过任务标识符和平衡采样支持多任务元训练。在MoleculeNet基准上，无需大规模外部数据或预训练模型即可取得有竞争力性能，表明元学习优化是分子性质预测的实用方向。",
+  "tags": [
+    "分子性质预测",
+    "元学习",
+    "图神经网络",
+    "双层优化",
+    "LSTM"
+  ],
+  "relevance_score": 0.8,
+  "category": "framework",
+  "key_insight": "通过元学习发现可迁移的更新规则，而非依赖大规模预训练，能有效缓解小样本下的标签记忆问题，提升分子性质预测性能。"
+}
