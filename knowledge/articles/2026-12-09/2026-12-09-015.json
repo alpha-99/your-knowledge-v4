@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-09-015",
+  "title": "Not All Errors Are Final: Hallucination Mitigation as Trajectory Search in Diffusion Language Models",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.13589v1",
+  "collected_at": "2026-12-09T08:12:56.746193+00:00",
+  "summary": "扩散大语言模型通过迭代去噪生成答案，错误轨迹不排除其他轨迹正确。研究发现参考答案在15.04%默认错误中潜在可达，但事实错误后期易检测而干预效果差。提出ReTrace框架，将幻觉缓解视为选择性轨迹搜索，利用先前轨迹后期证据指导后续早期干预，无需金答案，用LTT选择策略。在SimpleQA上纠正60个错误，仅损害2个正确，准确率从2.66%提升至9.35%，多个骨干和基准验证有效。",
+  "tags": [
+    "扩散语言模型",
+    "幻觉缓解",
+    "轨迹搜索",
+    "推理时干预"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "幻觉缓解可建模为轨迹搜索，利用后期证据指导早期干预，无需外部知识或参数更新。"
+}

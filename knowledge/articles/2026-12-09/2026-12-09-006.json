@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-09-006",
+  "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+  "source": "Lobsters AI/ML",
+  "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+  "collected_at": "2026-12-09T08:12:56.746193+00:00",
+  "summary": "Vitalik Buterin 探讨了 AI 数学中一个突破性的乘法算法，该算法将大数乘法复杂度降至 O(n log n) 以下，打破了传统认知。文章深入分析了该算法对 AI 计算效率的潜在影响，并讨论了其数学原理与实现细节。",
+  "tags": [
+    "乘法算法",
+    "计算复杂度",
+    "AI数学"
+  ],
+  "relevance_score": 0.8,
+  "category": "algorithm",
+  "key_insight": "突破 n log n 下界的乘法算法可能显著提升 AI 中大规模矩阵运算的效率。"
+}

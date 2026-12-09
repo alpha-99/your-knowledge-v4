@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-09-009",
+  "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.13675v1",
+  "collected_at": "2026-12-09T08:12:56.746193+00:00",
+  "summary": "OSCP是一种用于基础模型智能体强化学习的辅助预测方法。在每次策略更新时，它复用当前策略收集的轨迹，从成功轨迹中提取任务相关的状态变化，并按时间排序形成辅助预测目标。模型通过自回归交叉熵损失联合学习预测这些目标，从而从多步状态演化中获得额外监督。在ALFWorld和WebShop上，OSCP分别达到84.6%和73.9%的平均任务成功率，优于GRPO和PaW；在ScienceWorld上，达到40%训练成功率所需轨迹比GRPO少40.6%。该方法无需额外环境交互或独立世界模型，且不增加推理成本。",
+  "tags": [
+    "强化学习",
+    "基础模型智能体",
+    "辅助预测",
+    "状态变化",
+    "多步监督"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "通过预测成功轨迹中有序状态变化，为智能体提供多步时间上的额外监督，显著提升样本效率与任务成功率。"
+}

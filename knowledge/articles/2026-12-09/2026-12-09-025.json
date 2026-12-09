@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-09-025",
+  "title": "Harness Adapters for All, Now!",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/harness-adapters-for-all",
+  "collected_at": "2026-12-09T08:12:56.746193+00:00",
+  "summary": "文章介绍了如何将参数高效微调（PEFT）适配器集成到Hugging Face的评估工具（lm-evaluation-harness）中，使得所有模型都能轻松使用适配器进行微调和评估，无需修改模型代码。这大大简化了适配器在评估流程中的使用，提高了实验效率。",
+  "tags": [
+    "adapter",
+    "PEFT",
+    "evaluation"
+  ],
+  "relevance_score": 0.8,
+  "category": "framework",
+  "key_insight": "将适配器集成到评估工具中，让所有模型都能无缝使用PEFT，简化了实验流程。"
+}

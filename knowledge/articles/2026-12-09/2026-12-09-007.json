@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-09-007",
+  "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.13684v1",
+  "collected_at": "2026-12-09T08:12:56.746193+00:00",
+  "summary": "AmphionLive 是一个开源的全双工语音交互代理，发布了数据集、模型和实时代理框架。它采用交互模型范式，将快速、始终在线的语音前端与异步后端 LLM 代理配对，支持直接对话和工具调用，并允许用户听到进度、中断或引导任务。其数据模型处理交错语音和文本输入，包括代码和通话中修正。EmiliaDuplex 提供 55.8k 小时多语言双通道对话，是首个具有异步委托的交互模型公共语料库。AmphionLive-1.0 套件（1.7B/4B/9B）通过 LoRA 训练将文本 LLM 适配为 Thinker-Talker 前端，每 80ms 做出轮次和打断决策，实现说话、工具调用和监听并发。在多个基准上，9B 模型展现出低延迟和自然轮次，并在工具使用上领先。项目开源了数据集、模型和代理框架，可直接集成到 DeepSeek Harness、Pi、Claude Code 和 Codex CLI。",
+  "tags": [
+    "full-duplex voice",
+    "interaction model",
+    "open-source agent"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "通过将快速语音前端与异步 LLM 后端配对，实现了低延迟、可打断的全双工语音交互，并开源了首个支持异步委托的交互模型语料库。"
+}

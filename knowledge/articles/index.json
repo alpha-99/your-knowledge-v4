@@ -5878,5 +5878,250 @@
     "category": "agent",
     "relevance_score": 0.85,
     "path": "knowledge/articles/2026-12-08/2026-12-08-036.json"
+  },
+  {
+    "id": "2026-12-09-000",
+    "title": "NousResearch/hermes-agent",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-09/2026-12-09-000.json"
+  },
+  {
+    "id": "2026-12-09-001",
+    "title": "firecrawl/firecrawl",
+    "category": "tool",
+    "relevance_score": 0.95,
+    "path": "knowledge/articles/2026-12-09/2026-12-09-001.json"
+  },
+  {
+    "id": "2026-12-09-002",
+    "title": "langgenius/dify",
+    "category": "framework",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-09/2026-12-09-002.json"
+  },
+  {
+    "id": "2026-12-09-003",
+    "title": "langchain-ai/langchain",
+    "category": "framework",
+    "relevance_score": 0.95,
+    "path": "knowledge/articles/2026-12-09/2026-12-09-003.json"
+  },
+  {
+    "id": "2026-12-09-004",
+    "title": "Shubhamsaboo/awesome-llm-apps",
+    "category": "tool",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-09/2026-12-09-004.json"
+  },
+  {
+    "id": "2026-12-09-005",
+    "title": "Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-09/2026-12-09-005.json"
+  },
+  {
+    "id": "2026-12-09-006",
+    "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+    "category": "algorithm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-09/2026-12-09-006.json"
+  },
+  {
+    "id": "2026-12-09-007",
+    "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-09/2026-12-09-007.json"
+  },
+  {
+    "id": "2026-12-09-008",
+    "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+    "category": "multimodal",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-09/2026-12-09-008.json"
+  },
+  {
+    "id": "2026-12-09-009",
+    "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-09/2026-12-09-009.json"
+  },
+  {
+    "id": "2026-12-09-010",
+    "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-09/2026-12-09-010.json"
+  },
+  {
+    "id": "2026-12-09-011",
+    "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-09/2026-12-09-011.json"
+  },
+  {
+    "id": "2026-12-09-012",
+    "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
+    "category": "framework",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-09/2026-12-09-012.json"
+  },
+  {
+    "id": "2026-12-09-013",
+    "title": "Noise Schedule Tuning for Flow Matching",
+    "category": "generative",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-09/2026-12-09-013.json"
+  },
+  {
+    "id": "2026-12-09-014",
+    "title": "Safe Deployment-Time Learning from Untrusted Users",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-09/2026-12-09-014.json"
+  },
+  {
+    "id": "2026-12-09-015",
+    "title": "Not All Errors Are Final: Hallucination Mitigation as Trajectory Search in Diffusion Language Models",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-09/2026-12-09-015.json"
+  },
+  {
+    "id": "2026-12-09-016",
+    "title": "Reference-Free Skill-Based Self-Evolution for Professional Work",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-09/2026-12-09-016.json"
+  },
+  {
+    "id": "2026-12-09-017",
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-09/2026-12-09-017.json"
+  },
+  {
+    "id": "2026-12-09-018",
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "category": "llm",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-09/2026-12-09-018.json"
+  },
+  {
+    "id": "2026-12-09-019",
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "category": "llm",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-09/2026-12-09-019.json"
+  },
+  {
+    "id": "2026-12-09-020",
+    "title": "Using Claude to find a new dwarf planet candidate in public telescope data - Anthropic",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-09/2026-12-09-020.json"
+  },
+  {
+    "id": "2026-12-09-021",
+    "title": "Can coding agents accelerate social science? - Anthropic",
+    "category": "agent",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-09/2026-12-09-021.json"
+  },
+  {
+    "id": "2026-12-09-022",
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography - Anthropic",
+    "category": "security",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-09/2026-12-09-022.json"
+  },
+  {
+    "id": "2026-12-09-023",
+    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+    "category": "tool",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-09/2026-12-09-023.json"
+  },
+  {
+    "id": "2026-12-09-024",
+    "title": "Post-quantum SSH on the Hub",
+    "category": "tool",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-09/2026-12-09-024.json"
+  },
+  {
+    "id": "2026-12-09-025",
+    "title": "Harness Adapters for All, Now!",
+    "category": "framework",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-09/2026-12-09-025.json"
+  },
+  {
+    "id": "2026-12-09-026",
+    "title": "The Citizen Evaluator: the missing half of the Citizen Developer",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-09/2026-12-09-026.json"
+  },
+  {
+    "id": "2026-12-09-027",
+    "title": "Building Persistent Agents",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-09/2026-12-09-027.json"
+  },
+  {
+    "id": "2026-12-09-028",
+    "title": "Toward goal-oriented agent improvement with LangSmith Engine",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-09/2026-12-09-028.json"
+  },
+  {
+    "id": "2026-12-09-029",
+    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "category": "tool",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-09/2026-12-09-029.json"
+  },
+  {
+    "id": "2026-12-09-030",
+    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "category": "tool",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-09/2026-12-09-030.json"
+  },
+  {
+    "id": "2026-12-09-031",
+    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "category": "tool",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-09/2026-12-09-031.json"
+  },
+  {
+    "id": "2026-12-09-032",
+    "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+    "category": "llm",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-09/2026-12-09-032.json"
+  },
+  {
+    "id": "2026-12-09-033",
+    "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+    "category": "policy",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-09/2026-12-09-033.json"
+  },
+  {
+    "id": "2026-12-09-034",
+    "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+    "category": "llm",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-09/2026-12-09-034.json"
   }
 ]

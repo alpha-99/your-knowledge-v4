@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-09-033",
+  "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+  "collected_at": "2026-12-09T08:12:56.746193+00:00",
+  "summary": "美国司法部公布更新起诉书，指控中国科技高管代表Megaspeed公司，通过复杂网络将英伟达高端AI芯片非法转运至中国，规避美国出口管制。该案与超级微电脑联合创始人Yih-Shyan 'Wally' Liaw等联邦案件相关，揭示了AI芯片黑市运作模式。此举表明美国正加大对AI硬件出口管制的执法力度，对全球AI供应链合规提出更高要求。",
+  "tags": [
+    "芯片走私",
+    "出口管制",
+    "英伟达",
+    "AI硬件",
+    "法律合规"
+  ],
+  "relevance_score": 0.7,
+  "category": "policy",
+  "key_insight": "美国对AI芯片出口管制的执法升级，凸显了AI硬件供应链的合规风险，企业需重新审视跨境技术转移策略。"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-09-012",
+  "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.13637v1",
+  "collected_at": "2026-12-09T08:12:56.746193+00:00",
+  "summary": "FORGE-Bench是一个评估工业视频生成模型功能保真度的新基准。它覆盖五个工业领域，从工业逻辑与事实对齐、几何完整性、物理合理性、时间一致性、参考与运动保真度、应用有用性六个维度，构建了500个文本-图像对，并评估了十个主流模型。采用证据基础、轴特定分数上限和事件覆盖缩放方法，确保诊断准确性。结果显示最佳模型平均得分仅34.23/100，尤其在工业逻辑（12.61）和物理合理性（19.70）上表现薄弱，凸显了现有模型在工业场景下的结构性缺陷。",
+  "tags": [
+    "视频生成",
+    "基准测试",
+    "工业应用"
+  ],
+  "relevance_score": 0.7,
+  "category": "framework",
+  "key_insight": "现有视频生成模型在工业逻辑和物理约束上严重不足，需要专门针对工业功能保真度的评估基准来驱动改进。"
+}

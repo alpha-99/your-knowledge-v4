@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-09-014",
+  "title": "Safe Deployment-Time Learning from Untrusted Users",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.13633v1",
+  "collected_at": "2026-12-09T08:12:56.746193+00:00",
+  "summary": "针对部署时学习（DTL）中用户提供新类标签的信任问题，本文提出SafeDTL框架。DTL利用VLM和LLM校验标签，但存在两个攻击通道：对手抢先命名新类并引导LLM，使新类被错误吸收至已知类，或仅展示VLM接受的图像以学习伪装假标签。SafeDTL以智能体视觉证据为核心，要求学习者同意标签加入已知类，LLM同义词裁决仅作为提议，直至图像相似才生效，并移除反复被反驳的声明。实验表明，SafeDTL将第一类攻击限制在2.2%以内，伪装假标签限制在26.2%（DTL为95-100%），且干净准确率变化仅-1.1至+2.0点。",
+  "tags": [
+    "部署时学习",
+    "对抗攻击",
+    "视觉语言模型"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "SafeDTL通过视觉证据与LLM提议机制，有效抵御部署时学习中的对抗性标签攻击，显著降低误吸收和伪装假标签率。"
+}

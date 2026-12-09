@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-09-008",
+  "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.13678v1",
+  "collected_at": "2026-12-09T08:12:56.746193+00:00",
+  "summary": "Program2Video提出用紧凑的视觉程序（DSL）统一控制视频生成中的身份、位置、运动、时序、堆叠顺序和相机运动等因子。编译器将程序光栅化为可预览的控制视频，用户可直接编辑程序文本或通过交互UI修改。训练时从专业动态图形模板提取关键帧，微调预训练视频扩散Transformer（低秩适配器）。仅用动态图形训练，模型在真实视频和编辑场景中也能遵循程序，在Physics-IQ Verified上比Wan 2.2提升12分。",
+  "tags": [
+    "视频生成",
+    "程序化控制",
+    "扩散模型",
+    "DSL",
+    "时空控制"
+  ],
+  "relevance_score": 0.85,
+  "category": "multimodal",
+  "key_insight": "将异构控制信号编译为统一的可编辑视觉程序词汇表，实现精确且可预测的时空视频控制。"
+}

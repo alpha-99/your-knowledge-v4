@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-09-010",
+  "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.13673v1",
+  "collected_at": "2026-12-09T08:12:56.746193+00:00",
+  "summary": "该研究提出一种基于理论框架的评分标准，用于评估AI智能体在战略对话中的说服与谈判行为。通过LLM法官对回复和轨迹进行评分，发现该评分能显著预测最终决策结果：在谈判场景中，强推理法官的评分将预测误差降低39.3%；在慈善捐赠说服场景中降低27.0%。相比之下，通用自然语言生成质量评分几乎无预测力。研究证明，该工具可为开发者提供行为级反馈，并为研究者提供衡量智能体行为与人类决策关联的方法。",
+  "tags": [
+    "AI Agent",
+    "LLM Judge",
+    "Persuasion",
+    "Negotiation",
+    "Evaluation"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "基于理论框架的LLM法官评分能预测实际决策结果，而通用质量评分不能，这为评估AI智能体对用户决策的影响提供了有效工具。"
+}

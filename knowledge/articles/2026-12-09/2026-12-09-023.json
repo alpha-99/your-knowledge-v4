@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-09-023",
+  "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/allenai/specter3",
+  "collected_at": "2026-12-09T08:12:56.746193+00:00",
+  "summary": "SPECTER3 是 AllenAI 发布的新一代科学文献嵌入模型，专为科学搜索和专利检索设计。它基于 Transformer 架构，通过在大规模科学论文和专利语料上训练，生成能够捕捉学术文档语义相似性的向量表示。该模型支持文档级嵌入，可用于相似论文推荐、检索增强生成（RAG）和专利分类等任务。相比前代 SPECTER 和 SPECTER2，SPECTER3 在专利检索和跨领域科学搜索上表现更优，并提供了轻量级版本以平衡性能与效率。",
+  "tags": [
+    "嵌入模型",
+    "科学检索",
+    "专利检索",
+    "RAG",
+    "Transformer"
+  ],
+  "relevance_score": 0.85,
+  "category": "tool",
+  "key_insight": "SPECTER3 通过统一科学论文与专利的嵌入空间，显著提升了跨领域检索的准确性，是构建学术 RAG 系统的关键组件。"
+}

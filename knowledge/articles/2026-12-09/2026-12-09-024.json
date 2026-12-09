@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-09-024",
+  "title": "Post-quantum SSH on the Hub",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/ssh-post-quantum",
+  "collected_at": "2026-12-09T08:12:56.746193+00:00",
+  "summary": "本文介绍了Hugging Face Hub对后量子SSH的支持，旨在应对量子计算对传统加密算法的威胁。文章详细说明了如何生成和使用基于ML-KEM（Kyber）和ML-DSA（Dilithium）的后量子SSH密钥对，并演示了在Hub上配置SSH访问的过程。通过实际示例，作者展示了后量子SSH的兼容性和易用性，强调了在基础设施中提前部署抗量子加密的重要性。文章还讨论了现有SSH生态的迁移策略，为开发者和运维人员提供了实践指南。",
+  "tags": [
+    "post-quantum",
+    "SSH",
+    "cryptography",
+    "ML-KEM",
+    "ML-DSA"
+  ],
+  "relevance_score": 0.8,
+  "category": "tool",
+  "key_insight": "后量子SSH已可在Hugging Face Hub上实际部署，为应对量子计算威胁提供了可操作的迁移路径。"
+}

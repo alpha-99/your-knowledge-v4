@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-09-028",
+  "title": "Toward goal-oriented agent improvement with LangSmith Engine",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+  "collected_at": "2026-12-09T08:12:56.746193+00:00",
+  "summary": "LangChain 在 LangSmith Engine 中引入 Goals 功能，允许用户用自然语言描述期望达成的目标。Engine 根据该目标自动决定需要调查的方向和应优先实施的改进措施，从而将 agent 的优化过程从人工驱动转变为目标导向的自主迭代。这一机制旨在提升 agent 开发的效率和针对性，使改进工作始终围绕用户的实际需求展开。",
+  "tags": [
+    "agent",
+    "langsmith",
+    "goal-oriented",
+    "improvement",
+    "framework"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "通过自然语言目标驱动 agent 的自主改进，实现目标导向的持续优化。"
+}

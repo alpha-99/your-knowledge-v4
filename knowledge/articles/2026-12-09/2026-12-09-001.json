@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-09-001",
+  "title": "firecrawl/firecrawl",
+  "source": "github",
+  "url": "https://github.com/firecrawl/firecrawl",
+  "collected_at": "2026-12-09T08:12:56.740194+00:00",
+  "summary": "Firecrawl 是一个开源的知识基础设施，旨在为 AI 代理提供连接 Web 和 Alexandria 知识库的能力。它提供网页抓取、爬取、内容提取、搜索和结构化数据转换等功能，支持将网页内容转换为 LLM 友好的格式，并集成到 RAG 或代理工作流中。项目简化了从互联网获取实时数据的过程，使代理能够更智能地访问外部信息。",
+  "tags": [
+    "web scraping",
+    "LLM",
+    "agent",
+    "RAG",
+    "data extraction"
+  ],
+  "relevance_score": 0.95,
+  "category": "tool",
+  "key_insight": "Firecrawl 通过统一的 API 将网页抓取和知识库集成，为 AI 代理提供实时、结构化的外部数据访问能力。"
+}

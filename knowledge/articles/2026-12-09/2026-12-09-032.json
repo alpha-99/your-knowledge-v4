@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-09-032",
+  "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+  "collected_at": "2026-12-09T08:12:56.746193+00:00",
+  "summary": "Anthropic宣布更新Claude的使用政策，禁止用户利用该模型开发或改进破解密码学的方法。此举源于近期AI模型在密码学领域发现了弱点，Anthropic担心相关研究可能被滥用，威胁互联网安全。新政策旨在防止Claude被用于恶意破解加密技术，但可能对合法的网络安全研究造成限制。",
+  "tags": [
+    "AI安全",
+    "密码学",
+    "使用政策",
+    "Anthropic",
+    "Claude"
+  ],
+  "relevance_score": 0.7,
+  "category": "llm",
+  "key_insight": "AI模型在密码学上的能力提升促使Anthropic限制相关研究，以平衡安全与风险。"
+}

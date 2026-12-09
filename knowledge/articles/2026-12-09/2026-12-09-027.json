@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-09-027",
+  "title": "Building Persistent Agents",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/building-persistent-agents",
+  "collected_at": "2026-12-09T08:12:56.746193+00:00",
+  "summary": "本文探讨了持久化代理（Persistent Agents）的设计与治理。这类代理持续运行、朝目标推进、随时间自我改进，并跨越团队与工具协作。文章强调需从三个维度管理：设计（明确目标与记忆机制）、观察（监控行为与性能）、治理（设定边界与合规）。核心在于将代理从一次性任务执行者转变为长期运行的自主系统，同时确保可控性与可追溯性。",
+  "tags": [
+    "persistent-agents",
+    "agent-governance",
+    "autonomous-agents"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "持久化代理的核心在于设计、观察与治理三位一体，使其能长期自主运行并持续改进。"
+}

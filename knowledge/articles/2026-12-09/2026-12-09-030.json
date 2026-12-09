@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-09-030",
+  "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+  "source": "Google AI Blog",
+  "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+  "collected_at": "2026-12-09T08:12:56.746193+00:00",
+  "summary": "Google Analytics推出Ask Advisor功能，利用对话式Gemini大模型，帮助用户通过自然语言查询回顾2026年表现，诊断性能问题，并基于数据洞察规划2027年策略。该工具简化了数据分析流程，使非技术用户也能轻松获取深度洞察。",
+  "tags": [
+    "Google Analytics",
+    "Gemini",
+    "对话式分析"
+  ],
+  "relevance_score": 0.85,
+  "category": "tool",
+  "key_insight": "Ask Advisor将Gemini的对话式能力融入Google Analytics，让用户以自然语言交互方式快速诊断年度数据并指导未来规划。"
+}

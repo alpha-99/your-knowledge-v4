@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-09-016",
+  "title": "Reference-Free Skill-Based Self-Evolution for Professional Work",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.13587v1",
+  "collected_at": "2026-12-09T08:12:56.746193+00:00",
+  "summary": "本文研究无参考的技能自进化方法，用于专业工作场景。现有方法依赖外部验证器，但专业任务的成功难以验证。作者提出SkillOpt-GDP，一种完全无参考的管线，利用LLM批判轨迹、生成技能并验证更新，无需真值验证器。在GDPval上，加权评分提升5.0分，技能可迁移至JobBench提升4.3分。同时引入GDPJudgeBench诊断基准，发现批判质量决定候选技能更新的有用性，验证决定更新是否保留。结果表明无参考技能进化可行，但LLM自验证是扩展的关键瓶颈。",
+  "tags": [
+    "skill evolution",
+    "LLM self-verification",
+    "agent"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "无参考技能进化可行，但LLM自验证是扩展的关键瓶颈。"
+}

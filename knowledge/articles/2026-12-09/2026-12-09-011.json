@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-09-011",
+  "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.13645v1",
+  "collected_at": "2026-12-09T08:12:56.746193+00:00",
+  "summary": "该研究针对视觉语言动作（VLA）模型可解释性不足的问题，提出一种基于稀疏自编码器（SAE）的推理时干预方法。与传统激活空间干预不同，该方法直接作用于权重向量，在不需额外训练数据的情况下解耦多义特征，精确放大目标概念。在OpenVLA-Libero10长时任务基准上，相比提示和权重空间基线，该方法将执行时间缩短0.5-1.42秒，并在特定干预强度下提升LIBERO-10任务成功率。工作揭示了概念可控性的不对称性，为安全、可解释的机器人部署提供了新思路。",
+  "tags": [
+    "可解释性",
+    "VLA模型",
+    "SAE引导",
+    "机器人控制",
+    "推理时干预"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "通过权重空间SAE引导，无需额外数据即可精确控制机器人行为概念，显著提升长时任务效率。"
+}

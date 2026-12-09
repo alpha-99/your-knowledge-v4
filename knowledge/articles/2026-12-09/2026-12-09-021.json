@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-09-021",
+  "title": "Can coding agents accelerate social science? - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vOU9uZFo5SmlPNk8xSElwMmlvNkJocGRtNFZZdmYwYUc2OTd2R01PeWZDenZKcWQ5ZFl3eFZpQm9YV3dOeEVWTnVya1pRZW9tMkt4ZTRsbDRxdlJlWFpfRFZ6Zw?oc=5",
+  "collected_at": "2026-12-09T08:12:56.746193+00:00",
+  "summary": "Anthropic 探讨了编码智能体（coding agents）在社会科学研究中的应用潜力。文章认为，社会科学研究常涉及大量数据处理、文本分析和模型构建，而编码智能体可以自动化这些任务，加速研究流程。通过自然语言指令，研究者无需精通编程即可完成复杂的数据处理和分析，从而降低技术门槛，提高研究效率。文章可能结合了实际案例或实验，评估了编码智能体在社会科学研究中的可行性和局限性。",
+  "tags": [
+    "coding agents",
+    "social science",
+    "automation",
+    "research acceleration",
+    "Anthropic"
+  ],
+  "relevance_score": 0.75,
+  "category": "agent",
+  "key_insight": "编码智能体通过自然语言交互可显著降低社会科学研究中的编程门槛，加速数据处理与分析流程。"
+}

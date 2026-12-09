@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-09-013",
+  "title": "Noise Schedule Tuning for Flow Matching",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.13634v1",
+  "collected_at": "2026-12-09T08:12:56.746193+00:00",
+  "summary": "本文研究flow matching生成模型中噪声调度与训练过程的交互，提出一种称为“train and tune”的训练方法：先在不固定噪声调度的情况下训练模型，再使用独立的调优数据选择使模型表现最佳的调度。作者首次将该调优过程形式化为统计学习问题，并聚焦于样本复杂度——即需要多少调优数据才能学习到接近最优的噪声调度。主要结果给出了该样本复杂度的上界，为噪声调度调优建立了首个统计理论基础。分析结合了再生核希尔伯特空间、代数几何与统计学习理论工具。",
+  "tags": [
+    "flow matching",
+    "noise schedule",
+    "statistical learning"
+  ],
+  "relevance_score": 0.75,
+  "category": "generative",
+  "key_insight": "首次为噪声调度调优建立统计学习框架，并给出学习近优调度所需的样本复杂度上界。"
+}

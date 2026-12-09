@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-09-002",
+  "title": "langgenius/dify",
+  "source": "github",
+  "url": "https://github.com/langgenius/dify",
+  "collected_at": "2026-12-09T08:12:56.740197+00:00",
+  "summary": "Dify是一个开源LLM应用开发平台，提供可视化的工作流编排、RAG管道构建和Agent能力，支持丰富的AI模型和工具集成。它允许团队在云端、VPC或自托管环境中快速从原型迭代到生产部署，无需重构技术栈。核心特性包括：可视化Agent工作流、可配置的RAG检索、多模型适配、工具调用、监控和日志等。适合构建聊天机器人、知识库问答、自动化流程等应用。",
+  "tags": [
+    "LLM应用开发",
+    "Agent工作流",
+    "RAG管道"
+  ],
+  "relevance_score": 0.9,
+  "category": "framework",
+  "key_insight": "Dify通过可视化编排和全栈集成，显著降低了从原型到生产级AI应用的门槛。"
+}
