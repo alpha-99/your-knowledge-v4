@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-10-035",
+  "title": "The transition to post-quantum cryptography is urgent but confusing",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+  "collected_at": "2026-12-10T11:47:18.540908+00:00",
+  "summary": "文章讨论后量子密码迁移的紧迫性与复杂性。NSA建议立即加速迁移，同时AI相关研究暴露现有密码体系潜在弱点，使企业面临标准选择、密钥管理、系统兼容和迁移成本等挑战。当前后量子方案虽已标准化，但实际部署仍缺乏清晰路径，容易因误配置或过渡期风险造成安全漏洞。",
+  "tags": [
+    "后量子密码",
+    "密码迁移",
+    "网络安全",
+    "NSA",
+    "AI风险"
+  ],
+  "relevance_score": 0.78,
+  "category": "security",
+  "key_insight": "后量子密码迁移已从理论议题变成现实安全工程问题，核心难点不在算法本身，而在大规模系统兼容、密钥管理和过渡期风险控制。"
+}

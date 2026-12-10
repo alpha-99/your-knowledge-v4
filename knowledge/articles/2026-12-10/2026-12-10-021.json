@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-10-021",
+  "title": "The political economy of multi-agent governance - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JX3JoVm00elE2V2JOd1gwYjBGeVM0cnkyc0E3UmpVZFVkVWhmZ3dQVV85UkZ4dUZVN1ZQMTdHNlJWUWppVTRUcEhTa0k2T1ZqNnFEMWY4OXk3T3l4enk0ZUhCQ2lXTnVl?oc=5",
+  "collected_at": "2026-12-10T11:47:18.540908+00:00",
+  "summary": "本文从政治经济学视角分析多智能体系统的治理问题。探讨多个AI智能体在协作或竞争中的权力结构、激励机制和治理框架，研究如何设计有效的治理机制来协调多智能体行为，确保系统安全、透明和可控。文章可能提出基于市场、规则或层级机制的治理方案，并讨论其伦理和实际应用，为AI多智能体系统的安全部署提供理论指导。",
+  "tags": [
+    "多智能体",
+    "治理",
+    "AI安全",
+    "政治经济学",
+    "激励机制"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "多智能体系统的治理需结合政治经济学原理，设计合理的权力与激励机制，以确保AI系统的安全与可控。"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-10-015",
+  "title": "Training LLMs to Guide Research by Studying AI Research Papers",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.15445v1",
+  "collected_at": "2026-12-10T11:47:18.540908+00:00",
+  "summary": "PESTO将AI论文拆解为识别文献缺口、提出方法、设计实验和解释结果等短程决策任务，并用准则级评分奖励训练模型。作者先在ICML、ICLR、NeurIPS和arXiv论文构建任务，对27B模型进行SFT与RL。该方法降低科研反馈噪声和归因难度，提升留出任务表现，并迁移到需实现与评估的开放研究场景；案例中改进ICML 2026 oral论文基线。",
+  "tags": [
+    "LLM训练",
+    "强化学习",
+    "科研智能体",
+    "奖励建模",
+    "论文驱动学习"
+  ],
+  "relevance_score": 0.88,
+  "category": "llm",
+  "key_insight": "把长程科研过程转化为可评分的短程论文任务，用准则奖励替代单一结果奖励，使模型学会可迁移的研究决策。"
+}

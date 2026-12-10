@@ -6123,5 +6123,257 @@
     "category": "llm",
     "relevance_score": 0.7,
     "path": "knowledge/articles/2026-12-09/2026-12-09-034.json"
+  },
+  {
+    "id": "2026-12-10-000",
+    "title": "NousResearch/hermes-agent",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-10/2026-12-10-000.json"
+  },
+  {
+    "id": "2026-12-10-001",
+    "title": "firecrawl/firecrawl",
+    "category": "tool",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-10/2026-12-10-001.json"
+  },
+  {
+    "id": "2026-12-10-002",
+    "title": "DietrichGebert/ponytail",
+    "category": "tool",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-10/2026-12-10-002.json"
+  },
+  {
+    "id": "2026-12-10-003",
+    "title": "langgenius/dify",
+    "category": "framework",
+    "relevance_score": 0.95,
+    "path": "knowledge/articles/2026-12-10/2026-12-10-003.json"
+  },
+  {
+    "id": "2026-12-10-004",
+    "title": "langchain-ai/langchain",
+    "category": "framework",
+    "relevance_score": 0.95,
+    "path": "knowledge/articles/2026-12-10/2026-12-10-004.json"
+  },
+  {
+    "id": "2026-12-10-005",
+    "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+    "category": "policy",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-10/2026-12-10-005.json"
+  },
+  {
+    "id": "2026-12-10-006",
+    "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-10/2026-12-10-006.json"
+  },
+  {
+    "id": "2026-12-10-007",
+    "title": "Rebuild What, Exactly?",
+    "category": "llm",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-10/2026-12-10-007.json"
+  },
+  {
+    "id": "2026-12-10-008",
+    "title": "Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-10/2026-12-10-008.json"
+  },
+  {
+    "id": "2026-12-10-009",
+    "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-10/2026-12-10-009.json"
+  },
+  {
+    "id": "2026-12-10-010",
+    "title": "On the science of autonomous research and discovery I",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-10/2026-12-10-010.json"
+  },
+  {
+    "id": "2026-12-10-011",
+    "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-10/2026-12-10-011.json"
+  },
+  {
+    "id": "2026-12-10-012",
+    "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+    "category": "framework",
+    "relevance_score": 0.78,
+    "path": "knowledge/articles/2026-12-10/2026-12-10-012.json"
+  },
+  {
+    "id": "2026-12-10-013",
+    "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+    "category": "ai-safety",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-10/2026-12-10-013.json"
+  },
+  {
+    "id": "2026-12-10-014",
+    "title": "Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization",
+    "category": "optimization",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-10/2026-12-10-014.json"
+  },
+  {
+    "id": "2026-12-10-015",
+    "title": "Training LLMs to Guide Research by Studying AI Research Papers",
+    "category": "llm",
+    "relevance_score": 0.88,
+    "path": "knowledge/articles/2026-12-10/2026-12-10-015.json"
+  },
+  {
+    "id": "2026-12-10-016",
+    "title": "One-Step Feature Learning in Two-Layer Networks: Polynomial Features",
+    "category": "deep_learning",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-10/2026-12-10-016.json"
+  },
+  {
+    "id": "2026-12-10-017",
+    "title": "When English Says Only \"You\": Script and Social Register in LLM Generation",
+    "category": "llm",
+    "relevance_score": 0.78,
+    "path": "knowledge/articles/2026-12-10/2026-12-10-017.json"
+  },
+  {
+    "id": "2026-12-10-018",
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "category": "safety",
+    "relevance_score": 0.72,
+    "path": "knowledge/articles/2026-12-10/2026-12-10-018.json"
+  },
+  {
+    "id": "2026-12-10-019",
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-10/2026-12-10-019.json"
+  },
+  {
+    "id": "2026-12-10-020",
+    "title": "How much water and electricity does AI use?",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-10/2026-12-10-020.json"
+  },
+  {
+    "id": "2026-12-10-021",
+    "title": "The political economy of multi-agent governance - Anthropic",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-10/2026-12-10-021.json"
+  },
+  {
+    "id": "2026-12-10-022",
+    "title": "Pretraining Data Can Play a Large Role in Misalignment - Anthropic Alignment Science Blog",
+    "category": "llm",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-10/2026-12-10-022.json"
+  },
+  {
+    "id": "2026-12-10-023",
+    "title": "Using Claude to find a new dwarf planet candidate in public telescope data - Anthropic",
+    "category": "llm",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-10/2026-12-10-023.json"
+  },
+  {
+    "id": "2026-12-10-024",
+    "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+    "category": "model",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-10/2026-12-10-024.json"
+  },
+  {
+    "id": "2026-12-10-025",
+    "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-10/2026-12-10-025.json"
+  },
+  {
+    "id": "2026-12-10-026",
+    "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-10/2026-12-10-026.json"
+  },
+  {
+    "id": "2026-12-10-027",
+    "title": "Build persistent agents with LangSmith Managed Agents",
+    "category": "framework",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-10/2026-12-10-027.json"
+  },
+  {
+    "id": "2026-12-10-028",
+    "title": "The Citizen Evaluator: the missing half of the Citizen Developer",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-10/2026-12-10-028.json"
+  },
+  {
+    "id": "2026-12-10-029",
+    "title": "Building Persistent Agents",
+    "category": "agent",
+    "relevance_score": 0.92,
+    "path": "knowledge/articles/2026-12-10/2026-12-10-029.json"
+  },
+  {
+    "id": "2026-12-10-030",
+    "title": "Try your Google AI Ultra plan in eligible coding agents",
+    "category": "agent",
+    "relevance_score": 0.78,
+    "path": "knowledge/articles/2026-12-10/2026-12-10-030.json"
+  },
+  {
+    "id": "2026-12-10-031",
+    "title": "We’re co-designing an AI research assistant for policymakers.",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-10/2026-12-10-031.json"
+  },
+  {
+    "id": "2026-12-10-032",
+    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-10/2026-12-10-032.json"
+  },
+  {
+    "id": "2026-12-10-033",
+    "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+    "category": "safety",
+    "relevance_score": 0.78,
+    "path": "knowledge/articles/2026-12-10/2026-12-10-033.json"
+  },
+  {
+    "id": "2026-12-10-034",
+    "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+    "category": "tool",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-10/2026-12-10-034.json"
+  },
+  {
+    "id": "2026-12-10-035",
+    "title": "The transition to post-quantum cryptography is urgent but confusing",
+    "category": "security",
+    "relevance_score": 0.78,
+    "path": "knowledge/articles/2026-12-10/2026-12-10-035.json"
   }
 ]

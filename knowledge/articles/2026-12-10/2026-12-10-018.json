@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-10-018",
+  "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+  "source": "OpenAI Blog",
+  "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+  "collected_at": "2026-12-10T11:47:18.540908+00:00",
+  "summary": "OpenAI与Moonshot合作强化ChatGPT安全机制，针对暴力相关风险在对话中提前识别并触发干预，包括聊天内警告、风险提示和临时暂停账户，以在伤害发生前阻断升级。该方案强调早期识别、用户沟通与可恢复性，将安全从单纯内容过滤扩展到行为风险管理与账户级响应，并通过合作伙伴研究验证效果。",
+  "tags": [
+    "AI安全",
+    "内容风控",
+    "暴力预防",
+    "ChatGPT",
+    "账户干预"
+  ],
+  "relevance_score": 0.72,
+  "category": "safety",
+  "key_insight": "安全系统从事后内容过滤转向对话中早期识别与账户级临时暂停，以降低暴力伤害升级概率。"
+}

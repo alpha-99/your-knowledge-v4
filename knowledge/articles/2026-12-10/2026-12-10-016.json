@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-10-016",
+  "title": "One-Step Feature Learning in Two-Layer Networks: Polynomial Features",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.15423v1",
+  "collected_at": "2026-12-10T11:47:18.540908+00:00",
+  "summary": "本文分析两层网络在单步梯度下降后的特征矩阵谱结构，考虑NTK和mean-field两种缩放，输入为各向异性高斯协方差加秩一尖峰。通过固定度广义Hermite截断和Wick积分解构，将训练特征矩阵分解为bulk项加低秩多项式修正，误差为o(√n)算子范数。引入单一阈值指数κ统一刻画网络缩放、尖峰强度和步长，κ=0对应μP参数化。梯度步会移动条件预激活方差，导致高阶Hermite项收缩为低阶并产生常数特征；忽略该移动会使普通幂展开失效。当输入bulk协方差具有幂律谱衰减时，方差收缩消失，可将近似从截断激活扩展到全激活。",
+  "tags": [
+    "feature learning",
+    "two-layer networks",
+    "NTK",
+    "mean-field",
+    "Hermite expansion",
+    "Wick products",
+    "spectral analysis"
+  ],
+  "relevance_score": 0.75,
+  "category": "deep_learning",
+  "key_insight": "单步梯度下降后特征矩阵可分解为bulk加低秩多项式，阈值指数κ统一刻画缩放、尖峰和步长，κ=0对应μP参数化边界。"
+}

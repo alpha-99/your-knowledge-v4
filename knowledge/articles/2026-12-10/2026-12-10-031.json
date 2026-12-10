@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-10-031",
+  "title": "We’re co-designing an AI research assistant for policymakers.",
+  "source": "Google AI Blog",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+  "collected_at": "2026-12-10T11:47:18.540908+00:00",
+  "summary": "Google与南非合作共同设计Policy Compass，这是一个AI研究助手，旨在帮助政策制定者测试政策草案。该助手利用大语言模型和检索增强生成技术，从大量政策文档中提取证据，模拟政策影响，并提供反馈。通过人机协同设计，确保工具符合政策制定者的实际需求，提高政策制定的效率和科学性。",
+  "tags": [
+    "AI政策",
+    "政策分析",
+    "LLM"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "AI助手通过检索增强生成和模拟，帮助政策制定者测试政策草案，提升政策制定的实证基础。"
+}

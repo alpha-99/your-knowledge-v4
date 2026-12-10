@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-10-011",
+  "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.15487v1",
+  "collected_at": "2026-12-10T11:47:18.540908+00:00",
+  "summary": "针对前沿编码智能体将照片或视频重建为Blender场景的Real2Sim流程，AHa-3D把3D视觉工具嵌入反馈-修正闭环：用3D优先级队列和帧建议定位待检查对象与帧，X-Ray叠加深度差异与边缘使微小错位可见；数值求解器拟合物体位姿与光照功率，由智能体接受或拒绝。该方法在HARMONY300上降低Chamfer Distance 20%、光度损失减半，并在视频基准超越基线，可重建真实室内房间。",
+  "tags": [
+    "Real2Sim",
+    "3D视觉",
+    "智能体工具",
+    "场景重建",
+    "反馈闭环"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "将3D视觉的误差定位与数值求解作为工具交给智能体判断，可显著提升Real2Sim重建精度与效率。"
+}

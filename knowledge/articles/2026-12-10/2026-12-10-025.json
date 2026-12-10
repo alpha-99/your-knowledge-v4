@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-10-025",
+  "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+  "collected_at": "2026-12-10T11:47:18.540908+00:00",
+  "summary": "该文章记录了在联想ThinkStation PGX工作站（搭载NVIDIA GB10超级芯片）上，利用小语言模型（SLM）在24小时内完成的一系列原型开发实践。作者展示了如何借助本地硬件的高效推理能力，快速构建包括文本生成、代码辅助、多模态交互等轻量级AI应用，并探讨了SLM在边缘部署、成本控制与隐私保护方面的优势。文章强调了小模型在特定任务上足以媲美大模型，且能显著降低算力门槛，适合快速迭代与原型验证。",
+  "tags": [
+    "小语言模型",
+    "NVIDIA GB10",
+    "边缘部署",
+    "快速原型",
+    "本地推理"
+  ],
+  "relevance_score": 0.8,
+  "category": "llm",
+  "key_insight": "小语言模型在专用硬件上能以极低成本实现高效本地推理，24小时内即可构建实用AI应用，验证了边缘AI的可行性。"
+}

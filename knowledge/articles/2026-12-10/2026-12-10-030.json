@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-10-030",
+  "title": "Try your Google AI Ultra plan in eligible coding agents",
+  "source": "Google AI Blog",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+  "collected_at": "2026-12-10T11:47:18.540908+00:00",
+  "summary": "Google 宣布支持用户在符合条件的编码智能体中试用 Google AI Ultra 计划，并可直接调用 Gemini 4。该能力覆盖 Amp Code、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 等第三方编码智能体。此举将 Gemini 模型能力从传统聊天或云端调用扩展到本地/终端编码工作流，便于开发者在代码生成、补全、调试和自动化任务中接入 Gemini。",
+  "tags": [
+    "Google AI",
+    "Gemini 4",
+    "Coding Agent",
+    "Developer Tools",
+    "AI Subscription"
+  ],
+  "relevance_score": 0.78,
+  "category": "agent",
+  "key_insight": "Google 正通过订阅计划与第三方编码智能体合作，把 Gemini 4 能力嵌入开发者日常编码工作流。"
+}

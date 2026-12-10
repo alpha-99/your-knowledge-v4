@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-10-026",
+  "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+  "collected_at": "2026-12-10T11:47:18.540908+00:00",
+  "summary": "CUGA 是一种事件驱动的智能体架构，由 IBM Research 提出。它通过持续监听环境中的事件（如消息、状态变化）来触发行动，而非传统的轮询或固定调度。CUGA 将感知、决策、执行和反馈报告解耦，使智能体能够以低延迟响应动态场景，同时保持可追溯性。该架构强调“唤醒”机制，即智能体仅在相关事件发生时激活，从而节省计算资源并提高实时性。文章展示了 CUGA 在自动化工作流和交互式任务中的应用，并讨论了其与现有代理框架的兼容性。",
+  "tags": [
+    "event-driven",
+    "agent",
+    "IBM Research"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "CUGA 通过事件驱动唤醒机制，让智能体按需响应而非持续运行，从而在实时性和资源效率间取得平衡。"
+}

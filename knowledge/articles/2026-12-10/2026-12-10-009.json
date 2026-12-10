@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-10-009",
+  "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.15491v1",
+  "collected_at": "2026-12-10T11:47:18.540908+00:00",
+  "summary": "提出一种新的对比蒸馏方法，通过自然语言提示将强教师模型负向引导（鼓励错误或非严谨推理），与自身形成对比，无需任务特定的RL训练。在数学推理任务上，负向引导显著提升奖励训练效果，而正向引导收益甚微。作者引入Steering-Success Rate（引导成功率）解释不对称性，并证明其与收敛学生胜率相关。消融实验表明训练性能随引导成功率变化，负向引导成功率更高，提高其可靠性可增强训练效果。",
+  "tags": [
+    "对比蒸馏",
+    "负向引导",
+    "数学推理",
+    "大模型训练"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "用自然语言负向引导强教师自身作为弱教师，比正向引导更有效，且引导成功率是设计对比奖励的关键指标。"
+}

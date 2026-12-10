@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-10-002",
+  "title": "DietrichGebert/ponytail",
+  "source": "github",
+  "url": "https://github.com/DietrichGebert/ponytail",
+  "collected_at": "2026-12-10T11:47:18.535053+00:00",
+  "summary": "ponytail 是一个面向 AI 智能体的提示词工程工具，核心理念是让 AI 像最懒的资深开发者一样思考——最好的代码是从未写过的代码。它通过引导模型优先考虑删除、简化或复用现有代码，而非生成新代码，从而减少代码量、降低维护成本，并提升代码库的简洁性。该工具适用于代码重构、技术债务清理和最小化变更场景，适合集成到现有 AI 编码工作流中。",
+  "tags": [
+    "AI Agent",
+    "Prompt Engineering",
+    "Code Refactoring",
+    "Minimalism",
+    "Developer Tools"
+  ],
+  "relevance_score": 0.75,
+  "category": "tool",
+  "key_insight": "通过提示词工程引导 AI 智能体优先删除和简化代码，而非生成新代码，从而实现最小化代码变更。"
+}

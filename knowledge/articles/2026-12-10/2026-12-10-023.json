@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-10-023",
+  "title": "Using Claude to find a new dwarf planet candidate in public telescope data - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00T3NmSHpsdzdIQzRzQWF5eml0bDAtdU1ETzI2YWluM0thcWE2QWFyUE01cmZablJLQkR0cE5BRmJ1SkFVSjRuMDlsVnhIQXVMZ0gxbkJqOXVpeHZtZno5R2hoZWFGRVJuRnFhRkN2XzMtczZNMXhSU0VtYl80UQ?oc=5",
+  "collected_at": "2026-12-10T11:47:18.540908+00:00",
+  "summary": "Anthropic 展示了使用 Claude 多模态模型分析公共望远镜数据，成功发现一个新的矮行星候选者。该项目利用 Claude 的视觉能力处理天文图像，识别出潜在天体，并经过验证确认其候选身份。这一案例体现了大语言模型在科学发现中的实际应用价值，能够辅助天文学家高效筛选海量观测数据，加速新天体的发现过程。",
+  "tags": [
+    "Claude",
+    "天文学",
+    "AI for Science"
+  ],
+  "relevance_score": 0.75,
+  "category": "llm",
+  "key_insight": "利用 Claude 的多模态视觉能力分析天文图像，可高效发现新的矮行星候选者，展示了 LLM 在科学发现中的实际潜力。"
+}

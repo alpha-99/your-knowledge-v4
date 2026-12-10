@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-10-033",
+  "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+  "collected_at": "2026-12-10T11:47:18.540908+00:00",
+  "summary": "OpenAI 为 ChatGPT 增加针对暴力风险对话的干预机制：当用户持续表现出令人担忧的暴力兴趣时，系统可发出聊天内警告、终止对话，并暂停账户访问。测试称启用保护后，被判定可能伤害他人的消息减少 43%。该方案聚焦事前识别与账户级限制，但效果依赖风险判定模型、上下文理解及人工复核，可能带来误拦和隐私争议。",
+  "tags": [
+    "ChatGPT",
+    "AI安全",
+    "暴力风险干预",
+    "内容审核",
+    "账户限制"
+  ],
+  "relevance_score": 0.78,
+  "category": "safety",
+  "key_insight": "将暴力风险治理从单纯内容过滤扩展到对话终止与账户暂停，体现 AI 安全向行为级干预演进。"
+}

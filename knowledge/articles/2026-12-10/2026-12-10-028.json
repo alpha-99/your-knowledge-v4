@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-10-028",
+  "title": "The Citizen Evaluator: the missing half of the Citizen Developer",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/citizen-evaluator-developer",
+  "collected_at": "2026-12-10T11:47:18.540908+00:00",
+  "summary": "文章提出在AI代理生产化过程中，除了公民开发者（Citizen Developer）外，还需引入“公民评估者”（Citizen Evaluator）角色。该角色由领域专家（SME）担任，负责持续评估代理行为、识别偏差并推动改进，形成开发-评估-优化的闭环。文章强调，代理上线并非终点，而是需要持续监控和迭代的起点，评估者与开发者共同构成完整的代理治理体系。",
+  "tags": [
+    "agent",
+    "evaluation",
+    "citizen developer",
+    "SME",
+    "production"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "代理部署后需要领域专家持续评估和改进，公民评估者是代理生产化的另一半关键角色。"
+}

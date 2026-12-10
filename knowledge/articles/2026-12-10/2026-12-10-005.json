@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-10-005",
+  "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+  "source": "Hacker News Best",
+  "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+  "collected_at": "2026-12-10T11:47:18.540908+00:00",
+  "summary": "该法案（SAFE AI Act）旨在为前沿AI模型建立联邦监督机制，要求开发者进行安全评估、风险报告，并可能设立许可制度。它强调对可能造成大规模伤害的AI系统进行事前审查，以平衡创新与安全。该法案反映了立法者对AI风险的关注，可能影响AI开发者的合规义务，并推动行业建立更严格的安全标准。",
+  "tags": [
+    "AI监管",
+    "前沿AI",
+    "安全法案",
+    "联邦监督",
+    "政策"
+  ],
+  "relevance_score": 0.75,
+  "category": "policy",
+  "key_insight": "该法案通过联邦监管框架，要求前沿AI开发者承担安全评估和报告义务，以防范潜在风险。"
+}

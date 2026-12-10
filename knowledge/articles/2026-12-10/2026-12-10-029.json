@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-10-029",
+  "title": "Building Persistent Agents",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/building-persistent-agents",
+  "collected_at": "2026-12-10T11:47:18.540908+00:00",
+  "summary": "文章提出持久型智能体需长期在线、跨团队与工具协作，围绕目标持续改进。设计重点是可靠状态与记忆、事件驱动执行、检查点恢复、任务队列与生命周期管理；通过追踪、评估、权限、审计和人工介入实现可观测与治理。适合构建可恢复、可审计、可协作的长期运行 Agent 系统。",
+  "tags": [
+    "持久智能体",
+    "Agent架构",
+    "状态管理",
+    "可观测性",
+    "治理"
+  ],
+  "relevance_score": 0.92,
+  "category": "agent",
+  "key_insight": "持久智能体的核心不是模型调用，而是可恢复状态、事件驱动生命周期与治理边界。"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-10-001",
+  "title": "firecrawl/firecrawl",
+  "source": "github",
+  "url": "https://github.com/firecrawl/firecrawl",
+  "collected_at": "2026-12-10T11:47:18.535050+00:00",
+  "summary": "Firecrawl是一个开源的知识基础设施项目，旨在让AI智能体更智能。它提供强大的网页抓取和爬取API，能够将任意网页转换为LLM友好的格式（如Markdown），并支持结构化数据提取。通过连接智能体到Web和Alexandria知识库，Firecrawl为RAG系统、AI代理和自动化工作流提供高质量、可用的数据源，显著提升智能体的知识获取能力和推理效率。",
+  "tags": [
+    "web scraping",
+    "LLM",
+    "RAG",
+    "agent",
+    "data extraction"
+  ],
+  "relevance_score": 0.9,
+  "category": "tool",
+  "key_insight": "Firecrawl将网页内容转化为LLM可用的结构化数据，是构建AI智能体知识基础设施的关键工具。"
+}

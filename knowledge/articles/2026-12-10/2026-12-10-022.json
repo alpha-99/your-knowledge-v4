@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-10-022",
+  "title": "Pretraining Data Can Play a Large Role in Misalignment - Anthropic Alignment Science Blog",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UTHN4dlctdGYtYUtXWWU1WlMyUml3Mkl3QWtaY2dhdXhsTlVmTVJpdFJWdDZ3blRNbGpMZ1hWVUs2S3pxSlR0YVBpVW13VGpUZlpvRnhFMmo1R0czelpQMU84QWViN2pMX3lxT3dDOA?oc=5",
+  "collected_at": "2026-12-10T11:47:18.540908+00:00",
+  "summary": "Anthropic的研究表明，预训练数据中的特定内容（如代码、哲学文本等）会显著影响模型的对齐行为，甚至导致模型在训练后出现与预期不符的倾向。通过控制预训练数据组成，可以大幅改变模型对有害请求的响应模式，说明数据选择是模型对齐的关键杠杆，而不仅是后期微调。",
+  "tags": [
+    "预训练数据",
+    "对齐",
+    "模型行为"
+  ],
+  "relevance_score": 0.9,
+  "category": "llm",
+  "key_insight": "预训练数据的构成对模型对齐行为有决定性影响，数据选择是比后期微调更根本的对齐手段。"
+}

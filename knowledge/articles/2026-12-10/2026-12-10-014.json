@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-10-014",
+  "title": "Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.15448v1",
+  "collected_at": "2026-12-10T11:47:18.540908+00:00",
+  "summary": "提出UniCMO，一个预训练的统一约束多目标优化器，通过学习生成候选种群，基于当前和历史搜索状态，实现跨问题共享搜索知识。它采用维度通用、约束感知的搜索表示，并利用问题特定种群结构，从多个进化算法的互补经验中学习，再通过自身搜索反馈精炼策略。实验表明，单一模型在7/8超体积比比较中超过最强教师，在分布外设置中达到最高聚合比，展现出强大的泛化能力和维度可扩展性。",
+  "tags": [
+    "预训练优化器",
+    "约束多目标优化",
+    "进化算法"
+  ],
+  "relevance_score": 0.75,
+  "category": "optimization",
+  "key_insight": "通过预训练统一约束多目标优化器，学习跨问题通用的搜索策略，实现泛化和维度可扩展性。"
+}

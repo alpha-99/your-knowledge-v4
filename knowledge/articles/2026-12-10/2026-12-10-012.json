@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-10-012",
+  "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.15475v1",
+  "collected_at": "2026-12-10T11:47:18.540908+00:00",
+  "summary": "CLEER-Text提出一种基于剪枝开放权重代理模型估算闭源大模型推理能耗的经验框架。它先测量不同激活参数规模代理模型的功耗与延迟，再将闭源模型映射到最接近的开放架构，结合基准功耗、吞吐与性能进行投影，最后按加权代理分布给出输入/输出每token能耗均值与标准差。该方法旨在量化闭源AI模型的环境影响，为个人与专业AI使用提供可比较的能耗依据。",
+  "tags": [
+    "AI能耗估算",
+    "闭源模型",
+    "代理模型",
+    "LLM推理",
+    "可持续AI"
+  ],
+  "relevance_score": 0.78,
+  "category": "framework",
+  "key_insight": "通过开放权重剪枝代理的实测功耗与架构映射，可把闭源模型能耗估计为带不确定性的输入/输出单位能耗区间。"
+}

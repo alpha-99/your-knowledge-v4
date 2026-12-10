@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-10-006",
+  "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+  "source": "Hacker News Best",
+  "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+  "collected_at": "2026-12-10T11:47:18.540908+00:00",
+  "summary": "英国AI安全研究所（AISI）在新建的网络靶场中测试了Kimi K3.1 Pro与Claude Mythos 5，结果显示两者性能相当。该测试聚焦于模型在网络安全场景下的任务执行能力，包括漏洞利用、防御绕过等。Kimi K3.1 Pro在多项指标上接近或持平于Claude Mythos 5，表明国产大模型在安全关键领域的竞争力显著增强。AISI强调此类评估有助于理解前沿模型在真实网络攻防中的风险与潜力。",
+  "tags": [
+    "AI安全",
+    "模型评估",
+    "网络安全",
+    "Kimi",
+    "Claude"
+  ],
+  "relevance_score": 0.8,
+  "category": "llm",
+  "key_insight": "Kimi K3.1 Pro在网络安全靶场中表现与Claude Mythos 5相当，显示国产模型在安全任务上的竞争力提升。"
+}

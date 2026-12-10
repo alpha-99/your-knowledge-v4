@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-10-027",
+  "title": "Build persistent agents with LangSmith Managed Agents",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/langsmith-managed-agents",
+  "collected_at": "2026-12-10T11:47:18.540908+00:00",
+  "summary": "LangSmith Managed Agents 是 LangChain 推出的托管服务，旨在简化持久化代理的构建、部署与迭代流程。它支持在 LangSmith Cloud、BYOC 或自托管环境中运行，兼容任意模型提供商。该服务将代理的持久化状态管理、执行调度、监控和调试等基础设施问题抽象化，使开发者能专注于代理逻辑本身，从而快速将原型转化为生产级应用。",
+  "tags": [
+    "LangSmith",
+    "持久化代理",
+    "托管服务",
+    "AgentOps",
+    "部署"
+  ],
+  "relevance_score": 0.85,
+  "category": "framework",
+  "key_insight": "通过托管持久化代理的完整生命周期，LangSmith 大幅降低了生产级代理应用的运维复杂度，加速了从原型到生产的转化。"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-10-008",
+  "title": "Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad",
+  "source": "Lobsters AI/ML",
+  "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+  "collected_at": "2026-12-10T11:47:18.540908+00:00",
+  "summary": "文章认为，限制大型语言模型（LLM）在密码学研究中的使用是错误的。LLM能够辅助密码分析、发现算法漏洞、生成新密码方案，并加速研究进程。全面禁止将阻碍技术创新，且难以有效执行。作者呼吁采取引导和监管措施，鼓励负责任使用，而非简单禁令。",
+  "tags": [
+    "LLM",
+    "cryptography",
+    "research policy",
+    "security"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "限制LLM用于密码学研究可能适得其反，应通过引导和监管而非禁令来管理风险。"
+}
