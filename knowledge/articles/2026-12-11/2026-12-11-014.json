@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-11-014",
+  "title": "VoltAgent/awesome-design-md",
+  "source": "github",
+  "url": "https://github.com/VoltAgent/awesome-design-md",
+  "collected_at": "2026-12-11T12:31:45.423337+00:00",
+  "summary": "该项目汇集多个知名品牌的 DESIGN.md 设计系统说明文件，将视觉规范、组件样式、交互规则等整理为结构化 Markdown 文档。开发者可将对应 DESIGN.md 放入项目，作为 AI 编程代理的上下文输入，使其在生成前端界面时遵循目标品牌的设计语言。项目核心价值在于把设计系统转化为可被 LLM 理解和复用的规范，提升 AI 生成 UI 的视觉一致性与可维护性。",
+  "tags": [
+    "AI编程代理",
+    "设计系统",
+    "UI生成",
+    "Markdown规范",
+    "提示工程"
+  ],
+  "relevance_score": 0.78,
+  "category": "tool",
+  "key_insight": "将品牌设计系统转化为结构化 Markdown 规范，可作为 AI 编程代理生成一致 UI 的上下文约束。"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-11-002",
+  "title": "browser-use/browser-use",
+  "source": "github",
+  "url": "https://github.com/browser-use/browser-use",
+  "collected_at": "2026-12-11T12:31:45.423337+00:00",
+  "summary": "browser-use 是一个面向 AI Agent 的浏览器自动化基础设施，重点解决智能体在真实网页环境中的导航、交互与反检测问题。它通过浏览器控制协议、页面状态提取、动作执行和会话管理，使 LLM Agent 能完成点击、输入、表单提交、多标签页操作等任务。项目强调 Stealth 能力，在 Stealth Bench V2 中达到 90.5% 的 bot wall 通过率，并排名 7 个方案第一，适合用于网页自动化、数据采集、端到端 Agent 测试和浏览器操作型 AI 应用。",
+  "tags": [
+    "AI Agent",
+    "Browser Automation",
+    "Stealth Browser",
+    "LLM Tool",
+    "Web Interaction"
+  ],
+  "relevance_score": 0.88,
+  "category": "agent",
+  "key_insight": "browser-use 的核心价值在于为 LLM Agent 提供高通过率、可执行真实网页任务的浏览器操作层，尤其强化反检测与复杂页面交互能力。"
+}

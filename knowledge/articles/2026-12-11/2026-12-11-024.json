@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-11-024",
+  "title": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.17312v1",
+  "collected_at": "2026-12-11T12:31:54.623939+00:00",
+  "summary": "本文提出ScePA，一种无排练的域增量学习框架。它利用基于冻结DINOv3特征的球面原型和k近邻域球面码本（kNN-DSC）实现显式域路由，无需域标识。同时，采用ChebyKAN的低秩适应和GPM启发的零空间初始化，缓解跨域干扰。正则化共享分类器降低参数开销。在DomainNet、Office-Home和PACS上，路由准确率和分类性能均超越强基线，显著减少遗忘。",
+  "tags": [
+    "域增量学习",
+    "球面原型路由",
+    "KAN"
+  ],
+  "relevance_score": 0.75,
+  "category": "framework",
+  "key_insight": "通过球面原型路由与Chebyshev系数空间低秩适应，实现无排练的域增量学习，有效平衡适应性与抗遗忘。"
+}

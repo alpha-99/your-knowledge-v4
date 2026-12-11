@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-11-006",
+  "title": "langflow-ai/langflow",
+  "source": "github",
+  "url": "https://github.com/langflow-ai/langflow",
+  "collected_at": "2026-12-11T12:31:45.423337+00:00",
+  "summary": "Langflow 是一个开源的可视化低代码平台，用于构建和部署 AI 代理及工作流。它提供拖放式界面，允许用户通过连接预构建组件（如 LLM、向量数据库、提示模板、工具等）快速创建复杂的 AI 应用。支持多种模型提供商（OpenAI、Hugging Face 等），并具备调试、版本控制和导出功能。其核心价值在于将 AI 开发从代码编写转变为可视化编排，显著降低构建智能代理和 RAG 系统的门槛，适合快速原型开发和生产部署。",
+  "tags": [
+    "visual-workflow",
+    "low-code",
+    "agent-builder"
+  ],
+  "relevance_score": 0.9,
+  "category": "framework",
+  "key_insight": "通过可视化拖放编排，Langflow 将 AI 代理和工作流的构建从代码密集型任务转变为直观的图形化操作，极大加速了 AI 应用的开发迭代。"
+}

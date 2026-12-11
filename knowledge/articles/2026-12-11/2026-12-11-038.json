@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-11-038",
+  "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+  "collected_at": "2026-12-11T12:31:54.623939+00:00",
+  "summary": "Apple发布HomeView软件版本27.3，这是其智能显示屏的首次重大更新，允许用户与ChatGPT、Gemini、Claude等第三方AI助手进行语音对话。更新后，支持的第三方语音对话应用在连接时自动出现在HomeView上，简化了访问流程。这标志着智能家居设备开始集成多种AI服务，提升用户体验。",
+  "tags": [
+    "Apple",
+    "AI助手",
+    "语音交互"
+  ],
+  "relevance_score": 0.7,
+  "category": "agent",
+  "key_insight": "智能显示屏正成为第三方AI助手的聚合平台，通过软件更新实现多模型语音交互。"
+}

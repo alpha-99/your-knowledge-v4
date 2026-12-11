@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-11-019",
+  "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.17333v1",
+  "collected_at": "2026-12-11T12:31:54.623939+00:00",
+  "summary": "Mini-Frontier-Lab提出面向递归自我改进的长程基准，模拟前沿模型研发闭环。它包含29个开放任务，覆盖预训练、中训练、SFT、RL与RLHF，并在8卡节点上要求智能体将前一阶段成果带入下一阶段，形成环境链。每个任务设有人类专家前沿门槛。8个前沿模型最佳pass@1仅3.4%，说明当前AI距离从零训练并迭代语言模型的完整RSI仍有显著差距。",
+  "tags": [
+    "AI Agent",
+    "递归自我改进",
+    "LLM训练",
+    "基准评测",
+    "长程任务"
+  ],
+  "relevance_score": 0.88,
+  "category": "agent",
+  "key_insight": "环境链式交付与专家前沿门槛使基准逼近真实前沿研发，当前模型通过率极低，暴露完整RSI能力缺口。"
+}

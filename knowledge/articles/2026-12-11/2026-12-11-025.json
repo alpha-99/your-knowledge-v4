@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-11-025",
+  "title": "Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.17306v1",
+  "collected_at": "2026-12-11T12:31:54.623939+00:00",
+  "summary": "本文从AI对齐的治理视角出发，指出技术控制与独立安全评估本身不足以证明目标选择的正当性。作者通过社会学、城市规划、肿瘤学等类比，提出定义匹配区分、五项概念命题和双重对齐框架，强调系统行为可靠性与目标设定合法性需要不同但相互作用的审查机制。其贡献是用于AI安全与治理的分析工具，而非经验验证方案。",
+  "tags": [
+    "AI对齐",
+    "AI治理",
+    "安全评估",
+    "制度问责",
+    "概念框架"
+  ],
+  "relevance_score": 0.72,
+  "category": "framework",
+  "key_insight": "AI对齐不仅要确保系统可靠执行目标，还必须审查谁有权设定、质疑和修订这些目标。"
+}

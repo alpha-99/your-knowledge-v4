@@ -6375,5 +6375,285 @@
     "category": "security",
     "relevance_score": 0.78,
     "path": "knowledge/articles/2026-12-10/2026-12-10-035.json"
+  },
+  {
+    "id": "2026-12-11-000",
+    "title": "earendil-works/pi",
+    "category": "framework",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-000.json"
+  },
+  {
+    "id": "2026-12-11-001",
+    "title": "JuliusBrussee/caveman",
+    "category": "tool",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-001.json"
+  },
+  {
+    "id": "2026-12-11-002",
+    "title": "browser-use/browser-use",
+    "category": "agent",
+    "relevance_score": 0.88,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-002.json"
+  },
+  {
+    "id": "2026-12-11-003",
+    "title": "affaan-m/ECC",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-003.json"
+  },
+  {
+    "id": "2026-12-11-004",
+    "title": "ollama/ollama",
+    "category": "framework",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-004.json"
+  },
+  {
+    "id": "2026-12-11-005",
+    "title": "Significant-Gravitas/AutoGPT",
+    "category": "agent",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-005.json"
+  },
+  {
+    "id": "2026-12-11-006",
+    "title": "langflow-ai/langflow",
+    "category": "framework",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-006.json"
+  },
+  {
+    "id": "2026-12-11-007",
+    "title": "pingdotgg/t3code",
+    "category": "tool",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-007.json"
+  },
+  {
+    "id": "2026-12-11-008",
+    "title": "open-webui/open-webui",
+    "category": "framework",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-008.json"
+  },
+  {
+    "id": "2026-12-11-009",
+    "title": "Graphify-Labs/graphify",
+    "category": "tool",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-009.json"
+  },
+  {
+    "id": "2026-12-11-010",
+    "title": "n8n-io/n8n",
+    "category": "tool",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-010.json"
+  },
+  {
+    "id": "2026-12-11-011",
+    "title": "XinaTian/MROffice",
+    "category": "tool",
+    "relevance_score": 0.78,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-011.json"
+  },
+  {
+    "id": "2026-12-11-012",
+    "title": "opensetlabs/openset-llm",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-012.json"
+  },
+  {
+    "id": "2026-12-11-013",
+    "title": "haziqahmedqasmi/PeakCut",
+    "category": "tool",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-013.json"
+  },
+  {
+    "id": "2026-12-11-014",
+    "title": "VoltAgent/awesome-design-md",
+    "category": "tool",
+    "relevance_score": 0.78,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-014.json"
+  },
+  {
+    "id": "2026-12-11-015",
+    "title": "nexu-io/open-design",
+    "category": "tool",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-015.json"
+  },
+  {
+    "id": "2026-12-11-016",
+    "title": "Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-016.json"
+  },
+  {
+    "id": "2026-12-11-017",
+    "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-017.json"
+  },
+  {
+    "id": "2026-12-11-018",
+    "title": "Agentic Video Motion Editing with Point Tracks",
+    "category": "agent",
+    "relevance_score": 0.82,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-018.json"
+  },
+  {
+    "id": "2026-12-11-019",
+    "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+    "category": "agent",
+    "relevance_score": 0.88,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-019.json"
+  },
+  {
+    "id": "2026-12-11-020",
+    "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+    "category": "framework",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-020.json"
+  },
+  {
+    "id": "2026-12-11-021",
+    "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-021.json"
+  },
+  {
+    "id": "2026-12-11-022",
+    "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+    "category": "optimization",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-022.json"
+  },
+  {
+    "id": "2026-12-11-023",
+    "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-023.json"
+  },
+  {
+    "id": "2026-12-11-024",
+    "title": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
+    "category": "framework",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-024.json"
+  },
+  {
+    "id": "2026-12-11-025",
+    "title": "Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts",
+    "category": "framework",
+    "relevance_score": 0.72,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-025.json"
+  },
+  {
+    "id": "2026-12-11-026",
+    "title": "Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-026.json"
+  },
+  {
+    "id": "2026-12-11-027",
+    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-027.json"
+  },
+  {
+    "id": "2026-12-11-028",
+    "title": "Recursive Self-Improvement and the Pace of AI Progress - Anthropic",
+    "category": "llm",
+    "relevance_score": 0.92,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-028.json"
+  },
+  {
+    "id": "2026-12-11-029",
+    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "category": "tool",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-029.json"
+  },
+  {
+    "id": "2026-12-11-030",
+    "title": "The Open Data Behind Nemotron Models",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-030.json"
+  },
+  {
+    "id": "2026-12-11-031",
+    "title": "Training the next Olmo with Google Cloud TPUs",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-031.json"
+  },
+  {
+    "id": "2026-12-11-032",
+    "title": "Build persistent agents with LangSmith Managed Agents",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-032.json"
+  },
+  {
+    "id": "2026-12-11-033",
+    "title": "The Citizen Evaluator: the missing half of the Citizen Developer",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-033.json"
+  },
+  {
+    "id": "2026-12-11-034",
+    "title": "Building Persistent Agents",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-034.json"
+  },
+  {
+    "id": "2026-12-11-035",
+    "title": "New updates to SynthID Detector",
+    "category": "tool",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-035.json"
+  },
+  {
+    "id": "2026-12-11-036",
+    "title": "Search Live adds new visual responses for your voice conversations.",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-036.json"
+  },
+  {
+    "id": "2026-12-11-037",
+    "title": "After outcry, Chamberlain decides it doesn’t own your data",
+    "category": "policy",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-037.json"
+  },
+  {
+    "id": "2026-12-11-038",
+    "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+    "category": "agent",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-038.json"
+  },
+  {
+    "id": "2026-12-11-039",
+    "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+    "category": "policy",
+    "relevance_score": 0.78,
+    "path": "knowledge/articles/2026-12-11/2026-12-11-039.json"
   }
 ]

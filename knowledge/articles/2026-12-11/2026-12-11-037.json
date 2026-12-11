@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-11-037",
+  "title": "After outcry, Chamberlain decides it doesn’t own your data",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+  "collected_at": "2026-12-11T12:31:54.623939+00:00",
+  "summary": "车库门开启器巨头Chamberlain在MyQ服务条款中曾赋予自己永久使用用户数据（包括训练AI）的权利，引发用户强烈抗议。公司随后修改条款，改为用户需明确选择加入（opt-in）才能将数据用于AI训练。这一事件凸显了AI训练数据隐私的敏感性和用户信任的重要性，也反映了企业需谨慎处理数据使用条款。",
+  "tags": [
+    "数据隐私",
+    "AI训练",
+    "服务条款",
+    "用户权益",
+    "MyQ"
+  ],
+  "relevance_score": 0.8,
+  "category": "policy",
+  "key_insight": "用户数据用于AI训练必须获得明确同意，否则会引发信任危机并迫使企业撤回条款。"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-11-039",
+  "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+  "collected_at": "2026-12-11T12:31:54.623939+00:00",
+  "summary": "英伟达CEO黄仁勋表示，为应对芯片走私担忧，公司将采取新合规政策：向区域云服务商交付的AI系统仍由英伟达保留所有权。云客户可部署使用，但硬件不得转售、转移或脱离受控环境，从而降低芯片被非法转运风险。该措施强化供应链与出口合规控制，也反映AI算力硬件地缘政治监管趋严。",
+  "tags": [
+    "Nvidia",
+    "AI芯片",
+    "出口管制",
+    "合规政策"
+  ],
+  "relevance_score": 0.78,
+  "category": "policy",
+  "key_insight": "所有权保留把AI算力从单纯销售转为受控服务，以硬件产权约束使用与转运。"
+}

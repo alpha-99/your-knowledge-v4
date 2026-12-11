@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-11-013",
+  "title": "haziqahmedqasmi/PeakCut",
+  "source": "github",
+  "url": "https://github.com/haziqahmedqasmi/PeakCut",
+  "collected_at": "2026-12-11T12:31:45.423337+00:00",
+  "summary": "PeakCut 是一个 AI 驱动的视频剪辑工具，能够自动从长视频或直播流中提取精彩片段，生成带字幕的 9:16 竖屏短视频，适配 Shorts、Reels 和 TikTok 等平台。支持自托管，用户可自带 AI 密钥，也可使用云端完整版。项目旨在简化内容创作流程，提高视频制作效率。",
+  "tags": [
+    "AI视频剪辑",
+    "短视频",
+    "自托管",
+    "字幕生成",
+    "直播处理"
+  ],
+  "relevance_score": 0.8,
+  "category": "tool",
+  "key_insight": "利用 AI 自动将长视频/直播转换为适合社交媒体的竖屏短视频，降低内容创作门槛。"
+}

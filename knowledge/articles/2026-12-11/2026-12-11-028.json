@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-11-028",
+  "title": "Recursive Self-Improvement and the Pace of AI Progress - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rVWF0cTZXOWViN2dSTUs5MVlnMkw0OFc1ZFpFN1dfOWJRQU1pbFJUVWI2MFo2cFVjM3p2d3YtbE5Jdmkzd0V6aFZoLWwzS3NyYURPanZXVGVTZUVhMU9GTUFqeURtbXFx?oc=5",
+  "collected_at": "2026-12-11T12:31:54.623939+00:00",
+  "summary": "Anthropic发布的关于递归自我改进（Recursive Self-Improvement, RSI）与AI进步速度的研究文章。文章探讨了AI系统通过自我改进实现能力快速跃升的可能性，分析了RSI对AI发展节奏的潜在影响。核心议题包括：AI辅助AI研发（AI-assisted AI R&D）如何加速模型迭代、智能爆炸（intelligence explosion）的时间线预测、以及RSI场景下的安全对齐挑战。文章从技术可行性和安全治理两个维度，讨论了当前AI系统在代码生成、实验设计、数据分析等任务中已展现的自我改进能力，以及未来实现完全自主递归改进所需突破的关键瓶颈。",
+  "tags": [
+    "递归自我改进",
+    "AI安全",
+    "智能爆炸",
+    "AI对齐",
+    "能力评估"
+  ],
+  "relevance_score": 0.92,
+  "category": "llm",
+  "key_insight": "AI辅助AI研发正在成为现实，递归自我改进可能使AI能力增长从线性变为指数级，这对安全对齐提出了前所未有的紧迫挑战。"
+}

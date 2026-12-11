@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-11-034",
+  "title": "Building Persistent Agents",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/building-persistent-agents",
+  "collected_at": "2026-12-11T12:31:54.623939+00:00",
+  "summary": "文章探讨如何构建持久化智能体（Persistent Agents），这类智能体持续运行、长期目标导向、随时间自我改进，并跨越团队与工具协作。重点涵盖设计原则（如状态管理、记忆机制）、可观测性（日志、追踪、评估）以及治理策略（权限、安全、合规）。LangChain 提供相关框架支持，帮助开发者实现从短期任务执行到长期自主运行的转变。",
+  "tags": [
+    "persistent-agents",
+    "agent-design",
+    "observability"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "持久化智能体的核心在于将短期任务执行扩展为长期自主运行，需同步设计状态管理、可观测性与治理机制。"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-11-012",
+  "title": "opensetlabs/openset-llm",
+  "source": "github",
+  "url": "https://github.com/opensetlabs/openset-llm",
+  "collected_at": "2026-12-11T12:31:45.423337+00:00",
+  "summary": "openset-llm 是一个专注于在普通 CPU 上实现快速本地 LLM 推理的项目，无需 GPU，仅需 8GB 内存即可运行。该项目提供 OpenAI 兼容的 API 服务器接口，使开发者能够轻松将本地推理服务集成到现有应用中。其核心价值在于降低 LLM 本地部署的硬件门槛，让资源受限的环境也能享受大语言模型的能力，适用于边缘计算、隐私敏感场景及成本敏感型应用。",
+  "tags": [
+    "LLM推理",
+    "CPU推理",
+    "本地部署",
+    "OpenAI兼容",
+    "轻量级"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "通过纯 CPU 推理和 OpenAI 兼容接口，将 LLM 本地部署的硬件门槛降至 8GB 内存，实现大模型推理的平民化。"
+}

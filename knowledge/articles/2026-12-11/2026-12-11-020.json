@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-11-020",
+  "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.17326v1",
+  "collected_at": "2026-12-11T12:31:54.623939+00:00",
+  "summary": "该论文提出一个多维框架，用于系统性地映射从早期工具（如歌曲、洞穴绘画）到现代技术（如LLM、脑机接口）对人类认知的影响。基于160多篇论文的分析，框架涵盖时间、注意力、增强、减弱等维度，并针对不同年龄组评估各工具的认知效应。作者还开发了KChart交互工具，以可视化追踪和区分多种工具对认知的差异化影响，为未来认知人类学研究提供参考。",
+  "tags": [
+    "认知科学",
+    "人机交互",
+    "技术影响"
+  ],
+  "relevance_score": 0.75,
+  "category": "framework",
+  "key_insight": "提出一个多维框架和交互工具，系统化映射技术工具对人类认知的影响。"
+}

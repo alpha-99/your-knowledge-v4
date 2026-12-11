@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-11-008",
+  "title": "open-webui/open-webui",
+  "source": "github",
+  "url": "https://github.com/open-webui/open-webui",
+  "collected_at": "2026-12-11T12:31:45.423337+00:00",
+  "summary": "Open WebUI 是一个开源的、用户友好的 AI 交互界面，支持 Ollama、OpenAI API 等多种大语言模型后端。它提供基于 Web 的聊天界面，支持多模型切换、对话管理、文件上传、插件扩展等功能。项目采用前后端分离架构，前端基于 Svelte，后端使用 Python FastAPI，旨在为本地和云端 LLM 提供统一的访问入口，降低用户使用大模型的门槛。",
+  "tags": [
+    "LLM",
+    "WebUI",
+    "Ollama",
+    "OpenAI",
+    "开源",
+    "前端界面"
+  ],
+  "relevance_score": 0.85,
+  "category": "framework",
+  "key_insight": "Open WebUI 通过统一的 Web 界面抽象了多种 LLM 后端，使用户无需关心底层模型差异即可便捷地交互和使用大语言模型。"
+}

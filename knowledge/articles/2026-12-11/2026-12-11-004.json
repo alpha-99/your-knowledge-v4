@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-11-004",
+  "title": "ollama/ollama",
+  "source": "github",
+  "url": "https://github.com/ollama/ollama",
+  "collected_at": "2026-12-11T12:31:45.423337+00:00",
+  "summary": "Ollama 是一个开源的大模型本地运行工具，支持在个人电脑或服务器上快速部署和运行多种开源大模型，包括 DeepSeek、Qwen、Gemma、GLM 等。它提供统一的命令行和 API 接口，简化模型下载、推理和服务化流程，适合本地开发、原型验证和私有化部署场景。",
+  "tags": [
+    "大模型",
+    "本地部署",
+    "开源模型",
+    "推理服务",
+    "命令行工具"
+  ],
+  "relevance_score": 0.9,
+  "category": "framework",
+  "key_insight": "Ollama 通过统一接口降低本地运行多种开源大模型的门槛，适合快速验证和私有化部署。"
+}

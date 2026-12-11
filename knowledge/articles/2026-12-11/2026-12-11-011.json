@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-11-011",
+  "title": "XinaTian/MROffice",
+  "source": "github",
+  "url": "https://github.com/XinaTian/MROffice",
+  "collected_at": "2026-12-11T12:31:45.423337+00:00",
+  "summary": "MROffice 已并入 MRNote，定位为开源办公与 AI 工作空间。项目提供接近 Microsoft Office 的文档、表格、演示、PDF 和代码编辑能力，并扩展笔记本、画布、数据库和日历等模块。其核心亮点是支持 Copilot 直接编辑真实 Word、Excel、PowerPoint 文件，并通过 MCP 与 Claude、ChatGPT、Codex 等模型集成，面向本地化办公自动化和 AI 辅助内容生产。",
+  "tags": [
+    "办公自动化",
+    "AI工作空间",
+    "MCP",
+    "Copilot",
+    "开源编辑器"
+  ],
+  "relevance_score": 0.78,
+  "category": "tool",
+  "key_insight": "该项目把 AI 助手从聊天界面延伸到真实办公文件，通过 MCP 实现跨模型操作 Word、Excel 和 PowerPoint。"
+}

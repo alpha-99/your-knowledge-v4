@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-11-030",
+  "title": "The Open Data Behind Nemotron Models",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+  "collected_at": "2026-12-11T12:31:54.623939+00:00",
+  "summary": "本文介绍了NVIDIA Nemotron模型背后的开放数据策略。Nemotron系列模型（如Nemotron-4-340B）依赖大规模合成数据训练，文章详细阐述了如何通过LLM生成高质量合成数据、进行数据过滤与去重，以及构建多样化数据混合的方法。这些开放数据不仅提升了模型性能，还促进了社区协作与可复现性。文章展示了数据工程在模型训练中的核心作用，为开源模型的发展提供了宝贵经验。",
+  "tags": [
+    "数据工程",
+    "合成数据",
+    "模型训练",
+    "开源模型",
+    "NVIDIA"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "高质量合成数据是Nemotron模型成功的关键，开放数据策略可复用于其他模型训练。"
+}

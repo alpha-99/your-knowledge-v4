@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-11-033",
+  "title": "The Citizen Evaluator: the missing half of the Citizen Developer",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/citizen-evaluator-developer",
+  "collected_at": "2026-12-11T12:31:54.623939+00:00",
+  "summary": "文章提出“公民评估者”概念，强调在智能体开发中，领域专家（SMEs）不仅参与构建，还需承担持续评估与改进的角色，以保障智能体在生产环境中的可靠性和适应性。通过引入评估者角色，弥补了传统开发流程中缺失的反馈环节，促进智能体行为与业务目标对齐，从而提升智能体的实际应用效果。",
+  "tags": [
+    "agent",
+    "evaluation",
+    "human-in-the-loop"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "智能体成功落地不仅需要开发者，更需要领域专家作为持续评估者来优化行为。"
+}

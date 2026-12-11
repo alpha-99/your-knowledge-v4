@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-11-003",
+  "title": "affaan-m/ECC",
+  "source": "github",
+  "url": "https://github.com/affaan-m/ECC",
+  "collected_at": "2026-12-11T12:31:45.423337+00:00",
+  "summary": "该项目是一个面向AI代理的性能优化系统，旨在通过技能、本能、记忆、安全等模块，增强Claude Code、Codex、Opencode、Cursor等主流代理工具的执行效率与可靠性。它采用研究优先的开发理念，为代理提供统一的上下文管理、工具调用优化和记忆检索能力，从而提升复杂任务下的决策质量与响应速度。",
+  "tags": [
+    "agent",
+    "performance",
+    "memory",
+    "security",
+    "framework"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "通过模块化技能、记忆和安全机制，为多种AI代理工具提供统一的性能优化层。"
+}

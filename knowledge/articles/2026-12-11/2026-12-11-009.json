@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-11-009",
+  "title": "Graphify-Labs/graphify",
+  "source": "github",
+  "url": "https://github.com/Graphify-Labs/graphify",
+  "collected_at": "2026-12-11T12:31:45.423337+00:00",
+  "summary": "Graphify 是一个开源工具，可将任意代码库（包括文档、SQL 模式、配置和 PDF）转换为可查询的知识图谱。它作为 /graphify 技能集成到 Claude Code、Cursor、Codex 和 Gemini CLI 等 AI 编码代理中，采用本地确定性 AST 解析，无需向量存储，每条图谱边都有明确解释，确保可追溯性和可解释性。该工具旨在提升 AI 代理对大型代码库的理解和导航能力，降低上下文窗口压力，并支持精确的代码检索与依赖分析。",
+  "tags": [
+    "知识图谱",
+    "AST解析",
+    "代码分析",
+    "AI代理工具",
+    "可解释性"
+  ],
+  "relevance_score": 0.85,
+  "category": "tool",
+  "key_insight": "通过确定性 AST 解析构建可解释的知识图谱，替代向量存储，为 AI 编码代理提供精确、可追溯的代码库查询能力。"
+}

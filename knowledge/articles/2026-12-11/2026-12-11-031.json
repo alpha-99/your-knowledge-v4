@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-11-031",
+  "title": "Training the next Olmo with Google Cloud TPUs",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+  "collected_at": "2026-12-11T12:31:54.623939+00:00",
+  "summary": "AllenAI团队利用Google Cloud TPUs训练下一代OLMo（Open Language Model）开源大语言模型。该项目展示了在TPU基础设施上进行大规模分布式LLM训练的完整流程，包括数据预处理、模型架构设计、训练策略优化以及推理部署。OLMo作为完全开源的语言模型，其训练过程透明可复现，为学术界和工业界提供了可参考的开源LLM训练范式。",
+  "tags": [
+    "LLM训练",
+    "TPU",
+    "开源模型",
+    "分布式训练",
+    "Google Cloud"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "利用Google Cloud TPU基础设施实现开源LLM（OLMo）的大规模高效训练，为开源大模型社区提供了可复现的训练基础设施方案。"
+}

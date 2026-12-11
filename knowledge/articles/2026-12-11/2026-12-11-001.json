@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-11-001",
+  "title": "JuliusBrussee/caveman",
+  "source": "github",
+  "url": "https://github.com/JuliusBrussee/caveman",
+  "collected_at": "2026-12-11T12:31:45.423337+00:00",
+  "summary": "caveman是一个用于编码代理的本地代理工具，通过压缩工具输出和缩短回答来减少token消耗，同时保留原始数据以便恢复。它作为技能层，让代理在保持信息完整性的前提下更高效地使用上下文窗口，适用于token受限的编码场景。",
+  "tags": [
+    "token优化",
+    "本地代理",
+    "编码代理",
+    "上下文压缩",
+    "工具"
+  ],
+  "relevance_score": 0.85,
+  "category": "tool",
+  "key_insight": "通过本地代理压缩工具输出并保留原始数据，编码代理可以在不丢失信息的情况下显著降低token消耗。"
+}

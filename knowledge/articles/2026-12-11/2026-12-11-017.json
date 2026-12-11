@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-11-017",
+  "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.17347v1",
+  "collected_at": "2026-12-11T12:31:54.623939+00:00",
+  "summary": "MI-MMSearch是一个多图像视觉中心基准，包含339个问题，覆盖1图、2图和3图场景，要求智能体在多个图像和外部知识源之间进行联合推理。现有多模态深度研究系统在跨图像证据聚合、视觉消歧和分布式视觉上下文推理上存在明显不足，评估显示随着图像数量增加，性能显著下降，暴露了跨图像定位、规划和多模态工具使用的失败。该基准强调未来多模态大语言模型研究智能体需更深入整合视觉证据。",
+  "tags": [
+    "多模态",
+    "智能体搜索",
+    "基准测试",
+    "视觉推理"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "多图像场景暴露多模态搜索智能体的跨图像推理缺陷，需加强视觉证据整合。"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-11-023",
+  "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.17319v1",
+  "collected_at": "2026-12-11T12:31:54.623939+00:00",
+  "summary": "本文研究on-policy self-distillation（OPSD）中出现的“思考崩溃”现象。OPSD通过从拥有特权上下文的副本蒸馏来训练模型，能缩短推理但有时导致准确率骤降。利用V-信息框架，发现特权上下文越长且越相关，学生越缩短推理；但当上下文为模型自身生成时，崩溃最严重。借鉴认知神经科学，作者认为OPSD使推理自动化，模型从推理中获取的可用信息减少，导致推理不再匹配任务难度，性能随难度增加而下降。此外，学生继承教师对上下文的信任，在恶意上下文下更易被误导。结论：思考崩溃是实践驱动的自动化，而非训练故障。",
+  "tags": [
+    "推理模型",
+    "自我蒸馏",
+    "思考崩溃"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "思考崩溃是实践驱动的自动化，而非训练故障；OPSD使推理自动化导致性能下降。"
+}
