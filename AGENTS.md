@@ -33,6 +33,9 @@ v3-multi-agent/
 │
 ├── workflows/                         # 【V3 核心】LangGraph 工作流
 │   ├── state.py                       #   状态定义 (KBState TypedDict)
+│   ├── collector.py                   #   采集节点（调度 GitHub + RSS）
+│   ├── github_collector.py            #   GitHub 多查询采集（见下方说明）
+│   ├── rss_collector.py               #   RSS 多源采集
 │   ├── nodes.py                       #   5 个节点函数
 │   ├── graph.py                       #   工作流图 + 条件边 (Review Loop)
 │   └── model_client.py                #   LLM 调用客户端
@@ -47,7 +50,10 @@ v3-multi-agent/
 │   └── eval_test.py                   #   评估测试 — pytest 格式
 │
 ├── pipeline/                          # V2 遗留流水线（向后兼容）
-│   └── model_client.py                #   → 复用 workflows/model_client.py
+│   ├── model_client.py                #   → 复用 workflows/model_client.py
+│   ├── pipeline.py                    #   流水线入口
+│   ├── rss_sources.yaml              #   RSS 源配置（name/url/category/enabled/limit）
+│   └── github_sources.yaml           #   GitHub 查询配置（见下方「GitHub 采集」）
 │
 ├── hooks/                             # V2 遗留 Hooks
 │   └── pre_commit.sh                  #   提交前检查
@@ -148,6 +154,42 @@ python patterns/supervisor.py "采集并分析今天的 AI 领域进展"
 - 预算超标：抛出 `BudgetExceededError`，中止工作流
 - Prompt 注入：检测并标记，记入审计日志
 
+### GitHub 采集（多查询 + 跨天去重 + star 增速）
+
+查询条件外置在 `pipeline/github_sources.yaml`，解析逻辑见 `workflows/github_collector.py`。
+每条查询独立抓取后合并，因此**多样性来自查询本身**，而非靠 `pushed:` 过滤轮换。
+
+| 字段 | 说明 |
+|------|------|
+| `query` | GitHub Search 的 q 主体，原样使用（支持 `topic:` 等限定符） |
+| `sort` | `stars` / `updated` / `best`，默认 `stars` |
+| `pushed_window_days` / `created_window_days` | 运行时展开为 `pushed:>{日期}` / `created:>{日期}`，**不要写死日期** |
+| `velocity: true` | 用 stargazers API 按「近 N 天新增 star」重排候选 |
+| `limit` | 两层配置下层，优先于全局 `per_source_limit` |
+
+**star 增速的前提**：`velocity: true` 依赖 `stargazers` 端点，该端点要求认证
+（未认证返回 `401 Requires authentication`）。
+
+⚠️ **必须用自建 classic PAT**（`GITHUB_PAT`，勾 `public_repo` scope）。
+GitHub Actions 自动注入的 `GITHUB_TOKEN` 只作用于当前仓库，访问别人的公开仓库会
+`403 Resource not accessible by personal access token`（已实测）；fine-grained PAT
+同理，它只能访问创建时勾选的仓库。无可用 token 时自动退化为按累计星数，不报错。
+
+**跨天去重复用 `knowledge/articles/index.json`**，不必打开任何文章文件：
+GitHub 条目的 `title` 就是 `owner/repo`，`id` 前 10 位是采集日期。去重另有同批次内
+跨查询去重（`topic:llm` 与 `topic:agents` 会同时命中 AutoGPT）。
+
+| 环境变量 | 含义 | 默认 |
+|---------|------|------|
+| `GITHUB_PAT` | 自建 classic PAT（`public_repo` scope），star 增速排序用；优先于 `GITHUB_TOKEN` | 未设置 |
+| `GITHUB_DEDUP_TTL_DAYS` | `0`=永久去重；`N`=早于 N 天采过的仓库重新可采 | `0` |
+| `GITHUB_OVERSAMPLE` | 去重前多抓的余量，保证去重后仍凑够 limit | `6` |
+| `GITHUB_ENABLED` | 关闭 GitHub 采集 | `1` |
+
+> 为什么改：原先写死一条 `ai agent llm stars:>100` + `sort=stars`，按累计总星数排序，
+> 而大仓库每天都有提交，`pushed:` 过滤不掉任何一条。实测 33 天 125 条 GitHub 条目
+> 只有 6 个不同仓库。
+
 ### 采集条数（两层配置）
 
 RSS 每源采集条数采用两层配置，解析逻辑见 `workflows/rss_collector.py` 的 `resolve_feed_limit`：
@@ -163,6 +205,6 @@ RSS 每源采集条数采用两层配置，解析逻辑见 `workflows/rss_collec
 - **工作流引擎**：LangGraph (StateGraph + 条件边)
 - **LLM**：DeepSeek / Qwen（OpenAI 兼容 API）
 - **运行时**：Python 3.11+ / OpenCode
-- **数据源**：GitHub API v3 + RSS 多源（Hacker News / arXiv / AI 博客等，见 `pipeline/rss_sources.yaml`）
+- **数据源**：GitHub Search API v3（多查询配置见 `pipeline/github_sources.yaml`）+ RSS 多源（Hacker News / arXiv / AI 博客等，见 `pipeline/rss_sources.yaml`）
 - **测试**：pytest
 - **CI/CD**：GitHub Actions

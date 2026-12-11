@@ -51,6 +51,10 @@ jobs:
           PER_SOURCE_LIMIT: "5"
           # GitHub API rate limit 用仓库自带 token 提权
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # star 增速排序(stargazers 端点)需要的自建 classic PAT。
+          # 注意不能用 secrets.GITHUB_TOKEN：它只作用于当前仓库，访问别人的
+          # 公开仓库会 403。未配置时该功能自动退化为按累计星数排序。
+          GITHUB_PAT: ${{ secrets.GITHUB_PAT }}
           # RSS 多源采集：显式开启，全局每源上限取 plan 的 per_source_limit（与 GitHub 同一变量）
           # 两层配置：源级 limit 优先 → 未配置回退全局；源数×每源上限 ≈ 总条数
           RSS_ENABLED: "1"
