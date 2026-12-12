@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-12-003",
+  "title": "dair-ai/Prompt-Engineering-Guide",
+  "source": "github",
+  "url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
+  "collected_at": "2026-12-12T12:41:33.055405+00:00",
+  "summary": "dair-ai/Prompt-Engineering-Guide 是由 Dair.AI 维护的开源知识库，系统整理了提示工程、上下文工程、RAG（检索增强生成）和 AI Agent 四大领域的指南、论文、教程和代码示例。项目涵盖从基础提示技巧到高级 Agent 架构的完整知识体系，包含多模态提示、思维链、少样本学习、工具调用等核心技术，并配有 Jupyter Notebook 实践代码。该仓库是 LLM 应用开发者入门和进阶的重要参考资源，持续更新以跟踪最新技术趋势。",
+  "tags": [
+    "prompt-engineering",
+    "RAG",
+    "AI-Agent",
+    "LLM",
+    "context-engineering",
+    "知识库"
+  ],
+  "relevance_score": 0.95,
+  "category": "llm",
+  "key_insight": "该仓库将提示工程、上下文工程、RAG 和 Agent 四大 LLM 核心技术方向整合为统一的知识体系，是构建大模型应用最全面的开源学习路径之一。"
+}

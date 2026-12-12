@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-12-002",
+  "title": "rohitg00/ai-engineering-from-scratch",
+  "source": "github",
+  "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+  "collected_at": "2026-12-12T12:41:33.055405+00:00",
+  "summary": "该项目是一个从零开始学习AI工程化的开源资源库，旨在帮助开发者系统掌握AI工程的核心技能。内容涵盖理论学习、动手构建实践项目，并最终将成果交付给用户，形成完整的学习闭环。适合希望从基础到实战全面进阶的AI开发者。",
+  "tags": [
+    "AI工程",
+    "学习路径",
+    "实践项目"
+  ],
+  "relevance_score": 0.8,
+  "category": "framework",
+  "key_insight": "通过从零到一构建并交付真实AI项目，系统掌握AI工程化全流程。"
+}

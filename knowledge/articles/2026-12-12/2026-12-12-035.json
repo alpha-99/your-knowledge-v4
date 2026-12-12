@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-12-035",
+  "title": "November 2026 LangChain Newsletter: Our $300M Series C and what's next for agents",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/november-2026-langchain-newsletter",
+  "collected_at": "2026-12-12T12:41:39.495255+00:00",
+  "summary": "LangChain宣布完成由CapitalG领投的3亿美元C轮融资，资金将用于推进AI代理技术的开发与普及。本月活动包括创始人Harrison关于代理未来的直播分享，以及新推出的LangChain Academy课程《Managed Agents》，旨在帮助开发者掌握托管代理的构建与部署。",
+  "tags": [
+    "LangChain",
+    "融资",
+    "AI代理",
+    "开发者教育",
+    "托管代理"
+  ],
+  "relevance_score": 0.9,
+  "category": "agent",
+  "key_insight": "3亿美元C轮融资将加速LangChain代理平台生态建设，托管代理课程降低企业采用门槛。"
+}

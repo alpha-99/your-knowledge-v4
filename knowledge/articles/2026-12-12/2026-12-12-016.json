@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-12-016",
+  "title": "Why Agentic Coding Feels More Draining Than Manual Coding",
+  "source": "Lobsters AI/ML",
+  "url": "https://research.google/pubs/why-agentic-coding-feels-more-draining-than-manual-coding/",
+  "collected_at": "2026-12-12T12:41:39.495255+00:00",
+  "summary": "本文探讨了AI代理编码工具虽然能自动生成代码，却让开发者感到比手动编码更疲惫的原因。作者从认知负荷、上下文切换、信任监控等角度分析，指出代理编码需要开发者持续监督AI输出、验证正确性并处理意外行为，这种‘自动化悖论’反而增加了心理消耗。文章建议通过改进交互设计、提供可预测的中间步骤来减轻负担。",
+  "tags": [
+    "agentic coding",
+    "cognitive load",
+    "developer experience"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "代理编码的‘省力’被持续监督和验证的认知成本所抵消，导致心理消耗高于手动编码。"
+}

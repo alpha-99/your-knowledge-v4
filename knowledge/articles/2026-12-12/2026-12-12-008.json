@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-12-008",
+  "title": "amitshekhariitbhu/forward-deployed-engineer-roadmap",
+  "source": "github",
+  "url": "https://github.com/amitshekhariitbhu/forward-deployed-engineer-roadmap",
+  "collected_at": "2026-12-12T12:41:33.055405+00:00",
+  "summary": "该项目提供了一份系统性的路线图，旨在指导开发者成长为AI领域的Forward Deployed Engineer（FDE）。FDE是连接产品与客户的桥梁，负责将AI解决方案部署到客户实际业务中。路线图按步骤涵盖AI基础、大模型应用、工程化部署、客户沟通与需求分析等核心技能，并为每个主题配套了博客文章，帮助学习者深入理解。内容强调实战导向，适合希望从事AI解决方案交付、客户成功或技术售前角色的工程师。",
+  "tags": [
+    "AI工程师",
+    "职业路线图",
+    "大模型应用",
+    "解决方案交付",
+    "客户成功"
+  ],
+  "relevance_score": 0.85,
+  "category": "framework",
+  "key_insight": "FDE是AI落地的关键角色，该路线图系统性地整合了技术、产品与客户沟通能力，为AI工程师转型提供了清晰路径。"
+}

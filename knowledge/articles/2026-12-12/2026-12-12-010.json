@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-12-010",
+  "title": "Egonex-AI/Understand-Anything",
+  "source": "github",
+  "url": "https://github.com/Egonex-AI/Understand-Anything",
+  "collected_at": "2026-12-12T12:41:33.055405+00:00",
+  "summary": "Understand-Anything 是一个将代码库转化为交互式知识图谱的工具，核心理念是'能教学的图谱优于能 impress 的图谱'。它支持对代码进行探索、搜索和问答，并与 Claude Code、Codex、Cursor、Copilot、Gemini CLI 等主流 AI 编程助手集成，帮助开发者通过可视化图谱理解复杂代码结构，降低代码认知门槛。",
+  "tags": [
+    "code-understanding",
+    "knowledge-graph",
+    "developer-tools",
+    "AI-coding-assistant",
+    "visualization"
+  ],
+  "relevance_score": 0.72,
+  "category": "tool",
+  "key_insight": "将代码转化为可交互知识图谱，填补了 AI 代码生成与人类代码理解之间的认知鸿沟"
+}

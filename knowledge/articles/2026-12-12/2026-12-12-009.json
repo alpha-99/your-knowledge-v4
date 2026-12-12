@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-12-009",
+  "title": "TIGER-AI-Lab/WebsiteBench",
+  "source": "github",
+  "url": "https://github.com/TIGER-AI-Lab/WebsiteBench",
+  "collected_at": "2026-12-12T12:41:33.055405+00:00",
+  "summary": "WebsiteBench 是一个评估 AI 智能体能否通过浏览器探索重建网站能力的基准测试。它要求智能体在浏览器中观察网站界面，并生成代码来复现该网站。该基准测试旨在衡量智能体在视觉理解、代码生成和交互式探索方面的综合能力，为多模态智能体在网页开发任务上的表现提供标准化评估。",
+  "tags": [
+    "AI Agent",
+    "Benchmark",
+    "Web Development",
+    "Browser Exploration",
+    "Multimodal"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "通过浏览器探索重建网站，评估智能体的视觉理解与代码生成协同能力。"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-12-040",
+  "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+  "collected_at": "2026-12-12T12:41:39.495255+00:00",
+  "summary": "谷歌的 SynthID 检测器新增了对 C2PA 内容凭证的检测能力，可识别更多由 AI 生成或编辑的媒体，并提供其制作背景。SynthID 是谷歌开发的数字水印技术，用于标记 AI 生成内容，但此前仅获少数公司支持。通过结合 C2PA 标准，该工具能更全面地验证内容来源，增强对 AI 篡改的防御。",
+  "tags": [
+    "AI检测",
+    "数字水印",
+    "内容凭证"
+  ],
+  "relevance_score": 0.8,
+  "category": "tool",
+  "key_insight": "SynthID 与 C2PA 结合，扩展了 AI 内容检测的覆盖面，但行业采用率仍是关键瓶颈。"
+}

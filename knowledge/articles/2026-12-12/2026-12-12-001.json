@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-12-001",
+  "title": "huggingface/transformers",
+  "source": "github",
+  "url": "https://github.com/huggingface/transformers",
+  "collected_at": "2026-12-12T12:41:33.055405+00:00",
+  "summary": "Transformers库是Hugging Face开发的开源框架，提供数千种预训练模型（如BERT、GPT、T5等），支持文本、视觉、音频和多模态任务。它统一了模型架构、分词器、优化器、训练器等组件，简化了深度学习模型的加载、微调和推理流程。该库兼容PyTorch、TensorFlow和JAX，并提供丰富的API和社区支持，成为现代机器学习研究和应用的基础工具。",
+  "tags": [
+    "NLP",
+    "预训练模型",
+    "深度学习框架"
+  ],
+  "relevance_score": 0.95,
+  "category": "framework",
+  "key_insight": "统一模型接口，降低使用门槛，推动AI民主化。"
+}

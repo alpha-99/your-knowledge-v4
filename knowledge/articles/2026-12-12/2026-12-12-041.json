@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-12-041",
+  "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+  "collected_at": "2026-12-12T12:41:39.495255+00:00",
+  "summary": "OpenAI推出GPT-6.3 Astra旗舰模型，首次原生支持音频和视频理解，无需将运动分解为静态图像或文本转录，直接处理音视频信息，大幅提升效率和准确性。该模型标志着多模态AI从工具链转向原生感知，为实时交互和复杂场景理解奠定基础。",
+  "tags": [
+    "多模态",
+    "视频理解",
+    "音频理解",
+    "原生处理",
+    "OpenAI"
+  ],
+  "relevance_score": 0.9,
+  "category": "llm",
+  "key_insight": "GPT-6.3 Astra通过原生音视频处理，消除了传统工具链的瓶颈，实现更高效的多模态理解。"
+}

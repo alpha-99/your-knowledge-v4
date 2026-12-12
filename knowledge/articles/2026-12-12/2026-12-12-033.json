@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-12-033",
+  "title": "The Open Data Behind Nemotron Models",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+  "collected_at": "2026-12-12T12:41:39.495255+00:00",
+  "summary": "NVIDIA Nemotron系列开源大语言模型背后的开放数据介绍。文章详细阐述了Nemotron模型训练所使用的公开数据集、数据筛选策略及数据质量把控方法。Nemotron系列涵盖多种规模（如8B、34B、70B等参数），采用开放许可发布，其训练数据来源于公开可获取的高质量语料，包括网页文本、书籍、代码、学术论文等。NVIDIA通过透明的数据处理流程，展示了如何构建高质量训练语料，为社区提供了可复现的LLM训练数据参考，推动了开源大模型生态的发展。",
+  "tags": [
+    "开源大模型",
+    "NVIDIA",
+    "Nemotron",
+    "训练数据",
+    "开放数据"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "NVIDIA通过公开Nemotron模型的训练数据构成和处理流程，为开源LLM社区提供了高质量、可复现的训练数据参考范式。"
+}

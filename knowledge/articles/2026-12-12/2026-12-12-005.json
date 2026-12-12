@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-12-005",
+  "title": "infiniflow/ragflow",
+  "source": "github",
+  "url": "https://github.com/infiniflow/ragflow",
+  "collected_at": "2026-12-12T12:41:33.055405+00:00",
+  "summary": "RAGFlow 是一个开源的检索增强生成（RAG）引擎，专为 AI 代理设计，提供深度文档理解、基于模板的文本分块、混合检索、可视化文档和 agentic RAG 等功能。它从传统 RAG 引擎演变为上下文基础设施，支持多种文档格式，提供灵活的 API 和可视化界面，帮助开发者构建可靠的上下文感知应用。",
+  "tags": [
+    "rag",
+    "agent",
+    "context-infrastructure"
+  ],
+  "relevance_score": 0.9,
+  "category": "framework",
+  "key_insight": "RAGFlow 将 RAG 引擎升级为面向代理的上下文基础设施，通过深度文档理解和混合检索增强 AI 代理的上下文可靠性。"
+}

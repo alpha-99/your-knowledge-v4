@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-12-015",
+  "title": "Vibecoding vs Autonomy: Does agentic programming help knowledge work?",
+  "source": "Lobsters AI/ML",
+  "url": "https://isomorphism.xyz/blog/2026/vibecoding-vs-autonomy/",
+  "collected_at": "2026-12-12T12:41:39.495255+00:00",
+  "summary": "本文探讨了“vibe coding”（凭直觉快速编码）与自主代理编程在知识工作中的作用。作者对比了人类主导的快速编码与AI自主编程两种模式，分析代理编程是否真正提升知识工作者的生产力，还是仅改变工作方式。文章可能涉及对编程范式转变的思考，以及代理对知识工作流程的影响，强调在AI辅助下，知识工作者需要重新定位自身角色，从执行者转向监督者和决策者。",
+  "tags": [
+    "vibecoding",
+    "agentic-programming",
+    "knowledge-work"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "代理编程可能提升效率，但需重新定义知识工作者的角色，而非简单替代。"
+}

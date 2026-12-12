@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-12-031",
+  "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5",
+  "collected_at": "2026-12-12T12:41:39.495255+00:00",
+  "summary": "该文章是 Anthropic 对 8 月风险报告的后续更新，重点修订与对齐（alignment）及 AI 研发（R&D）相关的风险评估。内容预计围绕模型能力变化、安全测试、风险指标、缓解措施和后续研究方向展开，用于说明此前评估结论的更新依据与不确定性。由于提供的是 Google News 跳转链接，正文细节未直接可见，因此摘要基于标题与来源主题归纳。",
+  "tags": [
+    "AI安全",
+    "对齐",
+    "风险评估",
+    "Anthropic"
+  ],
+  "relevance_score": 0.78,
+  "category": "safety",
+  "key_insight": "Anthropic 正在持续迭代其风险报告，将对齐与研发风险纳入动态评估框架。"
+}

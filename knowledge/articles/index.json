@@ -6655,5 +6655,299 @@
     "category": "policy",
     "relevance_score": 0.78,
     "path": "knowledge/articles/2026-12-11/2026-12-11-039.json"
+  },
+  {
+    "id": "2026-12-12-000",
+    "title": "f/prompts.chat",
+    "category": "tool",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-000.json"
+  },
+  {
+    "id": "2026-12-12-001",
+    "title": "huggingface/transformers",
+    "category": "framework",
+    "relevance_score": 0.95,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-001.json"
+  },
+  {
+    "id": "2026-12-12-002",
+    "title": "rohitg00/ai-engineering-from-scratch",
+    "category": "framework",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-002.json"
+  },
+  {
+    "id": "2026-12-12-003",
+    "title": "dair-ai/Prompt-Engineering-Guide",
+    "category": "llm",
+    "relevance_score": 0.95,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-003.json"
+  },
+  {
+    "id": "2026-12-12-004",
+    "title": "thedotmack/claude-mem",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-004.json"
+  },
+  {
+    "id": "2026-12-12-005",
+    "title": "infiniflow/ragflow",
+    "category": "framework",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-005.json"
+  },
+  {
+    "id": "2026-12-12-006",
+    "title": "farion1231/cc-switch",
+    "category": "tool",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-006.json"
+  },
+  {
+    "id": "2026-12-12-007",
+    "title": "mrnote-ai/MRNote",
+    "category": "tool",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-007.json"
+  },
+  {
+    "id": "2026-12-12-008",
+    "title": "amitshekhariitbhu/forward-deployed-engineer-roadmap",
+    "category": "framework",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-008.json"
+  },
+  {
+    "id": "2026-12-12-009",
+    "title": "TIGER-AI-Lab/WebsiteBench",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-009.json"
+  },
+  {
+    "id": "2026-12-12-010",
+    "title": "Egonex-AI/Understand-Anything",
+    "category": "tool",
+    "relevance_score": 0.72,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-010.json"
+  },
+  {
+    "id": "2026-12-12-011",
+    "title": "shanraisshan/claude-code-best-practice",
+    "category": "tool",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-011.json"
+  },
+  {
+    "id": "2026-12-12-012",
+    "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+    "category": "llm",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-012.json"
+  },
+  {
+    "id": "2026-12-12-013",
+    "title": "GPT-6.3 Astra",
+    "category": "llm",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-013.json"
+  },
+  {
+    "id": "2026-12-12-014",
+    "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+    "category": "llm",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-014.json"
+  },
+  {
+    "id": "2026-12-12-015",
+    "title": "Vibecoding vs Autonomy: Does agentic programming help knowledge work?",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-015.json"
+  },
+  {
+    "id": "2026-12-12-016",
+    "title": "Why Agentic Coding Feels More Draining Than Manual Coding",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-016.json"
+  },
+  {
+    "id": "2026-12-12-017",
+    "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-017.json"
+  },
+  {
+    "id": "2026-12-12-018",
+    "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-018.json"
+  },
+  {
+    "id": "2026-12-12-019",
+    "title": "Agentic Video Motion Editing with Point Tracks",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-019.json"
+  },
+  {
+    "id": "2026-12-12-020",
+    "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-020.json"
+  },
+  {
+    "id": "2026-12-12-021",
+    "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+    "category": "agent",
+    "relevance_score": 0.86,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-021.json"
+  },
+  {
+    "id": "2026-12-12-022",
+    "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+    "category": "optimization",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-022.json"
+  },
+  {
+    "id": "2026-12-12-023",
+    "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+    "category": "llm",
+    "relevance_score": 0.86,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-023.json"
+  },
+  {
+    "id": "2026-12-12-024",
+    "title": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
+    "category": "framework",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-024.json"
+  },
+  {
+    "id": "2026-12-12-025",
+    "title": "Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts",
+    "category": "framework",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-025.json"
+  },
+  {
+    "id": "2026-12-12-026",
+    "title": "Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators",
+    "category": "multimodal",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-026.json"
+  },
+  {
+    "id": "2026-12-12-027",
+    "title": "Introducing GPT‑6.3 Astra",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-027.json"
+  },
+  {
+    "id": "2026-12-12-028",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "category": "llm",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-028.json"
+  },
+  {
+    "id": "2026-12-12-029",
+    "title": "Inside Anthropic \\ Our new podcast - Anthropic",
+    "category": "llm",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-029.json"
+  },
+  {
+    "id": "2026-12-12-030",
+    "title": "Inside Anthropic \\ Episode 1 - Anthropic",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-030.json"
+  },
+  {
+    "id": "2026-12-12-031",
+    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic",
+    "category": "safety",
+    "relevance_score": 0.78,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-031.json"
+  },
+  {
+    "id": "2026-12-12-032",
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-032.json"
+  },
+  {
+    "id": "2026-12-12-033",
+    "title": "The Open Data Behind Nemotron Models",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-033.json"
+  },
+  {
+    "id": "2026-12-12-034",
+    "title": "December 2026 LangChain Newsletter: State of Agent Engineering findings and new releases",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-034.json"
+  },
+  {
+    "id": "2026-12-12-035",
+    "title": "November 2026 LangChain Newsletter: Our $300M Series C and what's next for agents",
+    "category": "agent",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-035.json"
+  },
+  {
+    "id": "2026-12-12-036",
+    "title": "Build persistent agents with LangSmith Managed Agents",
+    "category": "agent",
+    "relevance_score": 0.88,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-036.json"
+  },
+  {
+    "id": "2026-12-12-037",
+    "title": "New updates to SynthID Detector",
+    "category": "tool",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-037.json"
+  },
+  {
+    "id": "2026-12-12-038",
+    "title": "Playground is expanding to more countries and languages around the world.",
+    "category": "tool",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-038.json"
+  },
+  {
+    "id": "2026-12-12-039",
+    "title": "Search Live adds new visual responses for your voice conversations.",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-039.json"
+  },
+  {
+    "id": "2026-12-12-040",
+    "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+    "category": "tool",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-040.json"
+  },
+  {
+    "id": "2026-12-12-041",
+    "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+    "category": "llm",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-12/2026-12-12-041.json"
   }
 ]

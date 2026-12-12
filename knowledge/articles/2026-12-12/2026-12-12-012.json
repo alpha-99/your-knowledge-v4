@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-12-012",
+  "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+  "source": "Hacker News Best",
+  "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+  "collected_at": "2026-12-12T12:41:39.495255+00:00",
+  "summary": "文章分析了GPT-6.3 Astra与Claude Fable 5.2的智能指数对比，发现两者仅差1分，但GPT-6.3 Astra每个任务成本低约4倍，使其成为新的第二智能模型。文章基于Artificial Analysis的独立评测，强调了在接近顶级智能的同时大幅降低成本的优势，为模型选择提供了性价比参考。",
+  "tags": [
+    "性能对比",
+    "成本效率",
+    "模型评测"
+  ],
+  "relevance_score": 0.9,
+  "category": "llm",
+  "key_insight": "GPT-6.3 Astra以约1/4的成本达到与顶级模型仅1分之差的智能水平，凸显了性价比优势。"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-12-030",
+  "title": "Inside Anthropic \\ Episode 1 - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nM2lWZGJrSkhNdTh2MlVoc0pFZElGZmpxN2hGY3hqQjFpWGVjdk1pdFViMVhuSFRVeEw4c0E4Um1salBoWG9SS1NJMGdHWUtqWDJ5a2JYZ1JwdE5IUUJLS1Z5Nkk?oc=5",
+  "collected_at": "2026-12-12T12:41:39.495255+00:00",
+  "summary": "Anthropic公司发布其内部系列视频《Inside Anthropic》第一集，旨在向公众展示公司内部的技术研发理念、团队文化以及AI安全方面的探索。该系列可能深入探讨Claude模型的设计哲学、对齐技术以及公司对负责任AI的承诺。通过这一形式，Anthropic希望增强透明度，并分享其在构建可靠、可解释AI系统过程中的经验与挑战。",
+  "tags": [
+    "Anthropic",
+    "AI安全",
+    "内部系列"
+  ],
+  "relevance_score": 0.8,
+  "category": "llm",
+  "key_insight": "Anthropic通过内部系列视频展示其AI安全与对齐技术的核心实践，强化品牌透明度。"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-12-004",
+  "title": "thedotmack/claude-mem",
+  "source": "github",
+  "url": "https://github.com/thedotmack/claude-mem",
+  "collected_at": "2026-12-12T12:41:33.055405+00:00",
+  "summary": "claude-mem 是一个开源工具，为多种 AI 代理（如 Claude Code、Codex、Gemini 等）提供跨会话的持久上下文。它捕获代理在会话中的所有操作，利用 AI 进行压缩，并在未来会话中注入相关的历史上下文，从而解决代理在长任务中丢失记忆的问题。该项目支持多种代理框架，通过智能压缩和检索机制，显著提升代理的连续性和效率。",
+  "tags": [
+    "persistent-context",
+    "memory",
+    "agent",
+    "compression",
+    "context-injection"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "通过 AI 压缩历史会话并注入相关上下文，实现代理跨会话的持久记忆，解决上下文丢失问题。"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-12-013",
+  "title": "GPT-6.3 Astra",
+  "source": "Hacker News Best",
+  "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+  "collected_at": "2026-12-12T12:41:39.495255+00:00",
+  "summary": "OpenAI 发布 GPT-6.3 Astra，作为新一代大语言模型，延续 GPT 系列演进，可能集成多模态理解与增强推理能力，在 Hacker News 引发热议，获得 1518 分和 832 条评论，显示社区高度关注。具体技术细节尚未公开，但预期在复杂推理、长上下文和安全性方面有显著提升。",
+  "tags": [
+    "GPT-6.3",
+    "OpenAI",
+    "多模态",
+    "推理",
+    "大语言模型"
+  ],
+  "relevance_score": 0.9,
+  "category": "llm",
+  "key_insight": "GPT-6.3 Astra 是 OpenAI 下一代旗舰模型，聚焦多模态与推理能力，社区热度极高，预示 LLM 竞争进入新阶段。"
+}

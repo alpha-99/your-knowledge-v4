@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-12-036",
+  "title": "Build persistent agents with LangSmith Managed Agents",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/langsmith-managed-agents",
+  "collected_at": "2026-12-12T12:41:39.495255+00:00",
+  "summary": "LangSmith Managed Agents 提供构建、部署和迭代持久化 AI Agent 的一体化方案，支持任意模型提供商，并可在 LangSmith Cloud、BYOC 或自托管环境中运行。其重点在于为团队提供 Agent 生命周期管理、状态持久化、可观测性、评估与持续优化能力，降低复杂 Agent 系统的工程门槛。",
+  "tags": [
+    "LangSmith",
+    "Managed Agents",
+    "Persistent Agents",
+    "AI Agent",
+    "Observability"
+  ],
+  "relevance_score": 0.88,
+  "category": "agent",
+  "key_insight": "LangSmith Managed Agents 将持久化 Agent 的构建、部署、监控与优化整合为统一平台能力，使团队能跨模型提供商规模化落地 Agent 应用。"
+}

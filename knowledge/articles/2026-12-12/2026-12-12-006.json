@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-12-006",
+  "title": "farion1231/cc-switch",
+  "source": "github",
+  "url": "https://github.com/farion1231/cc-switch",
+  "collected_at": "2026-12-12T12:41:33.055405+00:00",
+  "summary": "cc-switch 是一款跨平台桌面应用，旨在为开发者提供统一的界面来管理和切换多种 AI 编程助手，包括 Claude Code、Codex、OpenCode、DeepSeek Harness 等。它通过集中管理配置和 API 密钥，简化了在不同 AI 工具之间切换的流程，提升开发效率。该工具支持 Windows、macOS 和 Linux，采用现代前端技术构建，提供直观的用户体验。",
+  "tags": [
+    "AI助手",
+    "跨平台",
+    "开发者工具"
+  ],
+  "relevance_score": 0.75,
+  "category": "tool",
+  "key_insight": "通过统一桌面界面管理多个 AI 编程助手，显著简化了开发者在不同工具间的切换与配置流程。"
+}

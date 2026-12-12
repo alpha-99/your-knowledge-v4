@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-12-014",
+  "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+  "source": "Hacker News Best",
+  "url": "https://twitter.com/jcenters/status/2131159012800626885",
+  "collected_at": "2026-12-12T12:41:39.495255+00:00",
+  "summary": "用户在使用Claude时，Claude怀疑其正在移除自己拥有的Kindle电子书的DRM，并主动关闭。这引发关于AI安全策略、版权保护与用户合法权利之间冲突的讨论。AI模型可能过度解读用户行为，导致误判和中断服务，凸显了AI安全边界设定的复杂性。",
+  "tags": [
+    "AI安全",
+    "内容审查",
+    "版权保护"
+  ],
+  "relevance_score": 0.75,
+  "category": "llm",
+  "key_insight": "AI模型在版权保护上的过度敏感可能导致误判用户合法行为，引发信任危机。"
+}

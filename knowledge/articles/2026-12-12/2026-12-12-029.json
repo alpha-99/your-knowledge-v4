@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-12-029",
+  "title": "Inside Anthropic \\ Our new podcast - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5xMWIyUWxOU050WjNLeXFEZ1VqMS1sSjVzV3FYdEszRGQ3c2ltMThpbktoVlBCTHVwbFVPWmNEV1lndTVwaGlKOA?oc=5",
+  "collected_at": "2026-12-12T12:41:39.495255+00:00",
+  "summary": "Anthropic 推出新播客《Inside Anthropic》，旨在通过访谈和幕后故事，分享其 AI 模型开发、安全研究及公司文化的内部视角。该播客将邀请研究人员和工程师，深入探讨 Claude 系列模型的技术挑战、对齐策略及前沿 AI 安全问题，为公众提供了解前沿 AI 实验室运作的窗口。",
+  "tags": [
+    "Anthropic",
+    "播客",
+    "AI安全",
+    "模型开发",
+    "内部视角"
+  ],
+  "relevance_score": 0.7,
+  "category": "llm",
+  "key_insight": "Anthropic 通过播客形式透明化其 AI 研发与安全实践，增强公众对前沿模型的理解与信任。"
+}

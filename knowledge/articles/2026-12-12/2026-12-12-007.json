@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-12-007",
+  "title": "mrnote-ai/MRNote",
+  "source": "github",
+  "url": "https://github.com/mrnote-ai/MRNote",
+  "collected_at": "2026-12-12T12:41:33.055405+00:00",
+  "summary": "MRNote 是一个下一代 AI 工作空间，融合写作、绘图、规划及真实的 Word、Excel、PowerPoint 和 PDF 编辑功能。基于开源编辑器构建，支持实时协作，开箱即用。项目源自 MR Office（GitHub 5k+ stars），旨在超越 Notion、Miro 和 Microsoft Office，提供一站式创作与办公体验。",
+  "tags": [
+    "AI workspace",
+    "collaboration",
+    "document editing"
+  ],
+  "relevance_score": 0.8,
+  "category": "tool",
+  "key_insight": "将 AI 能力与多种文档格式编辑深度整合，打造超越传统办公套件的协作工作空间。"
+}

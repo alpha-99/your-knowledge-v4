@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-12-011",
+  "title": "shanraisshan/claude-code-best-practice",
+  "source": "github",
+  "url": "https://github.com/shanraisshan/claude-code-best-practice",
+  "collected_at": "2026-12-12T12:41:33.055405+00:00",
+  "summary": "该项目是一个关于Claude Code最佳实践的综合性指南，旨在帮助开发者从随性的“vibe coding”过渡到系统化的“agentic engineering”。它收集了实用的提示词、工作流和案例，涵盖代码生成、调试、重构、测试等场景，强调通过实践迭代来提升AI辅助编程的效率和可靠性。内容可能包括如何设计有效的提示、管理上下文、处理复杂任务，以及如何将AI代理融入团队协作流程，从而最大化Claude Code的生产力。",
+  "tags": [
+    "Claude Code",
+    "最佳实践",
+    "Agentic Engineering"
+  ],
+  "relevance_score": 0.8,
+  "category": "tool",
+  "key_insight": "从vibe coding到agentic engineering，关键在于系统化的提示工程和迭代实践，以释放AI编程助手的全部潜力。"
+}
