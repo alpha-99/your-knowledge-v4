@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-13-023",
+  "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5",
+  "collected_at": "2026-12-13T10:31:03.757630+00:00",
+  "summary": "Anthropic更新其8月风险报告，重新评估AI对齐与研发风险。报告强调，随着模型能力快速提升，原有的风险评估需动态调整，重点关注前沿模型可能带来的失控、滥用及社会影响。建议持续监控模型行为，并加强对齐技术研究，以降低潜在危害。",
+  "tags": [
+    "alignment",
+    "risk-assessment",
+    "AI-safety",
+    "Anthropic"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "AI对齐与风险评估必须随模型能力演进而动态更新，以有效应对前沿模型带来的新风险。"
+}

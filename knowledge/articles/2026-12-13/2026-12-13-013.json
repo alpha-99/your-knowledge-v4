@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-13-013",
+  "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.17333v1",
+  "collected_at": "2026-12-13T10:31:03.757630+00:00",
+  "summary": "Mini-Frontier-Lab (MFL) 是一个评估AI智能体递归自我改进（RSI）能力的基准测试，模拟前沿模型研发循环。它包含29个长时程开放研究任务，覆盖大规模架构、真实LLM训练栈和8-GPU节点，并通过“环境链”让智能体将交付物从一个任务带到下一个任务，模拟完整研发周期。在“全循环”设置中，智能体需从头构建LLM，经历预训练、中训练、SFT、RL和RLHF。每个任务设有由人类专家设定的“前沿标杆”。测试8个前沿模型，最佳通过率仅3.4%（pass@1），表明当前AI能力与完全RSI之间存在显著差距。",
+  "tags": [
+    "recursive self-improvement",
+    "benchmark",
+    "LLM training",
+    "agent",
+    "AI research"
+  ],
+  "relevance_score": 0.9,
+  "category": "agent",
+  "key_insight": "当前AI智能体在自动化AI研究方面能力有限，最佳模型仅能完成3.4%的基准任务，距离完全递归自我改进仍有巨大鸿沟。"
+}

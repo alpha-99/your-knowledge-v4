@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-13-008",
+  "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
+  "source": "Lobsters AI/ML",
+  "url": "https://arxiv.org/abs/2509.24372",
+  "collected_at": "2026-12-13T10:31:03.757630+00:00",
+  "summary": "该论文提出将进化策略（Evolution Strategies, ES）应用于大规模LLM微调，作为强化学习（RL）的替代或补充方案。传统LLM对齐主要依赖RLHF等方法，但RL训练存在样本效率低、奖励设计困难等问题。本文探索利用进化策略的种群搜索机制，通过变异-选择-评估的迭代过程优化LLM参数，在大规模场景下实现高效微调，旨在突破RL方法在可扩展性和稳定性方面的瓶颈。",
+  "tags": [
+    "进化策略",
+    "LLM微调",
+    "强化学习替代",
+    "优化算法",
+    "大模型对齐"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "进化策略提供了一种无需梯度、无需复杂奖励模型即可大规模优化LLM的新范式，有望克服RL微调中的样本效率和奖励设计瓶颈。"
+}

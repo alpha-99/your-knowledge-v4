@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-13-007",
+  "title": "Gathin23/cleanyourtv",
+  "source": "github",
+  "url": "https://github.com/Gathin23/cleanyourtv",
+  "collected_at": "2026-12-13T10:30:59.233524+00:00",
+  "summary": "该项目通过Wi-Fi连接Android/Google TV设备，利用ADB命令移除预装臃肿应用（debloat），并重新设计主屏幕以模仿Apple TV的简洁界面。它提供了一键清理和自定义功能，旨在提升电视设备的性能与用户体验，让用户获得类似Apple TV的清爽主屏体验。",
+  "tags": [
+    "Android TV",
+    "Google TV",
+    "Debloat",
+    "ADB",
+    "UI Customization"
+  ],
+  "relevance_score": 0.7,
+  "category": "tool",
+  "key_insight": "利用ADB over Wi-Fi实现电视设备去臃肿和界面美化，打造类Apple TV体验。"
+}

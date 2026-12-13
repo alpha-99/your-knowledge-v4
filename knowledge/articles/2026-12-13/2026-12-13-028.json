@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-13-028",
+  "title": "December 2026 LangChain Newsletter: State of Agent Engineering findings and new releases",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/december-2026-langchain-newsletter",
+  "collected_at": "2026-12-13T10:31:03.757630+00:00",
+  "summary": "LangChain 2026年12月通讯发布了《2027年智能体工程现状》报告，基于1100多名智能体工程师和高管的调研，揭示了智能体开发的关键趋势与挑战。同时介绍了LangSmith托管智能体（Managed Agents）和Engine Goals等新功能，旨在提升智能体可观测性与目标导向性。报告强调智能体工程正从原型走向生产，关注可靠性、评估与治理。",
+  "tags": [
+    "LangChain",
+    "Agent Engineering",
+    "State of Agent Engineering",
+    "LangSmith",
+    "Managed Agents"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "智能体工程正从原型走向生产，可靠性与可观测性成为核心挑战，LangSmith托管智能体与Engine Goals提供解决方案。"
+}

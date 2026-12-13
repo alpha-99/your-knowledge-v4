@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-13-000",
+  "title": "usestrix/strix",
+  "source": "github",
+  "url": "https://github.com/usestrix/strix",
+  "collected_at": "2026-12-13T10:30:59.233524+00:00",
+  "summary": "strix 是一个开源的 AI 渗透测试工具，利用大语言模型和智能代理自动化发现并修复应用漏洞。它结合静态分析、动态测试与 AI 推理，通过自然语言交互生成测试计划并执行，适用于 Web 应用、API 等场景，帮助安全团队高效识别风险。",
+  "tags": [
+    "penetration-testing",
+    "security",
+    "AI",
+    "vulnerability",
+    "open-source"
+  ],
+  "relevance_score": 0.85,
+  "category": "tool",
+  "key_insight": "利用 AI 代理自动化渗透测试流程，显著提升漏洞发现效率与覆盖范围。"
+}

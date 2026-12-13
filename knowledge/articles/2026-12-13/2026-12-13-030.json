@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-13-030",
+  "title": "New updates to SynthID Detector",
+  "source": "Google AI Blog",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+  "collected_at": "2026-12-13T10:31:03.757630+00:00",
+  "summary": "Google 更新 SynthID Detector，新增对 C2PA Content Credentials 的检查能力，并推出 Verify AI API。该更新可将 AI 生成内容的数字水印检测与内容凭证元数据验证结合，帮助平台判断图像、视频等媒体是否由 AI 生成，以及其来源和编辑历史是否可信。Verify AI API 为开发者提供自动化验证接口，适用于内容审核、版权保护和可信媒体分发场景。",
+  "tags": [
+    "SynthID",
+    "C2PA",
+    "AI内容溯源",
+    "数字水印",
+    "Verify AI API"
+  ],
+  "relevance_score": 0.78,
+  "category": "tool",
+  "key_insight": "SynthID Detector 正从单一水印检测工具升级为结合 C2PA 元数据与 API 的 AI 内容可信验证方案。"
+}

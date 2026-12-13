@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-13-019",
+  "title": "Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.17306v1",
+  "collected_at": "2026-12-13T10:31:03.757630+00:00",
+  "summary": "本文从社会学、工业史、城市规划、肿瘤学和技术哲学视角，提出七种‘表征转换’来审视AI对齐问题。作者区分了技术控制与制度问责，强调仅靠技术手段和独立安全评估不足以确立目标选择的合法性与机构责任。文章构建了‘定义匹配’区分、五个概念命题及‘双重对齐框架’，该框架同时考察系统行为与机构问责：谁有权授权、质疑和修订目标，以及何种证据支撑对行为的信心。作者认为可靠行为与合法目标设定需要不同但互动的监督形式，其贡献在于提供分析工具，而非实证验证的解决方案。",
+  "tags": [
+    "AI对齐",
+    "制度问责",
+    "双重对齐框架",
+    "技术哲学",
+    "AI安全治理"
+  ],
+  "relevance_score": 0.8,
+  "category": "framework",
+  "key_insight": "AI对齐不仅是技术问题，更是制度合法性问题；可靠行为与合法目标设定需要不同但互动的监督形式。"
+}

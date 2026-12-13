@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-13-002",
+  "title": "datawhalechina/hello-agents",
+  "source": "github",
+  "url": "https://github.com/datawhalechina/hello-agents",
+  "collected_at": "2026-12-13T10:30:59.233524+00:00",
+  "summary": "《从零开始构建智能体》是Datawhale社区开源的中文教程，系统讲解智能体（Agent）的原理与实践。内容涵盖Agent基础概念、核心组件（如规划、记忆、工具调用）、主流框架（如LangChain、AutoGPT）的使用，以及多智能体协作、RAG集成等进阶主题。教程以项目驱动，提供大量代码示例和实战案例，帮助开发者从零构建可运行的智能体应用，适合AI初学者和进阶开发者。",
+  "tags": [
+    "智能体",
+    "教程",
+    "开源",
+    "LangChain",
+    "多智能体"
+  ],
+  "relevance_score": 0.9,
+  "category": "agent",
+  "key_insight": "以项目实战为主线，系统梳理智能体核心原理与主流框架，是中文社区少有的从零到一Agent教程。"
+}

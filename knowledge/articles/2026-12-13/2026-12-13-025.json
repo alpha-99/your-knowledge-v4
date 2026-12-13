@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-13-025",
+  "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/training-swarms-part-2",
+  "collected_at": "2026-12-13T10:31:03.757630+00:00",
+  "summary": "本文探讨了在多智能体系统中，何时允许群体成员之间进行通信（如通过消息板或共享人工制品）能提升整体性能。通过实验，作者分析了不同通信机制对训练效果的影响，并指出在某些条件下，群体交流有助于解决复杂任务，但并非总是有效。文章提供了关于多智能体协作训练的设计见解。",
+  "tags": [
+    "多智能体",
+    "群体智能",
+    "通信机制"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "群体交流并非总是有益，其效果取决于任务复杂度和通信机制设计。"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-13-034",
+  "title": "OpenAI’s new water and power numbers are missing the big picture",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+  "collected_at": "2026-12-13T10:31:03.757630+00:00",
+  "summary": "OpenAI披露单次ChatGPT查询中位能耗约0.33瓦时，相当于约15秒电视用电，并公布相关水资源数据。文章认为这类指标过于微观，容易掩盖数据中心真实环境成本，包括区域电网碳强度、冷却用水、水资源压力、基础设施建设和社区影响。评估AI环境影响应结合全生命周期、地区能源结构和资源承载能力，而非仅看单次查询能耗。",
+  "tags": [
+    "OpenAI",
+    "ChatGPT",
+    "AI能耗",
+    "水资源",
+    "环境影响"
+  ],
+  "relevance_score": 0.82,
+  "category": "llm",
+  "key_insight": "单次查询能耗不足以衡量AI基础设施的真实环境成本，必须纳入区域电网、水资源和社区影响。"
+}

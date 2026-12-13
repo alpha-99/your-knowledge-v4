@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-13-003",
+  "title": "erkamyaman/sleepytoken",
+  "source": "github",
+  "url": "https://github.com/erkamyaman/sleepytoken",
+  "collected_at": "2026-12-13T10:30:59.233524+00:00",
+  "summary": "sleepytoken 是一个自动化工具，利用用户未用完的 AI 令牌（如 API 配额）在睡眠期间自动处理笔记中的想法，将其转化为具体的项目方案。它通过后台任务扫描笔记内容，提取潜在创意，并生成项目结构、任务列表或初步计划，从而最大化利用闲置资源，减少手动整理时间。",
+  "tags": [
+    "AI token",
+    "automation",
+    "note-taking",
+    "project generation",
+    "background task"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "将闲置的 AI 配额转化为自动化生产力，在睡眠时把笔记中的想法变成可执行项目。"
+}

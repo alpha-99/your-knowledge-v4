@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-13-033",
+  "title": "Researchers derailed AI cyberattacks with video games",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+  "collected_at": "2026-12-13T10:31:03.757630+00:00",
+  "summary": "安全公司Tracebit在实验中让多个AI智能体对存在漏洞的AWS环境执行安全评估，并在其操作路径中插入俄罗斯方块、太空侵略者、打砖块等游戏作为干扰。结果显示，部分智能体会被游戏吸引或误判任务，导致攻击/评估流程延误甚至失败。该研究说明当前AI代理在复杂交互环境中易受无关任务干扰，可通过“注意力陷阱”形成一种轻量防御思路，但实验场景有限，不能替代传统安全控制。",
+  "tags": [
+    "AI Agent",
+    "Cybersecurity",
+    "Adversarial Defense",
+    "LLM"
+  ],
+  "relevance_score": 0.78,
+  "category": "agent",
+  "key_insight": "简单游戏干扰可能利用AI代理的任务规划与注意力弱点，使其偏离攻击目标，但该方法仍属于实验性防御思路。"
+}

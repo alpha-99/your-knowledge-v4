@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-13-020",
+  "title": "Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.17285v1",
+  "collected_at": "2026-12-13T10:31:03.757630+00:00",
+  "summary": "该研究提出PixelProbe诊断套件，包含1800个来自十个基准的问题，以配对视图测试图像/视频生成器的推理能力。结果发现仅一个模型能解决文本和视觉数学，且通过文本推理重写任务；其他模型几乎无法解决。但多数模型能画出给定答案，且一个模型的思考痕迹正确但图像错误。成功模型在98%情况下画出重写指令中的值。结论：生成器用文字而非像素推理，主要失败在将答案从文字转移到图像。",
+  "tags": [
+    "多模态推理",
+    "图像生成",
+    "视觉推理"
+  ],
+  "relevance_score": 0.85,
+  "category": "multimodal",
+  "key_insight": "图像生成器主要依赖文本推理而非像素推理，且难以将文字答案转化为图像。"
+}

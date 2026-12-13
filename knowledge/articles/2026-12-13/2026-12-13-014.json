@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-13-014",
+  "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.17326v1",
+  "collected_at": "2026-12-13T10:31:03.757630+00:00",
+  "summary": "本文提出一个多维框架，用于映射工具（从古代书写到现代LLM和BCI）对人类认知的影响。基于160多篇论文，从时间、注意力、增强、减弱等维度分析，并针对不同年龄组提供概述。同时引入KChart交互工具，帮助追踪和区分不同工具对认知的影响。该框架为未来认知人类学提供基础。",
+  "tags": [
+    "认知科学",
+    "人机交互",
+    "LLM"
+  ],
+  "relevance_score": 0.8,
+  "category": "framework",
+  "key_insight": "提出一个多维框架系统映射工具对人类认知的影响，并引入KChart交互工具进行可视化追踪。"
+}

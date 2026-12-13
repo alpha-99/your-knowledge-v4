@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-13-005",
+  "title": "DominikScholz/walzer",
+  "source": "github",
+  "url": "https://github.com/DominikScholz/walzer",
+  "collected_at": "2026-12-13T10:30:59.233524+00:00",
+  "summary": "walzer 是一个音频编程框架，将 three.js 的易用性引入音频领域。用户可在实时编辑器中用几行 JavaScript 编写歌曲，并通过小型 Rust/WASM 引擎在任何应用中播放。项目采用 AI-first 理念，并基于 MIT 许可证开源。",
+  "tags": [
+    "audio",
+    "javascript",
+    "rust",
+    "wasm",
+    "music",
+    "ai-first"
+  ],
+  "relevance_score": 0.75,
+  "category": "framework",
+  "key_insight": "以 AI-first 和 WASM 为核心，将音频创作抽象为简洁的 JavaScript API，实现跨平台、高性能的实时音乐编程体验。"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-13-016",
+  "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.17322v1",
+  "collected_at": "2026-12-13T10:31:03.757630+00:00",
+  "summary": "本文研究自动化仓库中多机器人协同的布局优化问题，旨在同时优化系统吞吐量和存储容量。传统方法仅优化吞吐量且固定存储容量，但实际中存储容量影响土地成本，且与吞吐量存在权衡（更大容量增加障碍物，降低协调效率）。作者将基于质量多样性（QD）的单目标优化推广至多目标，生成吞吐量与存储容量的Pareto前沿。实验表明，该方法在不同任务分布、协调算法和布局规模下均显著优于普通多目标优化算法。此外，提出混合整数线性规划（MILP）求解器，强制优化布局为双连通图，以提升下游协调算法的机器人移动效率。代码将开源。",
+  "tags": [
+    "多目标优化",
+    "质量多样性",
+    "仓库机器人",
+    "布局优化",
+    "Pareto前沿"
+  ],
+  "relevance_score": 0.75,
+  "category": "optimization",
+  "key_insight": "通过多目标QD算法同时优化吞吐量和存储容量，生成Pareto前沿，并用MILP保证布局双连通性以提升多机器人协调效率。"
+}

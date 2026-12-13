@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-13-001",
+  "title": "PaddlePaddle/PaddleOCR",
+  "source": "github",
+  "url": "https://github.com/PaddlePaddle/PaddleOCR",
+  "collected_at": "2026-12-13T10:30:59.233524+00:00",
+  "summary": "PaddleOCR 是百度开源的光学字符识别（OCR）工具包，支持 100 多种语言，能够将 PDF 或图像文档高效转换为结构化文本数据。其轻量级设计使其易于部署，并可作为连接图像/PDF 与大型语言模型（LLM）的桥梁，为 RAG 等应用提供文本提取能力。",
+  "tags": [
+    "OCR",
+    "文档解析",
+    "LLM集成"
+  ],
+  "relevance_score": 0.9,
+  "category": "tool",
+  "key_insight": "PaddleOCR 是连接非结构化文档与 LLM 的关键工具，为 RAG 系统提供可靠的文本提取基础。"
+}

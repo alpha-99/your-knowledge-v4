@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-13-022",
+  "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+  "source": "OpenAI Blog",
+  "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+  "collected_at": "2026-12-13T10:31:03.757630+00:00",
+  "summary": "Mozilla利用GPT-6 Cyber进行Firefox浏览器安全测试，在约三周内发现146个漏洞。该方案将大语言模型作为自动化安全审计工具，AI负责漏洞探测，工程师团队则对发现结果进行评估和修复审核，确保修复方案安全可靠后才推送给用户。这展示了LLM在软件安全测试领域的实际应用潜力，体现了AI辅助+人工审核的协作模式。",
+  "tags": [
+    "安全测试",
+    "漏洞发现",
+    "LLM应用",
+    "浏览器安全",
+    "AI辅助开发"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "大语言模型可作为高效自动化安全审计工具，但AI发现+人工审核的协作模式是确保修复质量的关键。"
+}

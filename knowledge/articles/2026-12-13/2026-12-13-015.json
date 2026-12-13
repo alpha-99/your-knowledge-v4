@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-13-015",
+  "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.17324v1",
+  "collected_at": "2026-12-13T10:31:03.757630+00:00",
+  "summary": "PhysHow 将书面操作指南转化为仿真环境，使机器人通过物理体验学习程序性知识。它自动编写场景、子目标及交互规则，并通过物理失败-通过检查验证环境，无需人工审查。该方法实现了超90%的物理有效性，构建了包含500个环境的 PhysHow-Studio。前沿智能体策略在该评测集上成功率仅28.9%，而经过 PhysHow-Studio 训练后，两个模型在未见任务上平均成功率从25.0%提升至37.5%，专家演示使 π0.5 策略从0%提升至14.5%。此外，PhysHow 经验还改善了真实机器人执行，无需人工引导。",
+  "tags": [
+    "物理仿真",
+    "程序性知识",
+    "具身智能",
+    "机器人学习",
+    "智能体"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "将书面程序转化为可验证的物理仿真环境，让机器人通过试错获得物理经验，显著提升真实世界任务执行能力。"
+}

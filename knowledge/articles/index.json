@@ -6949,5 +6949,257 @@
     "category": "llm",
     "relevance_score": 0.9,
     "path": "knowledge/articles/2026-12-12/2026-12-12-041.json"
+  },
+  {
+    "id": "2026-12-13-000",
+    "title": "usestrix/strix",
+    "category": "tool",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-13/2026-12-13-000.json"
+  },
+  {
+    "id": "2026-12-13-001",
+    "title": "PaddlePaddle/PaddleOCR",
+    "category": "tool",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-13/2026-12-13-001.json"
+  },
+  {
+    "id": "2026-12-13-002",
+    "title": "datawhalechina/hello-agents",
+    "category": "agent",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-13/2026-12-13-002.json"
+  },
+  {
+    "id": "2026-12-13-003",
+    "title": "erkamyaman/sleepytoken",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-13/2026-12-13-003.json"
+  },
+  {
+    "id": "2026-12-13-004",
+    "title": "aporiafox/AI-Xue",
+    "category": "llm",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-13/2026-12-13-004.json"
+  },
+  {
+    "id": "2026-12-13-005",
+    "title": "DominikScholz/walzer",
+    "category": "framework",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-13/2026-12-13-005.json"
+  },
+  {
+    "id": "2026-12-13-006",
+    "title": "upstash/context7",
+    "category": "tool",
+    "relevance_score": 0.92,
+    "path": "knowledge/articles/2026-12-13/2026-12-13-006.json"
+  },
+  {
+    "id": "2026-12-13-007",
+    "title": "Gathin23/cleanyourtv",
+    "category": "tool",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-13/2026-12-13-007.json"
+  },
+  {
+    "id": "2026-12-13-008",
+    "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-13/2026-12-13-008.json"
+  },
+  {
+    "id": "2026-12-13-009",
+    "title": "A Statement from Cryptography Researchers",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-13/2026-12-13-009.json"
+  },
+  {
+    "id": "2026-12-13-010",
+    "title": "Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-13/2026-12-13-010.json"
+  },
+  {
+    "id": "2026-12-13-011",
+    "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+    "category": "benchmark",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-13/2026-12-13-011.json"
+  },
+  {
+    "id": "2026-12-13-012",
+    "title": "Agentic Video Motion Editing with Point Tracks",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-13/2026-12-13-012.json"
+  },
+  {
+    "id": "2026-12-13-013",
+    "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+    "category": "agent",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-13/2026-12-13-013.json"
+  },
+  {
+    "id": "2026-12-13-014",
+    "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+    "category": "framework",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-13/2026-12-13-014.json"
+  },
+  {
+    "id": "2026-12-13-015",
+    "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-13/2026-12-13-015.json"
+  },
+  {
+    "id": "2026-12-13-016",
+    "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+    "category": "optimization",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-13/2026-12-13-016.json"
+  },
+  {
+    "id": "2026-12-13-017",
+    "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-13/2026-12-13-017.json"
+  },
+  {
+    "id": "2026-12-13-018",
+    "title": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
+    "category": "framework",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-13/2026-12-13-018.json"
+  },
+  {
+    "id": "2026-12-13-019",
+    "title": "Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts",
+    "category": "framework",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-13/2026-12-13-019.json"
+  },
+  {
+    "id": "2026-12-13-020",
+    "title": "Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators",
+    "category": "multimodal",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-13/2026-12-13-020.json"
+  },
+  {
+    "id": "2026-12-13-021",
+    "title": "Introducing GPT‑6.3 Astra",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-13/2026-12-13-021.json"
+  },
+  {
+    "id": "2026-12-13-022",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-13/2026-12-13-022.json"
+  },
+  {
+    "id": "2026-12-13-023",
+    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-13/2026-12-13-023.json"
+  },
+  {
+    "id": "2026-12-13-024",
+    "title": "Understanding the acceleration in AI capabilities - Anthropic",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-13/2026-12-13-024.json"
+  },
+  {
+    "id": "2026-12-13-025",
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-13/2026-12-13-025.json"
+  },
+  {
+    "id": "2026-12-13-026",
+    "title": "The Open Data Behind Nemotron Models",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-13/2026-12-13-026.json"
+  },
+  {
+    "id": "2026-12-13-027",
+    "title": "What It Actually Takes to Build on the Second Frontier of Intelligence",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-13/2026-12-13-027.json"
+  },
+  {
+    "id": "2026-12-13-028",
+    "title": "December 2026 LangChain Newsletter: State of Agent Engineering findings and new releases",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-13/2026-12-13-028.json"
+  },
+  {
+    "id": "2026-12-13-029",
+    "title": "November 2026 LangChain Newsletter: Our $300M Series C and what's next for agents",
+    "category": "agent",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-13/2026-12-13-029.json"
+  },
+  {
+    "id": "2026-12-13-030",
+    "title": "New updates to SynthID Detector",
+    "category": "tool",
+    "relevance_score": 0.78,
+    "path": "knowledge/articles/2026-12-13/2026-12-13-030.json"
+  },
+  {
+    "id": "2026-12-13-031",
+    "title": "Playground is expanding to more countries and languages around the world.",
+    "category": "tool",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-13/2026-12-13-031.json"
+  },
+  {
+    "id": "2026-12-13-032",
+    "title": "Search Live adds new visual responses for your voice conversations.",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-13/2026-12-13-032.json"
+  },
+  {
+    "id": "2026-12-13-033",
+    "title": "Researchers derailed AI cyberattacks with video games",
+    "category": "agent",
+    "relevance_score": 0.78,
+    "path": "knowledge/articles/2026-12-13/2026-12-13-033.json"
+  },
+  {
+    "id": "2026-12-13-034",
+    "title": "OpenAI’s new water and power numbers are missing the big picture",
+    "category": "llm",
+    "relevance_score": 0.82,
+    "path": "knowledge/articles/2026-12-13/2026-12-13-034.json"
+  },
+  {
+    "id": "2026-12-13-035",
+    "title": "AI fan films have none of their low-budget predecessors’ human charm",
+    "category": "tool",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-13/2026-12-13-035.json"
   }
 ]

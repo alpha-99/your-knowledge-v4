@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-13-006",
+  "title": "upstash/context7",
+  "source": "github",
+  "url": "https://github.com/upstash/context7",
+  "collected_at": "2026-12-13T10:30:59.233524+00:00",
+  "summary": "Context7 是一个为 AI 代理提供最新文档的平台，通过将文档从 GitHub 仓库和网站实时同步到 Upstash Redis 缓存，并利用向量搜索实现语义检索，使 LLM 能够获取准确、最新的技术文档。它支持多种框架集成，如 Vercel AI SDK、LangChain 和 LlamaIndex，并提供 MCP 服务器，方便 AI 代理直接调用。",
+  "tags": [
+    "documentation",
+    "RAG",
+    "MCP",
+    "AI agent",
+    "vector search"
+  ],
+  "relevance_score": 0.92,
+  "category": "tool",
+  "key_insight": "Context7 通过实时同步和向量检索，解决了 AI 代理使用过时或错误文档的问题，是提升 LLM 代码生成准确性的关键基础设施。"
+}

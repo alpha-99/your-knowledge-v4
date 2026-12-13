@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-13-004",
+  "title": "aporiafox/AI-Xue",
+  "source": "github",
+  "url": "https://github.com/aporiafox/AI-Xue",
+  "collected_at": "2026-12-13T10:30:59.233524+00:00",
+  "summary": "AI-Xue 是一套面向高中生的开源 AI 与 LLM 数学教材，采用 Typst 排版并配有交互式实验室。目前包含英文第二卷（71页，20个边界）和中文第一、二卷（共178页），内容覆盖 AI 与 LLM 所需的数学基础。文本采用 CC BY-NC-SA 4.0 许可，Typst 主题与脚本以 MIT 许可开源，便于自由阅读、改编和教学使用。",
+  "tags": [
+    "AI教育",
+    "LLM数学",
+    "Typst",
+    "开源教材",
+    "交互式实验室"
+  ],
+  "relevance_score": 0.75,
+  "category": "llm",
+  "key_insight": "以开源教材形式系统梳理 AI 与 LLM 的数学基础，并通过交互式实验室降低高中生的学习门槛。"
+}
