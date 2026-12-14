@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-14-005",
+  "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.19037v1",
+  "collected_at": "2026-12-14T11:15:46.204693+00:00",
+  "summary": "SCHetch提出面向PCB原理图重建的VLM评测基准，包含2171个真实硬件设计样本。任务要求模型识别电路符号、网络标签和连线，推理元件关系，并生成可生成KiCad原理图的Python代码。论文从符号检索、电气规则、布局重叠和网表准确性评估13个VLM。结果显示最强模型GPT-6-Astra在检索模式下的网表Jaccard仅为51.9%，错误分布于识别、关系推理和代码生成多个阶段，说明复杂工程设计任务对VLM能力组合要求很高。",
+  "tags": [
+    "VLM",
+    "PCB原理图重建",
+    "评测基准",
+    "工程代码生成",
+    "KiCad"
+  ],
+  "relevance_score": 0.85,
+  "category": "benchmark",
+  "key_insight": "当前VLM在PCB原理图重建中仍难以忠实复现电路连接，瓶颈贯穿视觉识别、关系推理和结构化代码生成全流程。"
+}

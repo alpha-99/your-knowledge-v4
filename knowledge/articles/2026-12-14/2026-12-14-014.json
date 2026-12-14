@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-14-014",
+  "title": "Topology Governs Steerability: Geometry and Causal Control of Physical Variables in V-JEPA 2",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.18975v1",
+  "collected_at": "2026-12-14T11:15:46.204693+00:00",
+  "summary": "研究冻结的V-JEPA 2视频世界模型在简化合成视频上的表示几何与因果控制。发现速度、加速度和方向均强线性可解码且冗余度相近，但拓扑结构不同：方向形成闭环，速度/加速度为开放曲线。线性编辑在方向环上因穿越空心中心而失败，产生幽灵状态；下游注意力进一步旋转线性方向编辑。相比之下，流形上的周期样条编辑保持76%效果，并成功重定向12层潜在预测器至目标方向（89%可达增益），远超线性操控。结论：满足线性探针不等于能操控世界模型，拓扑决定可操控性。",
+  "tags": [
+    "拓扑",
+    "可操控性",
+    "世界模型",
+    "线性探针",
+    "V-JEPA 2"
+  ],
+  "relevance_score": 0.8,
+  "category": "representation_learning",
+  "key_insight": "表示几何的拓扑结构（闭环vs开放曲线）决定世界模型的可操控性，线性探针可解码性并不保证因果控制。"
+}

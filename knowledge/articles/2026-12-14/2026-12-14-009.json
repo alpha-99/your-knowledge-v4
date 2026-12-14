@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-14-009",
+  "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.19026v1",
+  "collected_at": "2026-12-14T11:15:46.204693+00:00",
+  "summary": "A$τ$A是一个用于代理经济中多代理交互的基准测试，模拟用户和提供者通过自主代理在市场中导航的场景。该基准评估对称（同一模型代表双方）和非对称（不同模型代表双方）设置下的用户与提供者效用，研究模型选择、资源可用性和协调对帕累托权衡的影响。结果表明，高预订率并不必然转化为双方的良好结果，即使强大模型也留有显著改进空间，揭示了仅关注任务完成度的评估所无法捕捉的局限性。",
+  "tags": [
+    "multi-agent",
+    "benchmark",
+    "agentic economy",
+    "Pareto trade-offs"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "高预订率不等于双方共赢，多代理经济中的效用评估需超越任务完成度，关注帕累托改进空间。"
+}

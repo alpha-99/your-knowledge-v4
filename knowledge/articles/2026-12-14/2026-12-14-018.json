@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-14-018",
+  "title": "Understanding the acceleration in AI capabilities - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51QTRxWnJTTHRGM29tMWU3Q3BGX1p6S0JUNzVfSmRZa19WcTJqMjZ2U2Y0UnkybkExQk5CbVRNTHdUQWx0RC1qYlp0TFk5MU16b1lRUTdzT3pJeTlIeDQtekd6RWN6X09iaU1adUtLNHU0STFR?oc=5",
+  "collected_at": "2026-12-14T11:15:46.204693+00:00",
+  "summary": "本文探讨了人工智能能力加速发展的原因，分析了模型规模、训练数据、算法创新和计算资源等因素如何共同推动 AI 性能的快速提升。文章指出，随着训练效率的提高和新型架构的出现，AI 系统正以超出预期的速度进步，并对未来技术发展产生深远影响。",
+  "tags": [
+    "AI加速",
+    "模型缩放",
+    "训练效率"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "AI 能力的加速源于多维度因素的协同作用，而非单一技术突破。"
+}

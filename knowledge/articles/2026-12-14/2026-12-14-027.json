@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-14-027",
+  "title": "Search Live adds new visual responses for your voice conversations.",
+  "source": "Google AI Blog",
+  "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+  "collected_at": "2026-12-14T11:15:46.204693+00:00",
+  "summary": "Google Search Live 引入视觉响应能力，为语音对话提供实时、多模态的交互体验。该功能基于 Gemini 4 Live 模型，将语音输入与视觉输出结合，使用户在对话中不仅能听到回答，还能看到相关的图像、图表或界面元素，增强信息理解和任务完成效率。这一更新标志着搜索从纯文本/语音向多模态融合的演进，尤其适用于需要视觉辅助的查询场景，如产品比较、地图导航或实时数据展示。",
+  "tags": [
+    "多模态",
+    "语音交互",
+    "Gemini 4 Live"
+  ],
+  "relevance_score": 0.85,
+  "category": "multimodal",
+  "key_insight": "将视觉响应融入语音对话，是搜索交互从单模态向多模态融合的关键一步，显著提升信息传递效率。"
+}

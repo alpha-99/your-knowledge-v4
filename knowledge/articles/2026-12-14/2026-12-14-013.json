@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-14-013",
+  "title": "SSTC: Towards a Fundamental Understanding of Sample-Specific and Sample-Agnostic Triggers in Backdoor Attacks",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.19015v1",
+  "collected_at": "2026-12-14T11:15:46.204693+00:00",
+  "summary": "本文针对后门攻击评估中忽视触发器样本特异性的问题，提出SSTC评估框架。通过建立毒样本生成过程的通用表示，理论证明样本特异性仅由非线性成分产生，并设计双模型框架量化样本特异性，支持跨攻击的序数比较，且能排除线性变换复杂度、触发器外观、扰动强度等混淆因素，实现通用且准确的评估。",
+  "tags": [
+    "后门攻击",
+    "样本特异性",
+    "评估框架"
+  ],
+  "relevance_score": 0.8,
+  "category": "framework",
+  "key_insight": "样本特异性仅由毒样本生成过程中的非线性成分决定，SSTC框架可量化并公平比较不同后门攻击。"
+}

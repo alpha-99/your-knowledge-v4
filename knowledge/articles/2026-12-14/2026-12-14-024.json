@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-14-024",
+  "title": "November 2026 LangChain Newsletter: Our $300M Series C and what's next for agents",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/november-2026-langchain-newsletter",
+  "collected_at": "2026-12-14T11:15:46.204693+00:00",
+  "summary": "LangChain宣布完成3亿美元C轮融资，由CapitalG领投，凸显市场对AI智能体基础设施的强劲信心。本月通讯聚焦智能体未来，Harrison将直播讨论，并推出LangChain Academy新课程'Managed Agents'，旨在帮助企业部署和管理生产级智能体。这标志着LangChain从开源框架向企业级智能体平台的战略升级，也反映了智能体技术正从实验走向规模化落地。",
+  "tags": [
+    "融资",
+    "智能体",
+    "LangChain"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "3亿美元融资表明智能体平台正成为AI商业化核心，LangChain加速向企业级托管服务转型。"
+}

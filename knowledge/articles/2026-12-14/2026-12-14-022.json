@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-14-022",
+  "title": "What It Actually Takes to Build on the Second Frontier of Intelligence",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/second-frontier-of-intelligence",
+  "collected_at": "2026-12-14T11:15:46.204693+00:00",
+  "summary": "本文介绍了在构建第二代智能（Second Frontier of Intelligence）时，如何利用LangSmith对AI代理进行可观测性分析，通过识别低效的模型调用和冗余步骤，在保持输出质量不变的前提下，将代理的运行成本降低了42%。文章展示了LangSmith作为调试和监控工具，在优化代理性能、减少token消耗方面的实际价值，强调了可观测性在AI工程中的关键作用。",
+  "tags": [
+    "LangSmith",
+    "成本优化",
+    "AI代理"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "通过可观测性工具定位并消除低效调用，是降低代理成本而不牺牲质量的关键。"
+}

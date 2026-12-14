@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-14-008",
+  "title": "EigenMark : Robust and Undetectable Image Watermarking",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.19030v1",
+  "collected_at": "2026-12-14T11:15:46.204693+00:00",
+  "summary": "EigenMark 面向扩散模型图像水印，结合密码学、信号处理与高维统计，通过傅里叶基估计恢复误差协方差，学习编辑与扩散反演后仍稳定的低方差子空间，并在其中嵌入伪随机码。该方案保持生成分布与计算不可检测性，在16种编辑下显著提升鲁棒性，MS-COCO检测率从66.6%升至95.0%。",
+  "tags": [
+    "图像水印",
+    "扩散模型",
+    "鲁棒性",
+    "高维统计",
+    "安全隐私"
+  ],
+  "relevance_score": 0.85,
+  "category": "watermarking",
+  "key_insight": "水印应嵌入扩散反演后恢复误差方差最小的稳定子空间，从而在编辑扰动下获得近乎完美检测。"
+}

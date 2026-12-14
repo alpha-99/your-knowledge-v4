@@ -7201,5 +7201,215 @@
     "category": "tool",
     "relevance_score": 0.7,
     "path": "knowledge/articles/2026-12-13/2026-12-13-035.json"
+  },
+  {
+    "id": "2026-12-14-000",
+    "title": "morluto/rea",
+    "category": "tool",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-14/2026-12-14-000.json"
+  },
+  {
+    "id": "2026-12-14-001",
+    "title": "sherwinvishesh/Intelligent-Model-Router",
+    "category": "tool",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-14/2026-12-14-001.json"
+  },
+  {
+    "id": "2026-12-14-002",
+    "title": "Yeachan-Heo/oh-my-claudecode",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-14/2026-12-14-002.json"
+  },
+  {
+    "id": "2026-12-14-003",
+    "title": "A Language For Nobody",
+    "category": "llm",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-14/2026-12-14-003.json"
+  },
+  {
+    "id": "2026-12-14-004",
+    "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-14/2026-12-14-004.json"
+  },
+  {
+    "id": "2026-12-14-005",
+    "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+    "category": "benchmark",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-14/2026-12-14-005.json"
+  },
+  {
+    "id": "2026-12-14-006",
+    "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+    "category": "agent",
+    "relevance_score": 0.92,
+    "path": "knowledge/articles/2026-12-14/2026-12-14-006.json"
+  },
+  {
+    "id": "2026-12-14-007",
+    "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-14/2026-12-14-007.json"
+  },
+  {
+    "id": "2026-12-14-008",
+    "title": "EigenMark : Robust and Undetectable Image Watermarking",
+    "category": "watermarking",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-14/2026-12-14-008.json"
+  },
+  {
+    "id": "2026-12-14-009",
+    "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-14/2026-12-14-009.json"
+  },
+  {
+    "id": "2026-12-14-010",
+    "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-14/2026-12-14-010.json"
+  },
+  {
+    "id": "2026-12-14-011",
+    "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+    "category": "rag",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-14/2026-12-14-011.json"
+  },
+  {
+    "id": "2026-12-14-012",
+    "title": "Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-14/2026-12-14-012.json"
+  },
+  {
+    "id": "2026-12-14-013",
+    "title": "SSTC: Towards a Fundamental Understanding of Sample-Specific and Sample-Agnostic Triggers in Backdoor Attacks",
+    "category": "framework",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-14/2026-12-14-013.json"
+  },
+  {
+    "id": "2026-12-14-014",
+    "title": "Topology Governs Steerability: Geometry and Causal Control of Physical Variables in V-JEPA 2",
+    "category": "representation_learning",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-14/2026-12-14-014.json"
+  },
+  {
+    "id": "2026-12-14-015",
+    "title": "Introducing GPT‑6.3 Astra",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-14/2026-12-14-015.json"
+  },
+  {
+    "id": "2026-12-14-016",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-14/2026-12-14-016.json"
+  },
+  {
+    "id": "2026-12-14-017",
+    "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-14/2026-12-14-017.json"
+  },
+  {
+    "id": "2026-12-14-018",
+    "title": "Understanding the acceleration in AI capabilities - Anthropic",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-14/2026-12-14-018.json"
+  },
+  {
+    "id": "2026-12-14-019",
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-14/2026-12-14-019.json"
+  },
+  {
+    "id": "2026-12-14-020",
+    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "category": "tool",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-14/2026-12-14-020.json"
+  },
+  {
+    "id": "2026-12-14-021",
+    "title": "The Open Data Behind Nemotron Models",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-14/2026-12-14-021.json"
+  },
+  {
+    "id": "2026-12-14-022",
+    "title": "What It Actually Takes to Build on the Second Frontier of Intelligence",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-14/2026-12-14-022.json"
+  },
+  {
+    "id": "2026-12-14-023",
+    "title": "December 2026 LangChain Newsletter: State of Agent Engineering findings and new releases",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-14/2026-12-14-023.json"
+  },
+  {
+    "id": "2026-12-14-024",
+    "title": "November 2026 LangChain Newsletter: Our $300M Series C and what's next for agents",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-14/2026-12-14-024.json"
+  },
+  {
+    "id": "2026-12-14-025",
+    "title": "New updates to SynthID Detector",
+    "category": "tool",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-14/2026-12-14-025.json"
+  },
+  {
+    "id": "2026-12-14-026",
+    "title": "Playground is expanding to more countries and languages around the world.",
+    "category": "tool",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-14/2026-12-14-026.json"
+  },
+  {
+    "id": "2026-12-14-027",
+    "title": "Search Live adds new visual responses for your voice conversations.",
+    "category": "multimodal",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-14/2026-12-14-027.json"
+  },
+  {
+    "id": "2026-12-14-028",
+    "title": "Researchers derailed AI cyberattacks with video games",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-14/2026-12-14-028.json"
+  },
+  {
+    "id": "2026-12-14-029",
+    "title": "AI fan films have none of their low-budget predecessors’ human charm",
+    "category": "tool",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-14/2026-12-14-029.json"
   }
 ]

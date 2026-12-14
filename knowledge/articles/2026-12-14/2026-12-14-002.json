@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-14-002",
+  "title": "Yeachan-Heo/oh-my-claudecode",
+  "source": "github",
+  "url": "https://github.com/Yeachan-Heo/oh-my-claudecode",
+  "collected_at": "2026-12-14T11:15:41.855193+00:00",
+  "summary": "oh-my-claudecode 是一个面向 Claude Code 的团队优先多智能体编排工具。它允许用户将多个 Claude Code 实例组织成协作团队，通过定义角色、任务分配和通信机制，实现复杂编程任务的并行处理与协同工作。该项目旨在解决单一智能体在大型项目或复杂任务中的局限性，通过多智能体协作提升开发效率和代码质量。核心特性包括团队配置、任务路由、上下文共享和结果聚合，适用于需要多角度审查、模块化开发或并行实验的场景。",
+  "tags": [
+    "multi-agent",
+    "orchestration",
+    "claude-code",
+    "teams",
+    "collaboration"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "通过团队优先的编排方式，将多个 Claude Code 智能体组织为协作单元，以并行和分工提升复杂开发任务的效率。"
+}

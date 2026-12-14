@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-14-007",
+  "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.19031v1",
+  "collected_at": "2026-12-14T11:15:46.204693+00:00",
+  "summary": "本文研究多智能体系统中社会规范的内化问题。规范通过制裁促进遵守，但遵守不等于内化。文章比较了集中个体制裁、集中群体制裁、分散同伴制裁及其混合形式，发现混合执法在中央监控有限时能改善合规，但一旦制裁撤销，任何制度都无法维持合规。为缩小这一内化差距，作者提出自我制裁批评者，该批评者学习与行为相关的制裁成本，并在外部执法撤销后内部应用预测成本。实验表明，在个体、同伴和混合制裁下，批评者成功内化了规范。",
+  "tags": [
+    "multi-agent systems",
+    "social norms",
+    "reinforcement learning"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "通过自我制裁批评者，智能体可以在外部制裁撤销后继续遵守规范，实现规范内化。"
+}

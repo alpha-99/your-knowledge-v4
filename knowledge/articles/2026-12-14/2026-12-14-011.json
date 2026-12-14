@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-14-011",
+  "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.19018v1",
+  "collected_at": "2026-12-14T11:15:46.204693+00:00",
+  "summary": "HarnessKG将LLM外部记忆组织为知识超图，通过进化式候选生成、模型自评与验证集筛选，仅保留经验证提升性能的修改。该方法把记忆结构与内容本身作为可搜索优化对象，在医疗、化学、法律基准上提升冻结模型准确率，并在检索与harness优化方法中表现领先。优化后的超图可迁移给另一冻结模型，说明任务知识可被检查与复用。",
+  "tags": [
+    "知识超图",
+    "上下文工程",
+    "进化优化",
+    "外部记忆",
+    "可迁移知识"
+  ],
+  "relevance_score": 0.85,
+  "category": "rag",
+  "key_insight": "把外部记忆结构本身纳入进化搜索，可让任务知识显式化并跨模型复用。"
+}

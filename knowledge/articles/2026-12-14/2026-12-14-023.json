@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-14-023",
+  "title": "December 2026 LangChain Newsletter: State of Agent Engineering findings and new releases",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/december-2026-langchain-newsletter",
+  "collected_at": "2026-12-14T11:15:46.204693+00:00",
+  "summary": "LangChain 2026年12月通讯发布2027年《代理工程现状》报告核心发现，基于1100多位代理工程师和高管的调研。报告揭示了代理工程的关键趋势，包括代理的可靠性、可观测性和评估方法。同时介绍了LangSmith Managed Agents和Engine Goals等新功能，旨在提升代理开发效率和可控性。",
+  "tags": [
+    "agent",
+    "LangChain",
+    "LangSmith",
+    "工程实践",
+    "调研报告"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "代理工程正从实验走向生产，可靠性和可观测性成为核心挑战，LangSmith Managed Agents提供端到端管理方案。"
+}

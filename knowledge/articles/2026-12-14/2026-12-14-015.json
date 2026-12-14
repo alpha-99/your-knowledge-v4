@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-14-015",
+  "title": "Introducing GPT‑6.3 Astra",
+  "source": "OpenAI Blog",
+  "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+  "collected_at": "2026-12-14T11:15:46.204693+00:00",
+  "summary": "OpenAI 发布 GPT‑6.3 Astra，定位为面向高难度任务的新旗舰大模型。该项目强调在复杂推理、专业分析和深度任务处理方面提升能力，适合企业级与高要求场景。当前信息未披露具体架构、训练数据、上下文长度、评测结果或部署方式。",
+  "tags": [
+    "LLM",
+    "OpenAI",
+    "旗舰模型",
+    "复杂推理"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "GPT‑6.3 Astra 的核心定位是面向最难任务的高性能旗舰模型，重点提升复杂推理与专业场景能力。"
+}

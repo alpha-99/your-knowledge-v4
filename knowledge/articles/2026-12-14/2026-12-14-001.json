@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-14-001",
+  "title": "sherwinvishesh/Intelligent-Model-Router",
+  "source": "github",
+  "url": "https://github.com/sherwinvishesh/Intelligent-Model-Router",
+  "collected_at": "2026-12-14T11:15:41.855193+00:00",
+  "summary": "该项目是一个免费开源的智能模型路由器，旨在降低LLM推理成本。它在本地对每个提示进行复杂度评分，然后自动将请求路由到能够处理该提示的最便宜模型，从而避免为简单任务支付顶级模型价格。通过智能分配，可节省高达76%的成本。支持多种模型，易于集成，适合需要优化API支出的应用场景。",
+  "tags": [
+    "模型路由",
+    "成本优化",
+    "LLM"
+  ],
+  "relevance_score": 0.85,
+  "category": "tool",
+  "key_insight": "通过本地提示复杂度评分动态选择最便宜且胜任的模型，实现成本效益最大化。"
+}

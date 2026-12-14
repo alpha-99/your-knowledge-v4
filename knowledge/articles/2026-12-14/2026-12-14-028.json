@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-14-028",
+  "title": "Researchers derailed AI cyberattacks with video games",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+  "collected_at": "2026-12-14T11:15:46.204693+00:00",
+  "summary": "安全公司Tracebit通过实验证明，视频游戏可有效干扰执行网络攻击的AI代理。研究人员让多个AI代理对易受攻击的AWS环境进行安全评估，并在路径上设置俄罗斯方块、太空侵略者、突破等游戏作为障碍。结果显示，这些游戏能分散代理的注意力，显著降低其攻击成功率。该研究提出了一种新颖的防御思路：利用AI对无关任务的响应特性，通过游戏化干扰来阻断恶意自动化攻击。",
+  "tags": [
+    "AI安全",
+    "对抗性防御",
+    "游戏化干扰"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "通过引入无关任务（如游戏）可有效分散AI代理的注意力，从而干扰其网络攻击行为。"
+}

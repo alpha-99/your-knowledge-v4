@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-14-019",
+  "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/training-swarms-part-2",
+  "collected_at": "2026-12-14T11:15:46.204693+00:00",
+  "summary": "该博客探讨了多智能体系统（swarm）与单智能体（solo）在训练中的对比，并引入消息板（messageboards）和人工制品库（artifactory）作为通信与共享机制。通过实验分析，作者研究了何时让智能体群体相互交流能带来性能提升，以及如何设计通信结构以优化协作。文章提供了关于多智能体训练策略的实证见解，为构建更高效的AI协作系统提供了指导。",
+  "tags": [
+    "multi-agent",
+    "swarm",
+    "training",
+    "communication",
+    "collaboration"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "多智能体系统的通信机制（如消息板）在特定任务中能显著提升性能，但并非所有场景都适合群体交流，需根据任务特性选择协作策略。"
+}

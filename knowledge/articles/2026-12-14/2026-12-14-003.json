@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-14-003",
+  "title": "A Language For Nobody",
+  "source": "Lobsters AI/ML",
+  "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+  "collected_at": "2026-12-14T11:15:46.204693+00:00",
+  "summary": "Armin Ronacher（Flask作者）发表的一篇关于编程语言设计的思考文章。文章标题'A Language For Nobody'暗示了在AI时代，编程语言的受众正在从人类开发者转向AI代理。文章探讨了当代码主要由LLM生成时，编程语言的设计目标、语法复杂度和人机交互方式需要如何重新思考，提出了一种面向AI而非人类的新语言范式构想。",
+  "tags": [
+    "编程语言设计",
+    "AI代理",
+    "LLM代码生成",
+    "人机交互"
+  ],
+  "relevance_score": 0.75,
+  "category": "llm",
+  "key_insight": "当AI成为代码的主要消费者和生产者时，编程语言的设计目标应从'人类可读性'转向'机器可理解性'，催生一种既非纯人类也非纯机器使用的新型语言范式。"
+}

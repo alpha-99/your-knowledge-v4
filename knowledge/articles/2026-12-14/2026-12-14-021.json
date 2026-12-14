@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-14-021",
+  "title": "The Open Data Behind Nemotron Models",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+  "collected_at": "2026-12-14T11:15:46.204693+00:00",
+  "summary": "NVIDIA 在 Hugging Face 博客上公开了 Nemotron 模型背后的开放数据集，涵盖合成数据生成、对齐与蒸馏流程。文章详细介绍了如何利用高质量合成数据训练强大模型，并公开数据配方与工具，以促进开源社区复现与创新。该举措旨在降低数据壁垒，推动透明、可复现的大模型研究。",
+  "tags": [
+    "Nemotron",
+    "开放数据",
+    "合成数据",
+    "模型训练",
+    "NVIDIA"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "开放高质量合成数据与训练配方是提升开源模型能力并促进社区复现的关键。"
+}

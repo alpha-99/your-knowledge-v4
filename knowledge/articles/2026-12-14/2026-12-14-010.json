@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-14-010",
+  "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.19022v1",
+  "collected_at": "2026-12-14T11:15:46.204693+00:00",
+  "summary": "PolyCoSci是一个循环智能体框架，利用大语言模型（LLM）代理模拟领域专家，结合图神经网络（GNN）和分子动力学（MD）模拟，高效搜索高导热聚合物。每轮代理从先前结果出发，定义候选聚合物家族，用GNN排序并选择一批聚合物，根据MD结果（高于/接近/低于目标）修订搜索。在两次独立实验中，代理分别用27和30次MD评估清除了0.45-0.60 W/(m·K)的四个目标，而随机选择和固定GNN排名均未达到。该框架展示了LLM代理在材料科学中主动探索和决策的能力。",
+  "tags": [
+    "LLM agent",
+    "polymer discovery",
+    "molecular dynamics",
+    "graph neural network",
+    "materials science"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "LLM代理通过循环迭代和基于MD结果的反馈，能像专家一样高效探索化学空间，显著优于随机采样和固定模型排名。"
+}
