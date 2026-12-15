@@ -14,6 +14,13 @@
 #   category / enabled   同 rss_sources.yaml
 #   limit                两层配置下层：源级优先，未配置回退全局 per_source_limit
 #
+# 顶层字段（sources 的兄弟层级）:
+#   min_stars            全局 star 下限，低于它的仓库不采，默认 1000。
+#                        展开查询时会把每条查询的 stars 下界抬到这个值
+#                        （查询自己写了更高的下界则保留），抓回结果后还会
+#                        按 stargazers_count 再校验一遍。
+#                        环境变量 GITHUB_MIN_STARS 优先于这里的配置。
+#
 # 窗口天数写成相对天数而非日期，避免配置过段时间就失效。
 #
 # ── star 增速的前提 ──────────────────────────────────────
@@ -26,10 +33,13 @@
 # 7 条查询的 limit 之和 = 17，去重后每天实际入库约 10-17 条。
 # 想控制 LLM 分析成本，直接调小各条 limit 即可。
 
+# 全局 star 下限：低于 1000 星的仓库一律不采
+min_stars: 1000
+
 sources:
   # ── 保留原有查询逻辑：累计热榜（按总星数，等价于改造前的固定查询）──
   - name: "经典热榜"
-    query: "ai agent llm stars:>100"
+    query: "ai agent llm stars:>1000"
     pushed_window_days: 7
     sort: "stars"
     category: "AI大模型"
@@ -38,28 +48,28 @@ sources:
 
   # ── topic 分层：按仓库打标的主题精确检索 ──
   - name: "大模型框架"
-    query: "topic:llm stars:>500"
+    query: "topic:llm stars:>1000"
     sort: "stars"
     category: "AI大模型"
     enabled: true
     limit: 3
 
   - name: "多智能体"
-    query: "topic:agents stars:>200"
+    query: "topic:agents stars:>1000"
     sort: "stars"
     category: "AI大模型"
     enabled: true
     limit: 2
 
   - name: "RAG 生态"
-    query: "topic:rag stars:>200"
+    query: "topic:rag stars:>1000"
     sort: "stars"
     category: "框架"
     enabled: true
     limit: 2
 
   - name: "MCP 生态"
-    query: "topic:mcp stars:>200"
+    query: "topic:mcp stars:>1000"
     sort: "stars"
     category: "框架"
     enabled: true
@@ -69,7 +79,7 @@ sources:
   # created_window_days 圈定"新仓库"，stars 上限把几十万星的巨型仓库排除在外，
   # velocity 再按近 7 天新增 star 数重排——这三层叠起来才是"新晋爆款"。
   - name: "新晋爆款"
-    query: "topic:ai stars:>500 stars:<8000"
+    query: "topic:ai stars:>1000 stars:<8000"
     created_window_days: 45
     velocity: true
     velocity_window_days: 7
@@ -80,7 +90,7 @@ sources:
 
   # ── 长尾：避开大厂旗舰，专挑小众社区项目 ──
   - name: "小众社区"
-    query: "topic:vibe-coding stars:>100"
+    query: "topic:vibe-coding stars:>1000"
     sort: "stars"
     category: "开源社区"
     enabled: true

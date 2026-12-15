@@ -3,6 +3,8 @@ GitHub 多查询采集模块测试（全部离线，不触发网络请求）
 
 覆盖:
   - build_query 的时间窗口展开
+  - build_query 的 star 下限注入（只抬高、不压低）
+  - min_stars 的 yaml/环境变量取值
   - resolve_query_limit 的两层配置
   - load_github_queries 的配置解析与容错
   - load_collected_repos / is_collected 的跨天去重（含 TTL）
@@ -25,6 +27,7 @@ from workflows.github_collector import (
     is_collected,
     load_collected_repos,
     load_github_queries,
+    min_stars,
     oversample_count,
     rank_by_velocity,
     resolve_query_limit,
@@ -36,6 +39,14 @@ def _no_star_sleep(monkeypatch):
     """增速重排会逐个 sleep 做礼貌退避，测试里关掉"""
     import workflows.github_collector as gc
     monkeypatch.setattr(gc, "_STAR_INTERVAL", 0)
+
+
+@pytest.fixture(autouse=True)
+def _reset_min_stars(monkeypatch):
+    """load_github_queries 会改写模块级的 star 下限，测试之间互不污染"""
+    import workflows.github_collector as gc
+    monkeypatch.delenv("GITHUB_MIN_STARS", raising=False)
+    monkeypatch.setattr(gc, "_config_min_stars", gc._DEFAULT_MIN_STARS)
 
 
 # ============================================================
@@ -70,6 +81,41 @@ class TestBuildQuery:
 
     def test_empty_query(self):
         assert build_query({}, datetime(2026, 12, 11, tzinfo=timezone.utc)) == ""
+
+
+class TestBuildQueryMinStars:
+    """全局 star 下限只抬高查询的下界，从不压低查询自己写的更高下界"""
+
+    def test_appends_clause_when_absent(self):
+        assert build_query({"query": "topic:ai"}, min_stars=1000) == "topic:ai stars:>1000"
+
+    def test_raises_a_low_bound(self):
+        assert build_query({"query": "topic:llm stars:>500"}, min_stars=1000) \
+            == "topic:llm stars:>1000"
+
+    def test_keeps_a_higher_bound(self):
+        assert build_query({"query": "topic:rag stars:>2000"}, min_stars=1000) \
+            == "topic:rag stars:>2000"
+
+    def test_equal_bound_is_a_noop(self):
+        assert build_query({"query": "topic:rag stars:>1000"}, min_stars=1000) \
+            == "topic:rag stars:>1000"
+
+    def test_supports_gte_syntax(self):
+        assert build_query({"query": "topic:ai stars:>=500"}, min_stars=1000) \
+            == "topic:ai stars:>1000"
+
+    def test_preserves_upper_bound_and_windows(self):
+        now = datetime(2026, 12, 11, tzinfo=timezone.utc)
+        q = build_query(
+            {"query": "topic:ai stars:>500 stars:<8000", "created_window_days": 45},
+            now, min_stars=1000,
+        )
+        assert q == "topic:ai stars:>1000 stars:<8000 created:>2026-10-27"
+
+    def test_zero_floor_disables_injection(self):
+        assert build_query({"query": "topic:ai stars:>100"}, min_stars=0) \
+            == "topic:ai stars:>100"
 
 
 # ============================================================
@@ -263,6 +309,50 @@ class TestEnvCoercion:
         assert oversample_count() == 6
 
 
+class TestMinStars:
+    """star 下限：yaml 顶层 min_stars 打底，GITHUB_MIN_STARS 覆盖它"""
+
+    def test_default_is_one_thousand(self):
+        assert min_stars() == 1000
+
+    def test_env_overrides_config(self, monkeypatch):
+        monkeypatch.setenv("GITHUB_MIN_STARS", "5000")
+        assert min_stars() == 5000
+
+    def test_env_negative_clamps_to_zero(self, monkeypatch):
+        monkeypatch.setenv("GITHUB_MIN_STARS", "-5")
+        assert min_stars() == 0
+
+    def test_env_illegal_falls_back_to_config(self, monkeypatch, capsys):
+        import workflows.github_collector as gc
+        monkeypatch.setattr(gc, "_config_min_stars", 1234)
+        monkeypatch.setenv("GITHUB_MIN_STARS", "many")
+        assert min_stars() == 1234
+        assert "非法" in capsys.readouterr().out
+
+    def test_yaml_min_stars_is_read(self, tmp_path):
+        p = _write_config(tmp_path, """
+min_stars: 5000
+sources:
+  - name: A
+    query: "topic:ai"
+    enabled: true
+""")
+        load_github_queries(p)
+        assert min_stars() == 5000
+
+    def test_invalid_yaml_min_stars_uses_default(self, tmp_path):
+        p = _write_config(tmp_path, """
+min_stars: -5
+sources:
+  - name: A
+    query: "topic:ai"
+    enabled: true
+""")
+        load_github_queries(p)
+        assert min_stars() == 1000
+
+
 # ============================================================
 # star 增速排序
 # ============================================================
@@ -336,7 +426,8 @@ sources:
         monkeypatch.setattr(gc, "INDEX_PATH", tmp_path / "index.json")
 
         # 两条查询返回完全相同的候选 —— 若不跨查询去重就会重复采集
-        shared = [_repo("overlap/a", 100), _repo("overlap/b", 90), _repo("overlap/c", 80)]
+        # 星数都在 star 下限（1000）之上，否则会被下限过滤掉
+        shared = [_repo("overlap/a", 3000), _repo("overlap/b", 2000), _repo("overlap/c", 1500)]
         monkeypatch.setattr(gc, "search_repositories", lambda q, sort, per_page: (shared, 0))
         monkeypatch.setattr(gc, "oversample_count", lambda: 0)
 
@@ -364,12 +455,38 @@ sources:
         monkeypatch.setattr(gc, "INDEX_PATH", idx)
         monkeypatch.setattr(
             gc, "search_repositories",
-            lambda q, sort, per_page: ([_repo("overlap/a", 1), _repo("overlap/b", 2)], 0),
+            lambda q, sort, per_page: ([_repo("overlap/a", 5000), _repo("overlap/b", 3000)], 0),
         )
         monkeypatch.setattr(gc, "oversample_count", lambda: 0)
 
         sources, _ = gc.collect_github_sources(per_source_limit=10)
         assert [s["title"] for s in sources] == ["overlap/b"]
+
+    def test_repos_below_star_floor_are_dropped(self, tmp_path, monkeypatch):
+        """查询里漏写 stars: 时，抓回结果的 star 下限校验仍要生效"""
+        import workflows.github_collector as gc
+
+        cfg = tmp_path / "github_sources.yaml"
+        cfg.write_text("""
+sources:
+  - name: A
+    query: "topic:llm"
+    enabled: true
+    limit: 3
+""", encoding="utf-8")
+        monkeypatch.setattr(gc, "DEFAULT_CONFIG_PATH", cfg)
+        monkeypatch.setattr(gc, "INDEX_PATH", tmp_path / "index.json")
+        monkeypatch.setattr(
+            gc, "search_repositories",
+            lambda q, sort, per_page: ([
+                _repo("big/a", 5000), _repo("tiny/b", 999), _repo("tiny/c", 100),
+            ], 0),
+        )
+        monkeypatch.setattr(gc, "oversample_count", lambda: 0)
+
+        sources, err = gc.collect_github_sources(per_source_limit=10)
+        assert err == 0
+        assert [s["title"] for s in sources] == ["big/a"]
 
 
 class TestTokenPrecedence:

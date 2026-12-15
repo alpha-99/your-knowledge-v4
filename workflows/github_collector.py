@@ -17,6 +17,9 @@ GitHub 多查询采集模块 — 读取 pipeline/github_sources.yaml 并调用 S
    Requires authentication），无 GITHUB_TOKEN 时自动退化为按累计星数，不报错
 3. 跨天去重: 直接复用 knowledge/articles/index.json。GitHub 条目的 title
    就是 `owner/repo`，id 前 10 位是采集日期，因此不必逐个打开文章文件
+4. star 下限: yaml 顶层 `min_stars`（默认 1000）+ `GITHUB_MIN_STARS` 覆盖。
+   展开查询时把每条查询的 stars 下界抬到这个值，抓回结果后再按
+   stargazers_count 校验一遍，低于下限的一律不采
 
 输出结构与原 GitHub 采集一致，可直接进入 analyze 节点。
 """
@@ -46,6 +49,11 @@ _VALID_SORTS = frozenset({"stars", "updated", "best"})
 
 _DEDUP_TTL_ENV = "GITHUB_DEDUP_TTL_DAYS"   # 0=永久去重, N=N 天前的记录重新可采
 _OVERSAMPLE_ENV = "GITHUB_OVERSAMPLE"     # 去重前多抓的余量，默认 6
+_MIN_STARS_ENV = "GITHUB_MIN_STARS"      # 全局 star 下限，覆盖 yaml 的 min_stars
+_DEFAULT_MIN_STARS = 1000                # 未配置时的 star 下限
+
+# 查询里已有的 star 下界（stars:>100 / stars:>=100），用于判断要不要被全局下限抬高
+_STARS_LO_RE = re.compile(r"stars:>=?\s*(\d+)")
 
 # ── 重试策略（与 rss_collector 对齐）────────────────────────
 # 注意 403 不在这里：实测 fine-grained PAT 访问范围外的仓库会 403，
@@ -106,6 +114,21 @@ def oversample_count() -> int:
         return 6
 
 
+# 由 load_github_queries 从 yaml 顶层 min_stars 读出，环境变量优先于它
+_config_min_stars = _DEFAULT_MIN_STARS
+
+
+def min_stars() -> int:
+    """采集 star 数下限，低于该值的仓库不采（`GITHUB_MIN_STARS` 覆盖 yaml 配置）"""
+    raw = os.getenv(_MIN_STARS_ENV, "").strip()
+    if raw:
+        try:
+            return max(0, int(raw))
+        except ValueError:
+            print(f"[GitHubCollector] {_MIN_STARS_ENV} 非法({raw!r})，使用配置值")
+    return _config_min_stars
+
+
 # ============================================================
 # 配置读取
 # ============================================================
@@ -122,6 +145,13 @@ def _coerce_limit(value: object) -> int | None:
     if isinstance(value, bool) or not isinstance(value, int):
         return None
     return value if value > 0 else None
+
+
+def _coerce_min_stars(value: object) -> int:
+    """把 YAML 顶层的 min_stars 规范成非负整数，非法/未配置返回默认下限"""
+    if isinstance(value, bool) or not isinstance(value, int):
+        return _DEFAULT_MIN_STARS
+    return value if value >= 0 else _DEFAULT_MIN_STARS
 
 
 def resolve_query_limit(query: dict, global_limit: int) -> int:
@@ -143,6 +173,7 @@ def load_github_queries(config_path: Path | None = None) -> list[dict]:
         list[dict]: 每项含 name/query/sort/category，以及可选的
         limit/pushed_window_days/created_window_days/velocity/velocity_window_days
     """
+    global _config_min_stars
     path = config_path or DEFAULT_CONFIG_PATH
     if not path.exists():
         print(f"[GitHubCollector] 配置文件不存在: {path}")
@@ -150,6 +181,8 @@ def load_github_queries(config_path: Path | None = None) -> list[dict]:
 
     with open(path, "r", encoding="utf-8") as f:
         data = yaml.safe_load(f) or {}
+
+    _config_min_stars = _coerce_min_stars(data.get("min_stars"))
 
     queries: list[dict] = []
     for item in data.get("sources", []):
@@ -181,18 +214,31 @@ def load_github_queries(config_path: Path | None = None) -> list[dict]:
     return queries
 
 
-def build_query(spec: dict, now: datetime | None = None) -> str:
+def build_query(spec: dict, now: datetime | None = None, min_stars: int = 0) -> str:
     """把查询配置展开成 GitHub Search 的 q 参数
 
     时间窗口在运行时算成相对日期，配置里因此不必写死日期。
+
+    min_stars > 0 时把查询里的 star 下界抬高到该值（原有下界更高则保留），
+    保证全局下限不会因为某条查询漏写 stars: 而失效。
 
     Example:
         >>> build_query({"query": "topic:ai stars:>500", "created_window_days": 45},
         ...              datetime(2026, 12, 11, tzinfo=timezone.utc))
         'topic:ai stars:>500 created:>2026-10-27'
+        >>> build_query({"query": "topic:ai"}, min_stars=1000)
+        'topic:ai stars:>1000'
     """
     base = (now or datetime.now(timezone.utc)).date()
-    parts = [spec.get("query", "").strip()]
+    q = spec.get("query", "").strip()
+    if min_stars > 0:
+        m = _STARS_LO_RE.search(q)
+        bound = int(m.group(1)) if m else -1
+        if bound < min_stars:
+            clause = f"stars:>{min_stars}"
+            q = (q[:m.start()] + clause + q[m.end():]).strip() if m \
+                else f"{q} {clause}".strip()
+    parts = [q]
     if (w := _days(spec.get("created_window_days"))):
         parts.append(f"created:>{(base - timedelta(days=w)).isoformat()}")
     if (w := _days(spec.get("pushed_window_days"))):
@@ -432,7 +478,7 @@ def _error_entry(name: str, detail: str, now: datetime) -> dict:
 
 
 # 配置缺失时的兜底查询：退化成改造前的固定查询，而不是什么都不采
-_LEGACY_QUERY = {"name": "经典热榜(兜底)", "query": "ai agent llm stars:>100",
+_LEGACY_QUERY = {"name": "经典热榜(兜底)", "query": "ai agent llm stars:>1000",
                   "pushed_window_days": 7, "sort": "stars",
                   "category": "AI大模型"}
 
@@ -440,7 +486,7 @@ _LEGACY_QUERY = {"name": "经典热榜(兜底)", "query": "ai agent llm stars:>1
 def collect_github_sources(per_source_limit: int = 10) -> tuple[list[dict], int]:
     """采集全部启用的 GitHub 查询，返回 (sources, error_count)
 
-    流程：逐查询抓取（多抓 oversample 余量）→ 跨天去重（复用 index.json）
+    流程：逐查询抓取（多抓 oversample 余量）→ star 下限 → 跨天去重（复用 index.json）
     → 可选按 star 增速重排 → 截断到该查询的 limit → 合并输出。
 
     Args:
@@ -458,15 +504,17 @@ def collect_github_sources(per_source_limit: int = 10) -> tuple[list[dict], int]
     repos = load_collected_repos()
     ttl = dedup_ttl_days()
     slack = oversample_count()
+    floor = min_stars()
     now = datetime.now(timezone.utc)
 
     print(f"[GitHubCollector] 开始采集 {len(queries)} 条查询 "
           f"(全局上限 {per_source_limit}, 已采仓库 {len(repos)} 个, "
-          f"去重 TTL {ttl} 天, 多抓余量 {slack})...")
+          f"去重 TTL {ttl} 天, 多抓余量 {slack}, star 下限 {floor})...")
 
     sources: list[dict] = []
     error_count = 0
     deduped = 0
+    below_floor = 0
     # 多条查询的主题会重叠（topic:llm 和 topic:agents 都命中 AutoGPT），
     # 若不做同批次去重，同一个仓库会被重复送进 analyze 节点白烧一次 LLM 调用，
     # 也白白占掉一个名额，等于多样性打折。
@@ -477,16 +525,20 @@ def collect_github_sources(per_source_limit: int = 10) -> tuple[list[dict], int]
         limit = resolve_query_limit(spec, per_source_limit)
         per_page = min(limit + slack, 30)
 
-        items, err = search_repositories(build_query(spec), spec.get("sort", "stars"), per_page)
+        q = build_query(spec, min_stars=floor)
+        items, err = search_repositories(q, spec.get("sort", "stars"), per_page)
         if err:
             error_count += 1
-            sources.append(_error_entry(name, f"Search API 请求失败: {build_query(spec)}", now))
+            sources.append(_error_entry(name, f"Search API 请求失败: {q}", now))
             continue
 
-        # 两级去重：跨天（index.json）+ 同批次内（多条查询之间）
+        # 三级筛选：star 下限 → 跨天去重（index.json）→ 同批次内（多条查询之间）
         fresh = []
         for it in items:
             full_name = it.get("full_name", "")
+            if floor and int(it.get("stargazers_count", 0) or 0) <= floor:
+                below_floor += 1
+                continue
             if is_collected(repos, full_name, ttl, today=now.date()):
                 deduped += 1
                 continue
@@ -512,6 +564,8 @@ def collect_github_sources(per_source_limit: int = 10) -> tuple[list[dict], int]
 
     if deduped:
         print(f"[GitHubCollector] 跨天去重跳过 {deduped} 个已采过的仓库")
+    if below_floor:
+        print(f"[GitHubCollector] star 下限过滤掉 {below_floor} 个仓库（≤ {floor} ⭐）")
 
     normal = [s for s in sources if not s.get("title", "").startswith("[ERROR]")]
     print(f"[GitHubCollector] 采集完成 — 正常 {len(normal)} 条, 错误 {error_count} 条")

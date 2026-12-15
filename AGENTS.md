@@ -166,6 +166,7 @@ python patterns/supervisor.py "采集并分析今天的 AI 领域进展"
 | `pushed_window_days` / `created_window_days` | 运行时展开为 `pushed:>{日期}` / `created:>{日期}`，**不要写死日期** |
 | `velocity: true` | 用 stargazers API 按「近 N 天新增 star」重排候选 |
 | `limit` | 两层配置下层，优先于全局 `per_source_limit` |
+| `min_stars`（sources 的兄弟层级） | star 数下限，低于它的仓库不采。展开查询时把每条 `stars:` 下界抬到这个值（查询自己写了更高的下界则保留），抓回结果后再按 `stargazers_count` 校验一遍 | 1000 |
 
 **star 增速的前提**：`velocity: true` 依赖 `stargazers` 端点，该端点要求认证
 （未认证返回 `401 Requires authentication`）。
@@ -182,6 +183,7 @@ GitHub 条目的 `title` 就是 `owner/repo`，`id` 前 10 位是采集日期。
 | 环境变量 | 含义 | 默认 |
 |---------|------|------|
 | `GITHUB_PAT` | 自建 classic PAT（`public_repo` scope），star 增速排序用；优先于 `GITHUB_TOKEN` | 未设置 |
+| `GITHUB_MIN_STARS` | star 数下限，低于它的仓库不采；覆盖 yaml 顶层的 `min_stars` | 未设置 |
 | `GITHUB_DEDUP_TTL_DAYS` | `0`=永久去重；`N`=早于 N 天采过的仓库重新可采 | `0` |
 | `GITHUB_OVERSAMPLE` | 去重前多抓的余量，保证去重后仍凑够 limit | `6` |
 | `GITHUB_ENABLED` | 关闭 GitHub 采集 | `1` |
