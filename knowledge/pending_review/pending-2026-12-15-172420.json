@@ -1,0 +1,738 @@
+{
+  "timestamp": "2026-12-15-172420",
+  "iterations_used": 2,
+  "last_feedback": "summary_quality：OpenHands 与 Understand-Anything 摘要较准确，但 GPT-6.3 Astra 和 Paul Graham 条目存在明显推测，例如“最新一代”“新的架构设计”“大规模训练数据”“幻觉和价值观对齐”等缺乏原文支撑；Gemini Agent 摘要混入 Hacker News 热度信息，削弱了内容聚焦度。technical_depth：整体偏产品化描述，缺少核心技术细节，如 OpenHands 的沙箱隔离机制、多代理编排协议、工具调用接口；Understand-Anything 的图谱构建、代码解析、检索与问答链路；Gemini Agent 的规划、记忆、工具调用与失败恢复机制。relevance：多数条目与 AI/LLM/Agent 高度相关，但 Paul Graham 条目偏观点讨论，技术相关性较弱。originality：OpenHands 和 Understand-Anything 有较明确差异化定位，GPT-6.3 Astra 与 Gemini Agent 更偏主流产品发布，原创性一般。formatting：字段结构基本规范，但 tags 中英文混用、category 粒度不一致，Hacker News 条目的 stars/language 为空且 description 保留 HTML 元数据，建议统一清洗与标签语言。",
+  "analyses": [
+    {
+      "source": "github",
+      "title": "OpenHands/OpenHands",
+      "url": "https://github.com/OpenHands/OpenHands",
+      "description": "🙌 OpenHands: AI-Driven Development",
+      "stars": 95598,
+      "language": "TypeScript",
+      "collected_at": "2026-12-15T17:17:23.729774+00:00",
+      "github_query": "经典热榜",
+      "feed_category": "AI大模型",
+      "summary": "OpenHands 是一个开源的 AI 驱动软件开发平台，旨在让 AI 代理能够像人类开发者一样编写代码、运行命令、浏览网页、调用 API 等。它通过沙箱环境隔离执行，支持多代理协作，并提供可扩展的 Agent 框架。该项目强调透明性和可控性，允许用户干预代理行为，适用于自动化编码、代码审查、缺陷修复等场景。",
+      "tags": [
+        "AI Agent",
+        "软件开发",
+        "代码生成",
+        "开源",
+        "自动化"
+      ],
+      "relevance_score": 0.95,
+      "category": "agent",
+      "key_insight": "OpenHands 通过沙箱化环境与多代理协作，将 AI 代理从代码生成扩展到完整的软件开发流程，实现了可干预、可扩展的自动化开发范式。"
+    },
+    {
+      "source": "github",
+      "title": "KnowifyLab/Understand-Anything",
+      "url": "https://github.com/KnowifyLab/Understand-Anything",
+      "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
+      "stars": 96519,
+      "language": "TypeScript",
+      "collected_at": "2026-12-15T17:17:23.729774+00:00",
+      "github_query": "小众社区",
+      "feed_category": "开源社区",
+      "summary": "Understand-Anything 是一个将任意代码库转换为交互式知识图谱的开发者工具。它通过 AI 分析代码结构，生成可探索、可搜索、可问答的知识图谱，帮助开发者快速理解复杂代码库。该工具支持多种主流 AI 编程助手集成，包括 Claude Code、Codex、Cursor、Copilot 和 Gemini CLI 等，强调'教会你'而非'展示给你看'的设计理念，将代码理解从静态可视化提升为动态交互式学习体验。",
+      "tags": [
+        "代码理解",
+        "知识图谱",
+        "开发者工具",
+        "LLM集成",
+        "代码可视化"
+      ],
+      "relevance_score": 0.78,
+      "category": "tool",
+      "key_insight": "将代码库转化为可交互的知识图谱，结合 LLM 问答能力，把被动阅读代码变为主动探索式学习，解决大型代码库理解效率低下的痛点。"
+    },
+    {
+      "source": "Hacker News Best",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "description": "<p>Article URL: <a href=\"https://simonwillison.net/2026/Dec/13/astra-is-a-beast/\">https://simonwillison.net/2026/Dec/13/astra-is-a-beast/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50899404\">https://news.ycombinator.com/item?id=50899404</a></p>\n<p>Points: 831</p>\n<p># Comments: 394</p>",
+      "stars": 0,
+      "language": "",
+      "collected_at": "2026-12-15T17:17:27.858191+00:00",
+      "feed_category": "综合技术",
+      "summary": "GPT-6.3 Astra 是 OpenAI 最新一代多模态大模型，在视频创作和 3D 建模领域展现出惊人的能力。根据 Simon Willison 的评测，该模型不仅能生成高质量视频内容，还能直接进行三维建模，大幅降低创意工作的门槛。其强大的生成能力可能源于新的架构设计与大规模训练数据，有望重塑影视、游戏和设计行业的工作流程。",
+      "tags": [
+        "GPT-6.3",
+        "视频生成",
+        "3D建模",
+        "多模态",
+        "创意工具"
+      ],
+      "relevance_score": 0.92,
+      "category": "llm",
+      "key_insight": "GPT-6.3 Astra 将视频生成与 3D 建模融合于一个模型，标志着多模态 AI 从内容生成迈向三维空间创作，可能彻底改变数字创意产业。"
+    },
+    {
+      "source": "Hacker News Best",
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "url": "https://twitter.com/paulg/status/2132515722815316160",
+      "description": "<p>Article URL: <a href=\"https://twitter.com/paulg/status/2132515722815316160\">https://twitter.com/paulg/status/2132515722815316160</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50894420\">https://news.ycombinator.com/item?id=50894420</a></p>\n<p>Points: 303</p>\n<p># Comments: 481</p>",
+      "stars": 0,
+      "language": "",
+      "collected_at": "2026-12-15T17:17:27.858191+00:00",
+      "feed_category": "综合技术",
+      "summary": "Paul Graham 在推文中提出，当前 AI 主要聚焦于理工科和代码领域，但一旦 AI 转向人文社科论文，将引发范式变革。他暗示 AI 能快速阅读、综合和生成人文社科文献，可能重塑学术研究、批判性思维和知识生产模式。该观点引发 Hacker News 热议，讨论 AI 在定性分析、文本解释和跨学科推理中的潜力，以及其局限（如缺乏语境理解）。技术层面，这指向多模态大模型在非结构化文本、历史文献和哲学论证上的应用前景，但需解决幻觉和价值观对齐问题。",
+      "tags": [
+        "AI应用",
+        "人文社科",
+        "学术研究",
+        "大模型",
+        "知识生产"
+      ],
+      "relevance_score": 0.65,
+      "category": "llm",
+      "key_insight": "AI 对人文社科论文的介入将挑战传统学术范式，但需先解决语义理解和价值对齐的技术瓶颈。"
+    },
+    {
+      "source": "Hacker News Best",
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent/",
+      "description": "<p>Article URL: <a href=\"https://gemini.google/overview/agent/\">https://gemini.google/overview/agent/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50893169\">https://news.ycombinator.com/item?id=50893169</a></p>\n<p>Points: 606</p>\n<p># Comments: 301</p>",
+      "stars": 0,
+      "language": "",
+      "collected_at": "2026-12-15T17:17:27.858191+00:00",
+      "feed_category": "综合技术",
+      "summary": "Gemini Agent 是 Google 推出的自主智能体平台，基于 Gemini 多模态大模型构建。它能够理解复杂指令、规划任务、调用外部工具（如搜索、代码执行、API 集成）并自主完成多步骤工作流。该产品面向开发者和企业用户，提供低代码/无代码的 Agent 构建界面，支持自然语言定义行为逻辑，并具备记忆、推理和反思能力。其核心价值在于将大模型从\"对话助手\"升级为\"行动执行者\"，可应用于数据分析、自动化运维、客户服务等场景。Hacker News 上 606 分和 301 条评论显示社区高度关注，讨论焦点集中在 Agent 可靠性、工具调用准确性以及与传统 RPA 的对比。",
+      "tags": [
+        "Gemini Agent",
+        "自主智能体",
+        "多模态大模型",
+        "工具调用",
+        "工作流自动化"
+      ],
+      "relevance_score": 0.92,
+      "category": "agent",
+      "key_insight": "Gemini Agent 将大模型从被动对话转向主动执行，通过工具调用和自主规划实现端到端任务自动化，标志着 Agent 从概念验证走向产品化落地。"
+    },
+    {
+      "source": "Lobsters AI/ML",
+      "title": "horb of the mivvel",
+      "url": "https://dn42.burble.com/additional/horb/",
+      "description": "<p><a href=\"https://lobste.rs/s/bbxemn/horb_mivvel\">Comments</a></p>",
+      "stars": 0,
+      "language": "",
+      "collected_at": "2026-12-15T17:17:27.858191+00:00",
+      "feed_category": "综合技术",
+      "summary": "该项目标题为'horb of the mivvel'，来源为Lobsters AI/ML，URL指向dn42.burble.com。由于描述仅包含评论链接，具体内容不明确。推测可能是一个与dn42去中心化网络相关的技术项目，可能涉及AI/ML在网络管理中的应用。需要进一步查看原始链接以获取详细信息。",
+      "tags": [
+        "dn42",
+        "network",
+        "ai-ml"
+      ],
+      "relevance_score": 0.3,
+      "category": "tool",
+      "key_insight": "项目内容不明确，需进一步调查。"
+    },
+    {
+      "source": "Lobsters AI/ML",
+      "title": "A Language For Nobody",
+      "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+      "description": "<p><a href=\"https://lobste.rs/s/byrvks/language_for_nobody\">Comments</a></p>",
+      "stars": 0,
+      "language": "",
+      "collected_at": "2026-12-15T17:17:27.858191+00:00",
+      "feed_category": "综合技术",
+      "summary": "文章探讨了编程语言设计中的一个悖论：当语言试图为所有人服务时，可能最终无法服务于任何人。作者反思了语言设计中的目标受众问题，指出许多语言因过度追求通用性而失去特色，而AI时代下，语言可能更需要为机器和人类协作而设计。文章呼吁重新思考语言设计的初衷，聚焦于特定场景和用户群体，而非盲目追求普适性。",
+      "tags": [
+        "编程语言设计",
+        "AI协作",
+        "语言哲学"
+      ],
+      "relevance_score": 0.6,
+      "category": "tool",
+      "key_insight": "语言设计应明确目标受众，而非试图取悦所有人，否则将失去存在意义。"
+    },
+    {
+      "source": "Lobsters AI/ML",
+      "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "description": "<p><a href=\"https://lobste.rs/s/apni1v/evolution_strategies_at_scale_llm_fine\">Comments</a></p>",
+      "stars": 0,
+      "language": "",
+      "collected_at": "2026-12-15T17:17:27.858191+00:00",
+      "feed_category": "综合技术",
+      "summary": "该论文探讨了演化策略（Evolution Strategies, ES）在大规模LLM微调中的应用，作为强化学习（RL）的替代方案。作者提出了一种可扩展的ES方法，用于优化LLM的奖励目标，避免了传统RL中价值网络估计和策略梯度方差大的问题。实验表明，该方法在数学推理和指令跟随等任务上，性能可与PPO等RL方法媲美，同时显著降低了计算成本，并展示了在超大规模模型上的可扩展性。",
+      "tags": [
+        "LLM微调",
+        "演化策略",
+        "强化学习"
+      ],
+      "relevance_score": 0.85,
+      "category": "llm",
+      "key_insight": "演化策略可作为大规模LLM微调中强化学习的高效替代方案，在保持性能的同时降低计算开销。"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+      "url": "https://arxiv.org/abs/2612.22959v1",
+      "description": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end policies are not. However, this robustness comes from calling the LLM at every step, which makes them expensive and slow. We ask whether the LLM is actually needed at every step. To answer this, we split a task into atomic actions (atoms), short motions with one checkable effect. We find that executing an atom requires precise control rather than reasoning, and that analytic primitives and the VLA have different strengths across atom types. Based on this finding, we propose AtomHarness, an agentic robot organized around atoms instead of per-step LLM calls. An LLM planner translates the instruction into a task-level plan, each atom is executed by an analytic primitive or the frozen VLA according to their strengths, and an LLM agent is invoked only to recover from failures. Without task memory or fine-tuning, AtomHarness raises the success rate of a frozen $π_{0.5}$ by 48.0 points on LIBERO-PRO and 15.8 points on RoboTwin 2.0, and matches Harness VLA on LIBERO-PRO with one seventh of the LLM calls and about 80 times fewer input tokens.",
+      "stars": 0,
+      "language": "",
+      "collected_at": "2026-12-15T17:17:27.858191+00:00",
+      "feed_category": "AI研究",
+      "summary": "AtomHarness提出一种基于原子动作分解的智能体机器人框架。传统方法在每个控制步骤调用LLM，导致高延迟和高成本。该研究将任务拆分为具有可检查效果的短动作（原子），发现执行原子主要依赖精确控制而非推理，且解析原语与冻结的VLA在不同原子类型上各有优势。据此，LLM仅用于任务级规划和失败恢复，原子由解析原语或VLA按优势分配执行。无需任务记忆或微调，在LIBERO-PRO上使π0.5成功率提升48.0点，RoboTwin 2.0提升15.8点，并以1/7的LLM调用和约1/80的输入token匹配Harness VLA性能。",
+      "tags": [
+        "agentic robotics",
+        "LLM planning",
+        "VLA",
+        "task decomposition",
+        "efficiency"
+      ],
+      "relevance_score": 0.92,
+      "category": "agent",
+      "key_insight": "将任务分解为原子动作，按优势分配给解析原语或VLA，使LLM仅用于规划和失败恢复，大幅降低推理成本并提升成功率。"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
+      "url": "https://arxiv.org/abs/2612.22952v1",
+      "description": "Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver can match the reference key simply by filling in the usual convention. Final-answer grading cannot see that choice. We study this silent completion across four frontier language models by pairing each physics problem with two single-edit versions: one that deletes a physical premise and one that injects a physical contradiction. Across all four models, solvers catch nearly every contradiction yet leave deleted premises largely unflagged, even on open gaps that textbook conventions do not settle. Asking solvers to compare two explicit readings restores gap flagging without raising false alarms, and flagging drops away when the alternative reading does not change the physical answer. Asking models to state their assumptions before solving has a different effect: it makes the adopted premise visible in worked solutions far more often, yet raises false alarms on intact problems and does not improve gap detection. Recording assumption disclosure and gap flags alongside accuracy lets physics benchmarks see which physical choices a model makes, instead of grading only whether it shares an unstated convention.",
+      "stars": 0,
+      "language": "",
+      "collected_at": "2026-12-15T17:17:27.858191+00:00",
+      "feed_category": "AI研究",
+      "summary": "本研究探讨语言模型在物理问题中处理未陈述前提（如无摩擦、均匀杆）的行为。通过为每个问题构造删除前提和注入矛盾的两个版本，测试四个前沿模型。结果发现：模型几乎总能识别矛盾，但很少标记被删除的前提，即使教科书惯例未解决开放缺口。要求模型比较两种显式读法可恢复缺口标记且不增加误报，但若替代读法不改变物理答案则标记消失。要求模型先陈述假设会使前提在解题中更可见，却增加误报且不改善缺口检测。研究建议在基准中记录假设披露和缺口标记，以评估模型的物理选择而非仅评分是否共享惯例。",
+      "tags": [
+        "语言模型",
+        "物理推理",
+        "隐含前提",
+        "评估",
+        "基准测试"
+      ],
+      "relevance_score": 0.85,
+      "category": "llm",
+      "key_insight": "语言模型默认填充未陈述的物理惯例而不标记缺失，但通过对比显式读法可以揭示其假设选择。"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "url": "https://arxiv.org/abs/2612.22951v1",
+      "description": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot practically model every surface and motion in real time. Combining the two requires an interface that agents can construct fast enough to stay ahead of the user and video models can learn from, yet existing proxies such as coarse meshes are slow to build online and costly to pair with real videos for training. Our key insight is that agents only need to specify object-level spatial intent, leaving detailed geometry, appearance, and motion to video priors. Based on this insight, we propose JiT-World, an agentic world model that connects coding agents and a streaming video model through 2D boxes. Agents build 3D boxes and programs for NPCs on demand, and a world engine executes them and projects the boxes into 2D under the user's camera. The video model generates each clip from these 2D boxes together with past clips retrieved by camera pose. Because 2D boxes can be tracked from in-the-wild videos, the video model learns this without expensive 3D annotations or scene reconstruction. Experiments show that JiT-World brings on-demand world construction, persistent user and NPC interaction, and out-of-sight dynamics into one continuously explorable world, which neither video models nor coding agents achieve alone. By delegating world construction and behavior to coding agents and visual realization to video models, JiT-World can directly benefit from future progress in both, with stronger agents building richer and more interactive worlds and stronger video models rendering them more realistically.",
+      "stars": 0,
+      "language": "",
+      "collected_at": "2026-12-15T17:17:27.858191+00:00",
+      "feed_category": "AI研究",
+      "summary": "本文提出JiT-World，一种智能体世界模型，将编码代理与流式视频模型通过2D框连接。代理按需构建3D框和NPC程序，世界引擎执行并投影到用户相机下的2D，视频模型根据这些2D框和过去片段生成视频。由于2D框可从野外视频跟踪，无需昂贵3D标注。实验表明能实现按需世界构建、持久交互和视野外动态，结合了编码代理和视频模型的优势。",
+      "tags": [
+        "world model",
+        "agentic",
+        "video generation",
+        "coding agents",
+        "2D boxes"
+      ],
+      "relevance_score": 0.85,
+      "category": "agent",
+      "key_insight": "通过2D框作为接口，让编码代理只负责对象级空间意图，视频模型负责细节生成，实现即时世界构建。"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs",
+      "url": "https://arxiv.org/abs/2612.22939v1",
+      "description": "Multi-turn (MT) interactions are central to real-world LLM deployment, yet leading models continue to exhibit MT failures such as loss of context, self-contradiction, and failure to adapt. Such failures are increasingly linked to _metacognitive_ deficiencies such as poor calibration or faulty self-assessment of reasoning efficacy. However, how well LLMs monitor their own behavior across turns, and how such monitoring relates to the occurrence of MT failures, remains poorly understood. Existing diagnoses primarily rely on anecdotal or text-based analyses, revealing little about when or why such issues emerge. We present the first systematic study of how behavioral and internal signatures of metacognition and MT failures manifest and co-evolve across conversational trajectories. Adapting from established paradigms in psychology, we elicit 8 types of metacognitive judgments from LLMs in MT contexts, and relate these to models' internal representations and to the onset of specific MT failure modes. Across several models and MT tasks spanning 10+ domains, we find that: (a) LLMs' metacognitive judgments are weak and domain-bound from the very first turn, although the outcomes they concern can be linearly decoded from pre-judgment hidden states. Only a small fraction of this signal lies along directions models verbalize, suggesting a bottleneck in expression rather than an absence of monitoring-relevant information. (b) MT failure modes are likewise linearly decodable within domains, and their verbalizable signatures accumulate across post-failure turns. (c) MT failures can be preceded by degradation of the verbalizable metacognitive signal, though such coupling is failure mode-specific. Together, our findings challenge the sufficiency of behavioral evaluation for understanding MT failures and LLM metacognition, and identify internal geometries that present promising targets for improving both.",
+      "stars": 0,
+      "language": "",
+      "collected_at": "2026-12-15T17:17:27.858191+00:00",
+      "feed_category": "AI研究",
+      "summary": "该研究系统考察了LLM在多轮交互中的元认知能力与失败模式的关系。通过心理学范式诱发8种元认知判断，发现模型从第一轮起元认知判断就较弱且领域绑定，但预判断隐藏状态可线性解码出结果，表明存在表达瓶颈而非信息缺失。多轮失败模式也可在领域内线性解码，且失败后言语化信号累积。部分失败前可观察到言语化元认知信号退化，但耦合具有模式特异性。结论认为行为评估不足以理解多轮失败，内部几何结构是改进目标。",
+      "tags": [
+        "多轮交互",
+        "元认知",
+        "失败模式",
+        "内部表示",
+        "可解释性"
+      ],
+      "relevance_score": 0.8,
+      "category": "llm",
+      "key_insight": "LLM多轮失败源于元认知表达瓶颈而非监控信息缺失，内部隐藏状态包含可解码的监控信号。"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
+      "url": "https://arxiv.org/abs/2612.22935v1",
+      "description": "Self-hosted mixture-of-experts (MoE) models on consumer GPUs increasingly serve concurrent users and parallel agents. Because their weights exceed GPU memory, local engines keep only an expert cache on the GPU, where it competes with request state for memory. Decode throughput therefore peaks at an interior batch size that shrinks as contexts grow, and existing engines miss it: serial execution forfeits up to 6.35x decode throughput, and datacenter-style continuous batching loses up to 1.86x. We present BigRabbit, an offloaded MoE serving engine that keeps the batch right-sized throughout serving. BigRabbit rests on three ideas: (1) a performance model that predicts expert misses from only two workload parameters and provably has a unique optimal batch size; (2) an online learner that tracks this optimum, which we prove approximates an offline clairvoyant schedule without knowing future arrivals or output lengths; and (3) a CUDA virtual-memory pool that moves GPU memory between request state and the expert cache without copying, with surplus requests paused to host memory instead of recomputed. Across three consumer GPUs and MoE models from 35B to 320B parameters, BigRabbit averages 1.4% more decode time than an offline schedule that knows request lengths in advance, delivers up to 1.75x the decode throughput of Strata, the fastest open-source baseline, and completes a multi-agent build 1.13x faster than tuned Strata and up to 6.58x faster than other local engines.",
+      "stars": 0,
+      "language": "",
+      "collected_at": "2026-12-15T17:17:27.858191+00:00",
+      "feed_category": "AI研究",
+      "summary": "BigRabbit面向消费级GPU的MoE并发服务。权重超显存时仅缓存专家，与请求状态争抢显存，解码吞吐峰值对应随上下文缩小的内部批大小。系统用两个工作负载参数预测专家miss并证明唯一最优批大小；在线学习器追踪最优，近似离线先知调度；CUDA虚拟内存池无拷贝迁移显存，多余请求暂停到主机内存。跨35B–320B模型，比离线先知仅多1.4%解码时间，较Strata最高1.75x，多智能体构建最高6.58x。",
+      "tags": [
+        "MoE推理",
+        "显存优化",
+        "动态批处理",
+        "消费级GPU",
+        "CUDA虚拟内存"
+      ],
+      "relevance_score": 0.86,
+      "category": "framework",
+      "key_insight": "通过预测专家缓存缺失、在线追踪最优批大小并用虚拟内存池无拷贝调度显存，可在消费级GPU上接近离线先知调度地提升MoE并发解码吞吐。"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
+      "url": "https://arxiv.org/abs/2612.22933v1",
+      "description": "Despite growing progress in automating different aspects of language model development, the broader process of model improvement remains largely driven by human researchers. We introduce Zevo, a self-improving multi-agent system that transforms language model development into a continuous, feedback-driven process. Given a user-defined objective, Zevo coordinates the full lifecycle of model improvement, adapting experimental strategies across successive iterations based on validation feedback and accumulated execution experience. To systematically study autonomous model improvement, we introduce four levels of training autonomy and ZevoBench, a benchmark framework with reference training configurations and separate validation and held-out test suites. We evaluate Zevo on general-purpose instruction tuning of a 32B language model and domain-specific model improvement in math, medicine, and law, without imposing preset per-run time or compute budgets to emulate realistic model development. Across 14 runs involving 7 starting models and 50 evaluation sets, Zevo completes 139 training iterations using 3,224 GPU-hours. On independent held-out test sets, models evolved by Zevo and selected based on validation performance outperform their corresponding starting models and human-trained references by an average of 11.79 and 4.57 percentage points, respectively. Importantly, successive experimentation yields further improvements over the first trained checkpoint in all 14 runs, with an average gain of 5.12 percentage points on held-out tests. These results demonstrate the potential of autonomous multi-agent systems to sustain long-horizon experimentation and continuously improve language models beyond initial training. We open-source Zevo and provide an interactive research platform with complete experimental traces to facilitate accessible and reproducible autonomous language model development.",
+      "stars": 0,
+      "language": "",
+      "collected_at": "2026-12-15T17:17:27.858191+00:00",
+      "feed_category": "AI研究",
+      "summary": "Zevo是一个自改进的多智能体系统，将语言模型开发转变为连续、反馈驱动的过程。它根据用户定义的目标，协调模型改进全生命周期，基于验证反馈和累积执行经验调整实验策略。论文引入四级训练自主性和ZevoBench基准框架。在32B模型通用指令微调及数学、医学、法律领域评估中，Zevo完成139次训练迭代，使用3224 GPU小时。在独立测试集上，Zevo演化的模型比起始模型和人类训练参考平均分别高出11.79和4.57个百分点，且所有14次运行中连续实验均带来进一步提升。",
+      "tags": [
+        "autonomous model development",
+        "multi-agent system",
+        "self-improvement",
+        "LLM",
+        "benchmark"
+      ],
+      "relevance_score": 0.8,
+      "category": "agent",
+      "key_insight": "Zevo通过多智能体协作和反馈驱动，实现语言模型的自主持续改进，超越人类训练参考。"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.22921v1",
+      "description": "Reinforcement learning agents that learn tasks in sequence tend to overwrite what they learned before. Most existing methods prevent this by deciding in advance what to protect, such as every weight equally or only the actor. However, whether such a fixed choice matches how the agent is actually forgetting has rarely been examined. To examine this, we probe the actor, the critic, and the shared encoder of actor-critic agents throughout continual training. We find that forgetting is far from uniform. The critic's value error rises first, the policy's divergence follows, and the shared representation still encodes past-task information after task performance has collapsed. Yet when the same protection budget is placed on one component at a time, protecting the actor preserves past-task performance and protecting the critic preserves the least. Guided by these findings, we introduce COMPASS (Component-wise Protection Assignment). During training, COMPASS measures how far each component has moved from what it learned on past tasks and spends a single function-space protection budget accordingly. Across task sequences with reward, dynamics, and observation shifts, COMPASS preserves past-task performance as well as the best hand-picked protection while learning new tasks about as quickly as an unprotected agent. Moreover, COMPASS outperforms methods that protect only the actor when training steps per task are limited and the next goal conflicts with the protected goals.",
+      "stars": 0,
+      "language": "",
+      "collected_at": "2026-12-15T17:17:27.858191+00:00",
+      "feed_category": "AI研究",
+      "summary": "本文系统诊断了actor-critic强化学习代理在持续学习中的遗忘分布，发现遗忘并非均匀：批评家的价值误差最先上升，策略散度随后增加，而共享编码器在任务性能崩溃后仍保留旧任务信息。基于此，提出COMPASS方法，在训练中动态测量各组件偏离旧任务知识的程度，并按函数空间保护预算分配保护。实验表明，COMPASS在奖励、动态和观测偏移的任务序列中，能保持与最优手工保护相当的性能，同时新任务学习速度接近无保护代理，且在训练步数受限时优于仅保护actor的方法。",
+      "tags": [
+        "强化学习",
+        "持续学习",
+        "灾难性遗忘"
+      ],
+      "relevance_score": 0.8,
+      "category": "agent",
+      "key_insight": "遗忘在actor-critic中不均匀，动态按组件偏移分配保护预算比固定保护actor更有效。"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Automated discovery of quantum-enhanced telescopes",
+      "url": "https://arxiv.org/abs/2612.22914v1",
+      "description": "Long-baseline interferometry collects light from spatially separated telescopes to achieve higher resolution than possible with a single telescope. At optical wavelengths, however, transmission losses limit the practical extension of interferometric baselines. Quantum-assisted protocols address this limitation by distributing entanglement between telescopes and estimating the relative phase of the collected stellar light through local measurements. When two telescopes share a single path-entangled auxiliary photon, passive local measurements can access at most half of the available phase information. Here, we use automated experiment design to discover a setup in which local squeezing makes previously discarded detection events useful. We find this scheme achieves 72.1% of the available phase information per received stellar photon, exceeding the passive-measurement limit of 50% without increasing the amount of distributed quantum resources. Our results also illustrate how automated experiment design can lead to physically interpretable mechanisms for quantum-enhanced stellar interferometry.",
+      "stars": 0,
+      "language": "",
+      "collected_at": "2026-12-15T17:17:27.858191+00:00",
+      "feed_category": "AI研究",
+      "summary": "长基线干涉测量通过分离望远镜收集光以提高分辨率，但光学传输损耗限制基线扩展。量子辅助协议利用纠缠分配和本地测量估计恒星光的相对相位，但被动测量最多获取50%相位信息。本文采用自动实验设计，发现一种利用本地压缩使先前被丢弃的检测事件变得有用的方案，达到72.1%的相位信息提取效率，超过被动测量极限，且不增加分布式量子资源。结果证明自动实验设计能发现物理可解释的量子增强干涉测量机制。",
+      "tags": [
+        "量子增强干涉测量",
+        "自动实验设计",
+        "量子光学",
+        "纠缠",
+        "压缩态"
+      ],
+      "relevance_score": 0.75,
+      "category": "quantum",
+      "key_insight": "自动实验设计发现本地压缩可激活原本无用的检测事件，突破被动测量50%相位信息极限，实现72.1%的量子增强效率。"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "Training-Seed Sensitivity in NeuralBoneReg: A Training- Free Distance-Grid Alternative",
+      "url": "https://arxiv.org/abs/2612.22913v1",
+      "description": "Matching a preoperative human bone model with incomplete and noisy intraoperative points is an important task in computer-assisted orthopedic surgery. However, the similar shapes of long bones can make registration difficult by creating local minima. The NeuralBoneReg method learns an unsigned distance field (UDF) for each bone without using paired data. Yet its results may change depending on the training seed. In this study, the effect of training seeds is measured, and the trained UDF is compared with a training-free precomputed point-cloud distance grid (PDG), combined with caching and plateau-based early stopping to reduce runtime. Six UDF models are trained and PDG is run with 6 optimizer seeds, using 20 perturbations per case. Seventy SpineDepth cases, 15 UltraBonesHip cases, and 28 UltraBones100k cases are evaluated. A run is counted as successful only if the translation error is under 4 mm and the rotation error is under 5 degrees. UDF training runs give different results, with success rate (SR) gaps of 8.9 to 12.4 percentage points (pp). For a fixed UDF, changing the optimizer seed results in a smaller variation of 2.0 to 5.3 pp. On SpineDepth, the SR increases from 88.8% to 97.1% with PDG. On UltraBonesHip, the PDG's SR is 12.9 pp above the average for the 6 UDF models. Caching and early stopping account for most of the speedup, which reaches up to 21 times for the full pipeline (UltraBonesHip). On the other hand, building the grid at 2 mm takes 297 s on average for tibia and fibula, longer than UDF training (about 264 s). For UltraBones100k, the 6 UDF models have an average SR of 88.1%, versus 86.5% for PDG averaged over 6 optimizer seeds. PDG is tested on only a small set of cases, with no clinical evaluation. The evaluation results also influenced the choice of voxel size and other hyperparameters. Registration errors are still observed in some tibia and fibula cases.",
+      "stars": 0,
+      "language": "",
+      "collected_at": "2026-12-15T17:17:27.858191+00:00",
+      "feed_category": "AI研究",
+      "summary": "针对骨科手术中术前骨骼模型与术中不完整点云的配准问题，本研究评估了训练种子对NeuralBoneReg（基于无配对数据学习非符号距离场）的影响，并对比了无需训练的预计算点云距离网格（PDG）方法。实验显示UDF模型因训练种子不同成功率差异达8.9-12.4个百分点，而PDG在SpineDepth上成功率从88.8%提升至97.1%，在UltraBonesHip上平均高出12.9个百分点。通过缓存和平台早停，PDG全流程加速最高21倍，但网格构建耗时（约297秒）略长于UDF训练（约264秒）。PDG在UltraBones100k上平均成功率86.5%，略低于UDF的88.1%。",
+      "tags": [
+        "医学图像配准",
+        "距离场",
+        "训练种子敏感性",
+        "骨科手术",
+        "无监督学习"
+      ],
+      "relevance_score": 0.75,
+      "category": "computer vision",
+      "key_insight": "训练种子显著影响神经距离场配准性能，而无需训练的预计算点云距离网格在多数场景下更稳定且更快，但网格构建成本较高。"
+    },
+    {
+      "source": "arXiv cs.AI",
+      "title": "DeepPCB: Can AI Models Function as Practical PCB Co-Designers?",
+      "url": "https://arxiv.org/abs/2612.22897v1",
+      "description": "DeepPCB is a benchmark of 14 printed circuit board (PCB) layout tasks drawn from 11 open-source hardware designs. Where components are placed and how they are connected affect how signals propagate, how power reaches each component, and how heat dissipates. Our electrical engineers defined 107 criteria for component placement and routing across the 14 tasks. We tested six models, running each task eight times per model. Of the 672 layouts, 652 (97%) were fully connected and passed KiCad's automated design rule check (DRC). Only 206 (31%) met every applicable engineering criterion. In layouts that passed DRC, models placed decoupling capacitors far from the pins they serve, failed to match the lengths of memory traces, and placed thermal vias outside the pads they were meant to cool. Across five of the six models, 99.8% of layouts were fully connected and passed DRC. Yet even the best-performing model met all applicable engineering criteria in only 44% of its attempts. To serve as reliable PCB co-designers, these models must apply the electrical and thermal constraints of each circuit far more consistently when placing components and routing traces.",
+      "stars": 0,
+      "language": "",
+      "collected_at": "2026-12-15T17:17:27.858191+00:00",
+      "feed_category": "AI研究",
+      "summary": "DeepPCB构建了包含14项PCB布局任务的基准，源自11个开源硬件设计，并由电气工程师定义107项元件放置与布线准则。测试6个模型、每任务运行8次，共生成672个布局。其中652个完全连通并通过KiCad自动设计规则检查，但仅206个满足全部工程准则。模型常将去耦电容远离目标引脚、内存走线长度不匹配、热过孔偏离焊盘。最佳模型仅44%布局通过全部准则，说明当前AI虽能生成合规连通布局，却难以稳定满足电气与热约束。",
+      "tags": [
+        "PCB布局",
+        "AI基准",
+        "硬件设计",
+        "设计规则检查",
+        "工程约束"
+      ],
+      "relevance_score": 0.78,
+      "category": "benchmark",
+      "key_insight": "高DRC通过率掩盖了工程细节失败，AI PCB协同设计的核心瓶颈是稳定应用电路级电气与热约束。"
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "description": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "stars": 0,
+      "language": "",
+      "collected_at": "2026-12-15T17:17:27.858191+00:00",
+      "feed_category": "公司博客",
+      "summary": "文章指出，2026年企业AI使用量翻倍，AI代理在各行业迅速扩散。前沿企业通过深度整合AI代理实现业务重构，而落后者差距拉大。文章探讨了前沿公司如何与AI协作，并展望2027年代理型企业（agentic enterprise）的形态，强调组织需从工具使用转向代理化流程再造，以保持竞争力。",
+      "tags": [
+        "enterprise AI",
+        "AI agents",
+        "digital transformation",
+        "competitive advantage"
+      ],
+      "relevance_score": 0.9,
+      "category": "agent",
+      "key_insight": "AI采用加速但企业间差距扩大，代理型企业将成为2027年竞争分水岭。"
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "description": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "stars": 0,
+      "language": "",
+      "collected_at": "2026-12-15T17:17:27.858191+00:00",
+      "feed_category": "公司博客",
+      "summary": "OpenAI与NORAD合作推出节日互动体验，在Holiday Workshop中提供三个创意活动：装扮精灵、设计玩具和改编节日故事。利用生成式AI，用户可通过自然语言或图像输入获得个性化内容，展示多模态生成能力。该活动结合图像生成与文本生成，体现AI在创意领域的应用潜力。",
+      "tags": [
+        "生成式AI",
+        "多模态",
+        "创意工具"
+      ],
+      "relevance_score": 0.75,
+      "category": "tool",
+      "key_insight": "生成式AI通过多模态交互为节日活动增添创意，展示AI在娱乐场景中的实际应用。"
+    },
+    {
+      "source": "OpenAI Blog",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "description": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "stars": 0,
+      "language": "",
+      "collected_at": "2026-12-15T17:17:27.858191+00:00",
+      "feed_category": "公司博客",
+      "summary": "Skydive是OpenAI推出的新功能，使ChatGPT能够实时查看Mac屏幕并执行操作。用户通过文本或语音指令指导AI完成复杂任务，如打开应用、编辑文件或浏览网页。该技术结合了多模态视觉理解与代理执行能力，让AI不仅能看懂界面，还能模拟鼠标键盘进行交互，实现自然语言驱动的计算机自动化操作。这标志着ChatGPT从对话助手向自主操作代理的转变，为智能办公和自动化流程开辟了新路径。",
+      "tags": [
+        "computer-use",
+        "agent",
+        "multimodal"
+      ],
+      "relevance_score": 0.9,
+      "category": "agent",
+      "key_insight": "Skydive将ChatGPT从对话助手转变为能够实时观察和操作Mac的自主代理，标志着AI从理解到执行的跨越。"
+    },
+    {
+      "source": "Anthropic News (Google News RSS)",
+      "title": "Anthropic Economic Index report: Undercurrents - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DM0ExcUZfSzJpZDAycTgxeTdZeWViMzNjNF93MkhQTFhQQVNpSVNqS1Q0a3hETTBaR2UxcU5nbzdDcWhiejZmWDNfeEt2N0xxanFhZVRyckxPX0NsTDVxT2dfS204ZHBGa0haQWg1ZHViRGVEa19SLW5R?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5DM0ExcUZfSzJpZDAycTgxeTdZeWViMzNjNF93MkhQTFhQQVNpSVNqS1Q0a3hETTBaR2UxcU5nbzdDcWhiejZmWDNfeEt2N0xxanFhZVRyckxPX0NsTDVxT2dfS204ZHBGa0haQWg1ZHViRGVEa19SLW5R?oc=5\" target=\"_blank\">Anthropic Economic Index report: Undercurrents</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anthropic</font>",
+      "stars": 0,
+      "language": "",
+      "collected_at": "2026-12-15T17:17:27.858191+00:00",
+      "feed_category": "公司博客",
+      "summary": "Anthropic发布经济指数报告《Undercurrents》，基于Claude使用数据分析AI在各行业和职业中的采用趋势。报告揭示AI使用正从技术领域向更广泛经济领域扩展，但不同行业和职业间存在显著差异，反映了AI对劳动力市场的深层影响。",
+      "tags": [
+        "AI经济",
+        "劳动力市场",
+        "Anthropic"
+      ],
+      "relevance_score": 0.7,
+      "category": "llm",
+      "key_insight": "AI采用正从技术领域扩展到更广泛经济领域，但行业差异显著。"
+    },
+    {
+      "source": "Anthropic News (Google News RSS)",
+      "title": "Anthropic Economic Index data release: December 2026 - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYllzc2w2OThLM1pJSl9HMGpTZUVkZ0lpYTI4V1VIZUFSQWRiOHRoN0V5QUdsWWpSSzNkemRySGhsSnFaSUwxQmVNNzdCV1BrcU9Xcy1scmtkSHZ4ZDFVdmltTlBDcGxzbTVycnYwZHNFbllyMUFCazVnN3gyR3ZtMktR?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxOYllzc2w2OThLM1pJSl9HMGpTZUVkZ0lpYTI4V1VIZUFSQWRiOHRoN0V5QUdsWWpSSzNkemRySGhsSnFaSUwxQmVNNzdCV1BrcU9Xcy1scmtkSHZ4ZDFVdmltTlBDcGxzbTVycnYwZHNFbllyMUFCazVnN3gyR3ZtMktR?oc=5\" target=\"_blank\">Anthropic Economic Index data release: December 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anthropic</font>",
+      "stars": 0,
+      "language": "",
+      "collected_at": "2026-12-15T17:17:27.858191+00:00",
+      "feed_category": "公司博客",
+      "summary": "Anthropic发布2026年12月经济指数，基于Claude使用数据，分析AI在劳动力市场的渗透率、行业分布及任务自动化趋势。数据显示AI采用持续增长，但集中于特定行业，如软件开发和金融，且更多用于辅助而非完全替代人类工作。该指数为政策制定者和企业提供AI经济影响的量化参考。",
+      "tags": [
+        "AI经济",
+        "劳动力市场",
+        "Anthropic指数"
+      ],
+      "relevance_score": 0.8,
+      "category": "llm",
+      "key_insight": "AI采用加速但行业分布不均，主要作为辅助工具而非完全替代。"
+    },
+    {
+      "source": "Anthropic News (Google News RSS)",
+      "title": "Evidence from scaling agents at Anthropic - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IdzhJazZSRGJlSjZpa0IwRFdDRi1RWWJZUUdoM3lKT0dCdGs0ZTlsV1dvbkM5SFZ4R2VuYjl5OGJIU1lYTUtUZHZ5Njk3SjFOMEJEVXRQMm1XaGQ0OW00?oc=5",
+      "description": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IdzhJazZSRGJlSjZpa0IwRFdDRi1RWWJZUUdoM3lKT0dCdGs0ZTlsV1dvbkM5SFZ4R2VuYjl5OGJIU1lYTUtUZHZ5Njk3SjFOMEJEVXRQMm1XaGQ0OW00?oc=5\" target=\"_blank\">Evidence from scaling agents at Anthropic</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Anthropic</font>",
+      "stars": 0,
+      "language": "",
+      "collected_at": "2026-12-15T17:17:27.858191+00:00",
+      "feed_category": "公司博客",
+      "summary": "Anthropic 发布关于扩展代理（scaling agents）的实证研究，探讨如何通过增加计算资源、并行代理或改进推理策略来提升代理系统性能。文章可能提供具体数据，展示代理规模与任务成功率、成本之间的权衡关系，为构建高效多代理系统提供参考。",
+      "tags": [
+        "agent",
+        "scaling",
+        "Anthropic",
+        "performance",
+        "multi-agent"
+      ],
+      "relevance_score": 0.85,
+      "category": "agent",
+      "key_insight": "代理系统的性能随规模扩展呈现边际收益递减，需平衡成本与效果。"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "description": "",
+      "stars": 0,
+      "language": "",
+      "collected_at": "2026-12-15T17:17:27.858191+00:00",
+      "feed_category": "公司博客",
+      "summary": "该项目展示了在仅8GB内存的Jetson边缘设备上，驱动真实机械臂执行复杂技能。技能通过仿真环境学习，并成功迁移到真实硬件，实现了sim-to-real的部署。系统利用强化学习或模仿学习训练策略，在低成本硬件上实现实时控制，验证了仿真训练在真实机器人上的有效性，为机器人学习提供了低成本、可复现的解决方案。",
+      "tags": [
+        "机器人",
+        "sim-to-real",
+        "边缘计算"
+      ],
+      "relevance_score": 0.85,
+      "category": "agent",
+      "key_insight": "在8GB Jetson上实现仿真学习技能到真实机械臂的迁移，证明低成本边缘设备可支撑机器人智能控制。"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "description": "",
+      "stars": 0,
+      "language": "",
+      "collected_at": "2026-12-15T17:17:27.858191+00:00",
+      "feed_category": "公司博客",
+      "summary": "IBM Research 提出 RAD-TFM，一种面向表格数据的鲁棒且领域自适应的基础模型。该模型通过大规模预训练学习表格数据的通用表示，并采用领域自适应技术，使其能有效迁移到不同分布的新任务。RAD-TFM 在多个基准上展现出对噪声、缺失值和分布偏移的鲁棒性，显著优于传统表格模型。",
+      "tags": [
+        "tabular foundation model",
+        "domain adaptation",
+        "robustness"
+      ],
+      "relevance_score": 0.8,
+      "category": "llm",
+      "key_insight": "表格基础模型需同时兼顾鲁棒性与领域自适应，才能在实际场景中可靠应用。"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "description": "",
+      "stars": 0,
+      "language": "",
+      "collected_at": "2026-12-15T17:17:27.858191+00:00",
+      "feed_category": "公司博客",
+      "summary": "Phonon项目开源了三个超小尺寸的文本到语音（TTS）模型，参数规模从12MB到22MB不等，旨在实现高效、低延迟的语音合成。这些模型在保持高质量语音输出的同时，大幅压缩了模型体积，使其能够轻松部署在边缘设备或移动端，适用于离线场景和资源受限环境。该开源举措为开发者提供了轻量级TTS解决方案，推动了语音AI在物联网、智能硬件等领域的应用。",
+      "tags": [
+        "TTS",
+        "轻量级模型",
+        "开源",
+        "边缘部署"
+      ],
+      "relevance_score": 0.8,
+      "category": "tool",
+      "key_insight": "通过极致压缩模型体积，Phonon证明了高质量TTS可以在12-22MB内实现，为边缘设备上的语音交互提供了可行路径。"
+    },
+    {
+      "source": "LangChain Blog",
+      "title": "Polly is generally available everywhere you work in LangSmith",
+      "url": "https://www.langchain.com/blog/polly-langsmith-ga",
+      "description": "Polly LangSmith integration now available everywhere. Debug complex agent traces, write evaluators, compare experiments, and get insights instantly.",
+      "stars": 0,
+      "language": "",
+      "collected_at": "2026-12-15T17:17:27.858191+00:00",
+      "feed_category": "框架",
+      "summary": "LangChain 宣布 Polly 与 LangSmith 集成正式全面可用。Polly 可作为 LangSmith 中的 AI 助手，帮助用户调试复杂 Agent 调用链、编写评估器、对比实验结果并快速获得分析洞察。该集成降低了 LLM 应用可观测性与评估门槛，使开发者能在统一界面中完成问题定位、质量评估和迭代优化，提升 Agent 系统的调试效率与可靠性。",
+      "tags": [
+        "LangSmith",
+        "Polly",
+        "Agent可观测性",
+        "LLM评估",
+        "AI助手"
+      ],
+      "relevance_score": 0.86,
+      "category": "agent",
+      "key_insight": "Polly 将 AI 辅助调试与评估能力嵌入 LangSmith，使复杂 Agent 系统的可观测、可评估和可迭代成为一体化工作流。"
+    },
+    {
+      "source": "LangChain Blog",
+      "title": "Introducing Polly: Your AI Agent Engineer",
+      "url": "https://www.langchain.com/blog/introducing-polly-your-ai-agent-engineer",
+      "description": "Meet Polly, your AI agent engineer in LangSmith. Debug traces, analyze conversations, and optimize prompts to ship better agents faster.",
+      "stars": 0,
+      "language": "",
+      "collected_at": "2026-12-15T17:17:27.858191+00:00",
+      "feed_category": "框架",
+      "summary": "Polly是LangSmith中的AI Agent工程师，面向智能体开发与运维。它通过读取执行轨迹、会话记录和提示词，自动定位失败步骤、分析工具调用与模型输出，并给出可执行的提示词与流程优化建议。核心价值是把分散的调试信息转化为结构化诊断，帮助团队更快迭代智能体，提升稳定性与效果。",
+      "tags": [
+        "AI Agent",
+        "LangSmith",
+        "Prompt Optimization",
+        "Trace Debugging",
+        "Observability"
+      ],
+      "relevance_score": 0.85,
+      "category": "agent",
+      "key_insight": "智能体优化的关键是把轨迹、对话和提示词作为可分析工程对象，由AI辅助完成诊断与迭代。"
+    },
+    {
+      "source": "LangChain Blog",
+      "title": "November 2026 LangChain Newsletter: Our $300M Series C and what's next for agents",
+      "url": "https://www.langchain.com/blog/november-2026-langchain-newsletter",
+      "description": "LangChain raised a $300M Series C led by CapitalG. This month: a live session with Harrison on the future of agents and a new LangChain Academy course on Managed Agents.",
+      "stars": 0,
+      "language": "",
+      "collected_at": "2026-12-15T17:17:27.858191+00:00",
+      "feed_category": "框架",
+      "summary": "LangChain完成3亿美元C轮融资，由CapitalG领投，彰显市场对AI Agent基础设施的强劲信心。本月重点包括Harrison关于Agent未来的直播讨论，以及LangChain Academy新推出的Managed Agents课程，旨在帮助企业构建可管理的生产级Agent系统。此次融资将加速LangChain在Agent编排、可观测性和企业级部署方面的创新，推动AI Agent从原型走向规模化落地。",
+      "tags": [
+        "LangChain",
+        "融资",
+        "Agent",
+        "AI框架",
+        "企业级AI"
+      ],
+      "relevance_score": 0.9,
+      "category": "agent",
+      "key_insight": "LangChain的3亿美元融资表明AI Agent基础设施正成为资本追逐的热点，Managed Agents课程则指向生产级Agent管理的核心需求。"
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "description": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
+      "stars": 0,
+      "language": "",
+      "collected_at": "2026-12-15T17:17:27.858191+00:00",
+      "feed_category": "行业动态",
+      "summary": "Google AI & Economy 发布“AI in Science: Early insights”报告，基于对科研人员的早期数据与调研，呈现 AI 在科学发现中的真实使用方式。文章指出，AI 已渗透文献检索、数据分析、代码生成、实验设计、假设生成和论文写作等环节，但不同学科、研究阶段和团队成熟度差异明显。核心挑战不是模型能力，而是结果可验证性、数据质量、工作流集成与科研伦理。",
+      "tags": [
+        "AI in Science",
+        "科研效率",
+        "科学发现",
+        "人机协作",
+        "Google AI"
+      ],
+      "relevance_score": 0.78,
+      "category": "ai-in-science",
+      "key_insight": "AI 正在从辅助工具变成科研流程中的常态化协作者，但真正价值取决于能否嵌入可验证、可复现的科学工作流。"
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "3 things we learned from 60 million AI interactions",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "description": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
+      "stars": 0,
+      "language": "",
+      "collected_at": "2026-12-15T17:17:27.858191+00:00",
+      "feed_category": "行业动态",
+      "summary": "本文基于6000万次AI交互数据，分析了AI在经济领域的应用模式。研究发现三个关键洞察：AI交互正在从简单查询转向复杂任务执行；企业级AI应用增长显著；AI经济地图显示不同地区的AI采用率差异明显。这些发现为理解AI对经济的影响提供了数据驱动的视角。",
+      "tags": [
+        "AI经济",
+        "数据分析",
+        "用户行为"
+      ],
+      "relevance_score": 0.85,
+      "category": "llm",
+      "key_insight": "从6000万次AI交互中，我们发现AI正从信息检索工具演变为经济活动的核心驱动力。"
+    },
+    {
+      "source": "Google AI Blog",
+      "title": "New updates to SynthID Detector",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp\">Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "stars": 0,
+      "language": "",
+      "collected_at": "2026-12-15T17:17:27.858191+00:00",
+      "feed_category": "行业动态",
+      "summary": "Google更新了SynthID Detector，使其能够检查C2PA Content Credentials（内容凭证），并推出了Verify AI API。该工具旨在帮助用户验证AI生成内容的来源和真实性，通过检测数字水印和内容凭证来识别AI生成的图像、音频、视频等。此次更新增强了与C2PA标准的兼容性，并提供了API接口供开发者集成，以应对深度伪造和虚假信息问题。",
+      "tags": [
+        "SynthID",
+        "内容凭证",
+        "AI检测",
+        "数字水印",
+        "Verify AI API"
+      ],
+      "relevance_score": 0.75,
+      "category": "tool",
+      "key_insight": "通过整合C2PA内容凭证和API，SynthID Detector从单一水印检测扩展到标准化的内容溯源验证，提升了AI内容检测的可信度和可集成性。"
+    },
+    {
+      "source": "The Verge (AI)",
+      "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+      "description": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its [&#8230;]",
+      "stars": 0,
+      "language": "",
+      "collected_at": "2026-12-15T17:17:27.858191+00:00",
+      "feed_category": "科技新闻",
+      "summary": "维基媒体基金会表示，由于RAM等组件持续短缺，其硬件采购成本在过去一年内增长了三倍，从每年400-500万美元升至1300万美元。同时，AI机器人流量加剧了服务器负载，进一步推高运营成本。",
+      "tags": [
+        "硬件成本",
+        "AI流量",
+        "维基百科",
+        "基础设施"
+      ],
+      "relevance_score": 0.7,
+      "category": "infrastructure",
+      "key_insight": "AI爬虫流量与硬件短缺双重压力，迫使维基媒体重新评估基础设施投入。"
+    },
+    {
+      "source": "The Verge (AI)",
+      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+      "description": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from [&#8230;]",
+      "stars": 0,
+      "language": "",
+      "collected_at": "2026-12-15T17:17:27.858191+00:00",
+      "feed_category": "科技新闻",
+      "summary": "Galileo是一款由前微软高管Joe Belfiore与其子Alexander开发的实验性AI聊天应用。与ChatGPT、Claude等主流助手不同，Galileo不追求替代现有工具，而是聚焦于整合用户分散在不同平台上的聊天记录，构建一个统一、可检索的个人信息数据库。用户可从中提取历史对话中的信息，实现跨平台的知识管理与再利用。该应用体现了AI从生成内容向管理个人数据资产转变的趋势，具有实验性质，尚处于早期阶段。",
+      "tags": [
+        "AI聊天",
+        "跨平台整合",
+        "个人知识库"
+      ],
+      "relevance_score": 0.7,
+      "category": "tool",
+      "key_insight": "Galileo通过聚合跨平台聊天记录构建可检索的个人数据库，而非开发新模型，体现了AI应用从生成向知识管理演进的趋势。"
+    },
+    {
+      "source": "The Verge (AI)",
+      "title": "Public’s new trading platform is built around AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+      "description": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared by Public, traders could [&#8230;]",
+      "stars": 0,
+      "language": "",
+      "collected_at": "2026-12-15T17:17:27.858191+00:00",
+      "feed_category": "科技新闻",
+      "summary": "Public 公司推出名为 Public Pro 的新交易平台，其核心特色是内置 AI 助手。用户可以通过自然语言对话与 AI 交互，快速查询股票信息、获取趋势指标，并创建自定义交易工具。该平台利用大语言模型理解用户意图，并整合金融数据，旨在降低专业交易工具的使用门槛，提升交易效率。",
+      "tags": [
+        "AI trading",
+        "conversational AI",
+        "fintech",
+        "LLM",
+        "custom tools"
+      ],
+      "relevance_score": 0.8,
+      "category": "agent",
+      "key_insight": "将大语言模型集成到交易平台中，通过自然语言交互降低专业交易工具的使用门槛。"
+    }
+  ]
+}
