@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-16-007",
+  "title": "Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.25108v1",
+  "collected_at": "2026-12-16T10:26:45.895135+00:00",
+  "summary": "针对持续模型合并中的任务遗忘问题，提出流式子空间跟踪（SST）方法。在合并-重建框架下，SST维护共享累积任务向量和每个参数矩阵的任务特定紧凑状态矩阵。新模型到达时，更新秩-r子空间并转换历史状态矩阵，确保早期任务向量能以低误差重建。实验证明SST在持续合并场景中显著优于现有方法。",
+  "tags": [
+    "continual learning",
+    "model merging",
+    "subspace tracking",
+    "task oblivion",
+    "streaming"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "通过流式子空间跟踪保持早期任务向量的可重建性，从根本上解决持续模型合并中的任务遗忘问题。"
+}

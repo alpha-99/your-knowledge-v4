@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-16-023",
+  "title": "Introducing Polly: Your AI Agent Engineer",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/introducing-polly-your-ai-agent-engineer",
+  "collected_at": "2026-12-16T10:26:45.895135+00:00",
+  "summary": "Polly 是 LangSmith 平台中新增的 AI 代理工程师，旨在帮助开发者调试追踪、分析对话并优化提示词，从而更快地交付更可靠的 AI 代理。它通过自动化分析 trace 和对话数据，定位问题根源，并提供改进建议，显著减少手动调试时间，提升代理开发效率。",
+  "tags": [
+    "AI Agent",
+    "调试",
+    "LangSmith"
+  ],
+  "relevance_score": 0.9,
+  "category": "agent",
+  "key_insight": "Polly 将 AI 代理的调试与优化过程自动化，使开发者能像拥有专属工程师一样快速迭代代理质量。"
+}

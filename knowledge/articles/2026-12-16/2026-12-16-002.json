@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-16-002",
+  "title": "It's Not Wasted Data: Difference in Training Data for Humans vs. AI",
+  "source": "Lobsters AI/ML",
+  "url": "https://www.namtao.com/it-s-not-wasted-data",
+  "collected_at": "2026-12-16T10:26:45.895135+00:00",
+  "summary": "文章探讨人类学习与AI训练在数据利用上的本质差异。人类通过少量样本即可泛化，依赖常识与因果推理；而AI依赖海量数据统计拟合，数据并非浪费，而是构建复杂表征的必要燃料。作者指出，人类数据具有高信息密度和语义结构，AI数据则需冗余覆盖以捕捉分布边缘。文章反思了当前AI训练范式对数据规模的依赖，并展望了结合人类先验与机器学习的混合路径。",
+  "tags": [
+    "训练数据",
+    "人类学习",
+    "泛化",
+    "数据效率",
+    "认知科学"
+  ],
+  "relevance_score": 0.75,
+  "category": "llm",
+  "key_insight": "人类与AI的数据利用差异本质在于先验知识，而非数据量本身。"
+}

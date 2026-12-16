@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-16-020",
+  "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+  "collected_at": "2026-12-16T10:26:45.895135+00:00",
+  "summary": "IBM Research 提出 RAD-TFM，一种鲁棒且领域自适应的表格基础模型。该模型通过预训练在多样化的表格数据上，并引入领域自适应机制，以应对表格数据分布偏移和噪声。RAD-TFM 采用对比学习与掩码重建相结合的训练策略，显著提升了对未见表格域的泛化能力。实验表明，在多个基准数据集上，其性能优于现有表格模型，尤其在数据稀缺和分布变化场景下表现稳健。该工作为表格数据的基础模型设计提供了新思路，强调鲁棒性与可迁移性。",
+  "tags": [
+    "表格基础模型",
+    "领域自适应",
+    "鲁棒性",
+    "预训练",
+    "IBM Research"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "通过领域自适应和鲁棒训练，表格基础模型能有效应对分布偏移，实现跨域泛化。"
+}

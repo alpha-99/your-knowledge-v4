@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-16-025",
+  "title": "How Gemini 4 is helping scientists accelerate their research",
+  "source": "Google AI Blog",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+  "collected_at": "2026-12-16T10:26:45.895135+00:00",
+  "summary": "Gemini 4是Google DeepMind推出的新一代多模态大模型，旨在加速科学研究。该模型整合文本、图像、视频及科学数据，能够帮助科学家快速分析文献、生成实验假设、预测分子结构并优化实验设计。在生物医学、材料科学等领域，Gemini 4通过跨模态推理和科学知识整合，显著缩短研究周期，提高发现效率，成为科研人员的重要辅助工具。",
+  "tags": [
+    "Gemini 4",
+    "多模态模型",
+    "科学加速"
+  ],
+  "relevance_score": 0.9,
+  "category": "llm",
+  "key_insight": "Gemini 4通过多模态推理能力，将AI从通用助手转变为科学研究的加速器。"
+}

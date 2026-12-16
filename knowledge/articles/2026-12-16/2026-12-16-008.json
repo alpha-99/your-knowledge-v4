@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-16-008",
+  "title": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.25099v1",
+  "collected_at": "2026-12-16T10:26:45.895135+00:00",
+  "summary": "CPGLM是一个模型无关的智能体原型，用于快速起草临床实践指南。它通过PICO引导的搜索获取研究，提取结构化试验证据，生成GRADE风格结果概况，识别最小重要差异（MID）和应答者阈值上下文，构建证据到决策记录，起草推荐意见，并在渲染指南前进行质量审查。设计将确定性临床逻辑（如推荐强度、结果分组、可追溯性检查）与语言模型任务（如提取、叙述注释、推荐文本、对抗性审查）分离。基准测试显示证据到推荐一致性检查通过率为100%，但MID使用率仅28.2%；回顾审计发现16个数字阈值记录中仅5个链接到推荐意见，表明部分检查仍需专家解释。该工作流展示了可审计起草的可行性，但MID上下文的自动利用仍待改进。",
+  "tags": [
+    "agentic workflow",
+    "clinical practice guidelines",
+    "minimally important difference",
+    "evidence-based medicine",
+    "LLM"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "通过将确定性临床逻辑与语言模型任务分离，CPGLM实现了证据到推荐意见的完全可追溯性，但MID上下文的自动识别与利用仍是薄弱环节。"
+}

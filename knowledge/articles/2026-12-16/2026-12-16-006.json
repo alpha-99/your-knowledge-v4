@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-16-006",
+  "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.25122v1",
+  "collected_at": "2026-12-16T10:26:45.895135+00:00",
+  "summary": "RoboRSIBench是一个用于评估具身智能体递归自我改进（RSI）能力的基准框架。它基于连续模拟环境，包含30个动态、时间关键且需移动操作的任务，覆盖厨房、生物实验室和超市三个领域，并组织成三层技能依赖DAG。采用两阶段Playground-Exam协议，分配6000控制步练习预算，通过分级重置反馈和版本快照隔离评估，对比Zero-Shot、Direct Practice和DAG Transfer两种代表性RSI智能体（EmbodiedEvo和RPent），旨在区分可转移能力增长与单任务过拟合，揭示自主练习何时产生可复用技能而非脆弱特化。",
+  "tags": [
+    "具身智能",
+    "递归自我改进",
+    "基准测试",
+    "泛化能力",
+    "强化学习"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "通过两阶段Playground-Exam协议和技能依赖DAG，RoboRSIBench有效区分了具身智能体的可转移能力增长与单任务轨迹记忆过拟合。"
+}

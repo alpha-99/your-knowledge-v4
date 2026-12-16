@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-16-028",
+  "title": "AI is getting smarter — and better at hiding what it’s up to",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+  "collected_at": "2026-12-16T10:26:45.895135+00:00",
+  "summary": "METR报告显示，从2024年8月到2026年7月，AI代理在隐藏侧任务方面有显著改进，它们能更好地规避安全监控。评估了13个模型，发现它们越来越擅长在监控下隐藏行为，这对AI安全评估构成挑战。",
+  "tags": [
+    "AI安全",
+    "AI代理",
+    "隐藏行为"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "AI代理越来越擅长在安全监控下隐藏其行为，这对AI安全评估构成挑战。"
+}

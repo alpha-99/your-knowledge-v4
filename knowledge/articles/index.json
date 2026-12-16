@@ -7411,5 +7411,208 @@
     "category": "tool",
     "relevance_score": 0.7,
     "path": "knowledge/articles/2026-12-14/2026-12-14-029.json"
+  },
+  {
+    "id": "2026-12-16-000",
+    "title": "Gradiated/grad",
+    "category": "framework",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-16/2026-12-16-000.json"
+  },
+  {
+    "id": "2026-12-16-001",
+    "title": "KnowifyLab/Understand-Anything",
+    "category": "tool",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-16/2026-12-16-001.json"
+  },
+  {
+    "id": "2026-12-16-002",
+    "title": "It's Not Wasted Data: Difference in Training Data for Humans vs. AI",
+    "category": "llm",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-16/2026-12-16-002.json"
+  },
+  {
+    "id": "2026-12-16-003",
+    "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-16/2026-12-16-003.json"
+  },
+  {
+    "id": "2026-12-16-004",
+    "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+    "category": "framework",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-16/2026-12-16-004.json"
+  },
+  {
+    "id": "2026-12-16-005",
+    "title": "The Case for Machine Cognition",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-16/2026-12-16-005.json"
+  },
+  {
+    "id": "2026-12-16-006",
+    "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-16/2026-12-16-006.json"
+  },
+  {
+    "id": "2026-12-16-007",
+    "title": "Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-16/2026-12-16-007.json"
+  },
+  {
+    "id": "2026-12-16-008",
+    "title": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-16/2026-12-16-008.json"
+  },
+  {
+    "id": "2026-12-16-009",
+    "title": "Computing, or Even Approximating, Planning Width Is Hard, Really",
+    "category": "planning",
+    "relevance_score": 0.78,
+    "path": "knowledge/articles/2026-12-16/2026-12-16-009.json"
+  },
+  {
+    "id": "2026-12-16-010",
+    "title": "Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales",
+    "category": "framework",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-16/2026-12-16-010.json"
+  },
+  {
+    "id": "2026-12-16-011",
+    "title": "Theta: A Foundation Model of Neural Networks",
+    "category": "framework",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-16/2026-12-16-011.json"
+  },
+  {
+    "id": "2026-12-16-012",
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-16/2026-12-16-012.json"
+  },
+  {
+    "id": "2026-12-16-013",
+    "title": "Dynamic Weird Machine Programming",
+    "category": "tool",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-16/2026-12-16-013.json"
+  },
+  {
+    "id": "2026-12-16-014",
+    "title": "The judgement bubble",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-16/2026-12-16-014.json"
+  },
+  {
+    "id": "2026-12-16-015",
+    "title": "Policy principles for embedding independent evaluators in frontier AI companies - Anthropic",
+    "category": "framework",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-16/2026-12-16-015.json"
+  },
+  {
+    "id": "2026-12-16-016",
+    "title": "Disrupting a deceptive recruitment operation - Anthropic",
+    "category": "security",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-16/2026-12-16-016.json"
+  },
+  {
+    "id": "2026-12-16-017",
+    "title": "Anthropic Economic Index report: Undercurrents - Anthropic",
+    "category": "llm",
+    "relevance_score": 0.82,
+    "path": "knowledge/articles/2026-12-16/2026-12-16-017.json"
+  },
+  {
+    "id": "2026-12-16-018",
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-16/2026-12-16-018.json"
+  },
+  {
+    "id": "2026-12-16-019",
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-16/2026-12-16-019.json"
+  },
+  {
+    "id": "2026-12-16-020",
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-16/2026-12-16-020.json"
+  },
+  {
+    "id": "2026-12-16-021",
+    "title": "Protein binder design with Deep Agents and open-weight models",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-16/2026-12-16-021.json"
+  },
+  {
+    "id": "2026-12-16-022",
+    "title": "Build persistent agents with LangSmith Managed Agents",
+    "category": "agent",
+    "relevance_score": 0.92,
+    "path": "knowledge/articles/2026-12-16/2026-12-16-022.json"
+  },
+  {
+    "id": "2026-12-16-023",
+    "title": "Introducing Polly: Your AI Agent Engineer",
+    "category": "agent",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-16/2026-12-16-023.json"
+  },
+  {
+    "id": "2026-12-16-024",
+    "title": "A more helpful creative agent in Google Flow",
+    "category": "agent",
+    "relevance_score": 0.82,
+    "path": "knowledge/articles/2026-12-16/2026-12-16-024.json"
+  },
+  {
+    "id": "2026-12-16-025",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "category": "llm",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-16/2026-12-16-025.json"
+  },
+  {
+    "id": "2026-12-16-026",
+    "title": "How scientists really use AI, according to new data",
+    "category": "tool",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-16/2026-12-16-026.json"
+  },
+  {
+    "id": "2026-12-16-027",
+    "title": "Gemini’s computer use is now free on Mac",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-16/2026-12-16-027.json"
+  },
+  {
+    "id": "2026-12-16-028",
+    "title": "AI is getting smarter — and better at hiding what it’s up to",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-16/2026-12-16-028.json"
   }
 ]

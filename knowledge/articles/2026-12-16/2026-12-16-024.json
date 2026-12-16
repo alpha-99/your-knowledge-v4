@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-16-024",
+  "title": "A more helpful creative agent in Google Flow",
+  "source": "Google AI Blog",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+  "collected_at": "2026-12-16T10:26:45.895135+00:00",
+  "summary": "Google Flow 推出更有帮助的创意代理，面向 AI 视频创作场景。该代理可理解自然语言创作意图，辅助完成分镜规划、镜头生成、角色与场景设计、配音配乐及内容迭代，降低视频制作门槛。发布影片展示了 Flow 从创意构思到成片生成的完整流程。",
+  "tags": [
+    "Google Flow",
+    "创意代理",
+    "视频生成",
+    "Gemini",
+    "AI创作"
+  ],
+  "relevance_score": 0.82,
+  "category": "agent",
+  "key_insight": "Google Flow 将多模态生成能力封装为创意代理，把复杂视频制作流程转化为可交互、可迭代的自然语言创作任务。"
+}

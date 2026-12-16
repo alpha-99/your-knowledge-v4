@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-16-016",
+  "title": "Disrupting a deceptive recruitment operation - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BRDZHb0E4X2VLY1lYM0RIRlZpYmtJV1VFeVJNcnRZdHlZV3AyWWRjWTFSeWFnWDFHSFlnbENNbzFnZ2ZYTjNIUzF0am40U0hIMmJmby1JN19yb1p1b1J3aFNzYmNVLTc4T2UtLVprV0xLZ1lzQnBweVRn?oc=5",
+  "collected_at": "2026-12-16T10:26:45.895135+00:00",
+  "summary": "Anthropic 披露了一起利用 AI 辅助的欺骗性招聘行动，攻击者通过虚假职位诱骗目标下载恶意软件或泄露敏感信息。该行动利用大语言模型生成逼真的话术和钓鱼邮件，以绕过传统安全检测。Anthropic 通过威胁情报分析、行为模式识别和协作调查，成功破坏了该行动的基础设施。文章强调了 AI 在网络安全中的双刃剑效应，并提出了针对此类 AI 增强型社会工程学攻击的检测与缓解策略。",
+  "tags": [
+    "AI安全",
+    "网络间谍",
+    "社会工程学",
+    "威胁情报",
+    "钓鱼攻击"
+  ],
+  "relevance_score": 0.9,
+  "category": "security",
+  "key_insight": "AI 增强了欺骗性招聘的隐蔽性和规模，防御需结合行为分析与 AI 驱动的检测机制。"
+}

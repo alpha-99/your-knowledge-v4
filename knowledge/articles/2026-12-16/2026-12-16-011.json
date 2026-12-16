@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-16-011",
+  "title": "Theta: A Foundation Model of Neural Networks",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.25075v1",
+  "collected_at": "2026-12-16T10:26:45.895135+00:00",
+  "summary": "Theta是一个以神经网络权重为输入的基础模型，采用Transformer自编码器架构（200M/1B/3B参数），在50,000个开源模型的170B权重token上无监督预训练。它能够将任意网络的权重压缩2倍到平滑可微的潜在空间，并从中解码回功能性权重。仅通过重建目标预训练，即具备权重嵌入、重建优化和潜在空间优化等能力，且更大模型在多数任务上表现更优。",
+  "tags": [
+    "foundation model",
+    "neural network compression",
+    "autoencoder",
+    "weight encoding",
+    "latent space optimization"
+  ],
+  "relevance_score": 0.75,
+  "category": "framework",
+  "key_insight": "将神经网络权重本身作为数据模态进行建模，通过自编码器在权重空间中学习通用表示，实现跨架构的模型压缩与优化。"
+}

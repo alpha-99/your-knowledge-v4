@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-16-004",
+  "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.25144v1",
+  "collected_at": "2026-12-16T10:26:45.895135+00:00",
+  "summary": "PokeBot是一个低成本框架，利用力探针和手机LiDAR，结合基础视觉模型恢复物体几何和运动，通过人类推动提供交互物理测量，实现系统识别，无需运动捕捉或机器人。在404次测试中，预测误差降低58-72%，并成功实现sim2real转移。",
+  "tags": [
+    "digital twin",
+    "physics",
+    "robotics"
+  ],
+  "relevance_score": 0.8,
+  "category": "framework",
+  "key_insight": "利用人类直觉和基础视觉模型，仅用单力传感器和手机即可创建物理准确的数字孪生。"
+}

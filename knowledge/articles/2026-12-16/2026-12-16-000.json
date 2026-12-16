@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-16-000",
+  "title": "Gradiated/grad",
+  "source": "github",
+  "url": "https://github.com/Gradiated/grad",
+  "collected_at": "2026-12-16T10:26:41.059990+00:00",
+  "summary": "Gradiated/grad 是一个面向开发者的开源后训练技术栈，旨在简化任务特定模型的训练、评估与部署流程。它提供了一套完整的工具链，支持从数据准备、微调训练到模型评估和上线发布的全生命周期管理，帮助开发者快速构建和迭代定制化模型，降低后训练门槛，提升模型交付效率。",
+  "tags": [
+    "post-training",
+    "fine-tuning",
+    "model-evaluation",
+    "developer-tools",
+    "open-source"
+  ],
+  "relevance_score": 0.85,
+  "category": "framework",
+  "key_insight": "通过统一的后训练技术栈，开发者可以无缝完成从训练到部署的闭环，加速任务特定模型的生产化落地。"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-16-021",
+  "title": "Protein binder design with Deep Agents and open-weight models",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models",
+  "collected_at": "2026-12-16T10:26:45.895135+00:00",
+  "summary": "该研究利用Deep Agents框架，结合开源权重模型Kimi K3和GLM-5.3，针对五种疾病靶点设计蛋白质结合剂。在小型靶点上，其性能常能与前沿闭源模型相媲美，展示了开源模型在科学发现任务中的潜力。通过LangSmith进行追踪与评估，验证了多智能体协作在蛋白质设计中的有效性。",
+  "tags": [
+    "蛋白质设计",
+    "Deep Agents",
+    "开源模型"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "开源权重模型配合Deep Agents框架，在蛋白质结合剂设计上可达到接近前沿闭源模型的性能，为科学发现提供了低成本替代方案。"
+}

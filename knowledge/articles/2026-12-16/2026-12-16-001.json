@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-16-001",
+  "title": "KnowifyLab/Understand-Anything",
+  "source": "github",
+  "url": "https://github.com/KnowifyLab/Understand-Anything",
+  "collected_at": "2026-12-16T10:26:41.059990+00:00",
+  "summary": "Understand-Anything 是一个将任意代码库转换为交互式知识图谱的工具，支持探索、搜索和问答。其核心理念是'能教学的图谱优于能 impress 的图谱'，强调知识传递而非视觉展示。该工具可集成 Claude Code、Codex、Cursor、Copilot、Gemini CLI 等主流 AI 编程助手，作为代码理解的增强层，帮助开发者通过图结构快速掌握复杂代码库的架构关系和模块依赖。",
+  "tags": [
+    "knowledge-graph",
+    "code-understanding",
+    "AI-coding-assistant",
+    "interactive-visualization",
+    "developer-tools"
+  ],
+  "relevance_score": 0.75,
+  "category": "tool",
+  "key_insight": "将代码转化为可交互的知识图谱，并与主流 AI 编程助手深度集成，实现'图谱即教学'的代码理解范式"
+}

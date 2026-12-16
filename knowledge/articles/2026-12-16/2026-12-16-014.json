@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-16-014",
+  "title": "The judgement bubble",
+  "source": "OpenAI Blog",
+  "url": "https://openai.com/index/the-judgement-bubble",
+  "collected_at": "2026-12-16T10:26:45.895135+00:00",
+  "summary": "文章探讨了即使拥有超级智能AI，人类判断仍不可或缺的原因。作者指出，AI提供的建议并非免费，其成本包括信任建立、责任归属、风险承担等，这些成本使得人类必须保留最终决策权。当AI能力超越人类时，人类判断的价值反而凸显，因为人类需要评估AI建议的可靠性、权衡潜在后果，并承担道德与法律责任。文章主张在AI时代，人类判断不应被取代，而应作为AI系统的必要补充，形成人机协作的决策模式。",
+  "tags": [
+    "human judgment",
+    "superintelligent AI",
+    "decision-making"
+  ],
+  "relevance_score": 0.8,
+  "category": "llm",
+  "key_insight": "即使超级智能AI能提供最优建议，人类判断仍因建议成本（信任、责任、风险）而成为不可或缺的决策环节。"
+}

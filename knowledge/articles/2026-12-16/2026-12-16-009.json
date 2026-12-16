@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-16-009",
+  "title": "Computing, or Even Approximating, Planning Width Is Hard, Really",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.25088v1",
+  "collected_at": "2026-12-16T10:26:45.895135+00:00",
+  "summary": "本文研究STRIPS规划宽度计算与近似。作者用参数化复杂性系统考察最优计划长度、目标原子数、前置/效果规模等自然限制下，判定宽度是否≤ω的复杂度，并分析宽度近似算法的可行性。结果表明，除少数例外，这些限制和近似策略均无法摆脱计算困难：规划宽度不仅精确计算困难，近似同样困难，因此不存在广泛适用的实用可解岛。",
+  "tags": [
+    "STRIPS规划",
+    "参数化复杂性",
+    "计算复杂性",
+    "规划宽度",
+    "近似算法"
+  ],
+  "relevance_score": 0.78,
+  "category": "planning",
+  "key_insight": "规划宽度在自然限制和近似意义下仍普遍困难，说明其计算瓶颈难以通过简单参数约束或近似绕过。"
+}

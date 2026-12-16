@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-16-013",
+  "title": "Dynamic Weird Machine Programming",
+  "source": "OpenAI Blog",
+  "url": "https://openai.com/index/dynamic-weird-machine-programming",
+  "collected_at": "2026-12-16T10:26:45.895135+00:00",
+  "summary": "OpenAI利用GPT-6（代号Cyber）结合动态怪异机器编程（Dynamic Weird Machine Programming）技术，对NGINX HTTP/2协议漏洞进行了自动化评估。该方法通过动态生成和变异测试用例，发现部分已知漏洞的实际可利用性高于此前评估。这表明LLM驱动的自动化安全分析能够更精准地识别复杂系统中的可利用缺陷，为漏洞评估和网络安全防御提供了新的技术路径。",
+  "tags": [
+    "LLM",
+    "漏洞评估",
+    "网络安全",
+    "NGINX",
+    "HTTP/2",
+    "自动化测试"
+  ],
+  "relevance_score": 0.75,
+  "category": "tool",
+  "key_insight": "LLM结合动态编程技术可显著提升复杂系统漏洞可利用性的评估精度，揭示部分已知缺陷的实际风险高于预期。"
+}

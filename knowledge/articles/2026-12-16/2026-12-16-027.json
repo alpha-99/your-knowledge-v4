@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-16-027",
+  "title": "Gemini’s computer use is now free on Mac",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+  "collected_at": "2026-12-16T10:26:45.895135+00:00",
+  "summary": "Google宣布其Gemini的computer use功能现已在macOS Gemini应用中免费提供。该功能允许AI在后台窗口中处理繁琐或重复性的桌面任务，如从PDF中提取规格并填写网页表单，同时用户可在聊天中实时预览操作过程。此举将原本可能付费的agentic能力免费化，显著降低桌面自动化AI的使用门槛，标志着AI代理从云端向本地操作系统的扩展。",
+  "tags": [
+    "Gemini",
+    "computer use",
+    "agent",
+    "macOS",
+    "免费"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "Google将Gemini的computer use功能免费开放给Mac用户，标志着AI代理从云端走向本地桌面自动化，降低使用门槛。"
+}
