@@ -49,12 +49,19 @@ jobs:
           # 每源采集上限（全局配置：统一作用于 GitHub + RSS，覆盖三档策略的默认值）
           # 注意：RSS 单个源可在 rss_sources.yaml 里配 limit 字段覆盖此全局值
           PER_SOURCE_LIMIT: "5"
-          # GitHub API rate limit 用仓库自带 token 提权
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # GitHub API rate limit 用仓库自带 token 提权。
+          # 必须用 github.token 上下文：secrets 上下文里没有 GITHUB_TOKEN，
+          # 写成 ${{ secrets.GITHUB_TOKEN }} 会解析成空字符串，反而把 Actions
+          # 注入的 GITHUB_TOKEN 覆盖成空 → Search API 掉到未认证的 10 次/分钟，
+          # stargazers 端点 401，star 增速排序整个失效。
+          GITHUB_TOKEN: ${{ github.token }}
           # star 增速排序(stargazers 端点)需要的自建 classic PAT。
           # 注意不能用 secrets.GITHUB_TOKEN：它只作用于当前仓库，访问别人的
           # 公开仓库会 403。未配置时该功能自动退化为按累计星数排序。
-          GITHUB_PAT: ${{ secrets.GITHUB_PAT }}
+          # 名字必须是 GH_PAT：仓库级 secret 名不能以 GITHUB_ 开头
+          # （Actions 保留该前缀），建 GITHUB_PAT 会报
+          # "Secret names must not start with GITHUB_"。
+          GH_PAT: ${{ secrets.GH_PAT }}
           # RSS 多源采集：显式开启，全局每源上限取 plan 的 per_source_limit（与 GitHub 同一变量）
           # 两层配置：源级 limit 优先 → 未配置回退全局；源数×每源上限 ≈ 总条数
           RSS_ENABLED: "1"

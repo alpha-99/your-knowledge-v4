@@ -73,16 +73,53 @@ def github_enabled() -> bool:
 
 # GitHub Actions 自动注入的 GITHUB_TOKEN 只作用于当前仓库，访问别人的公开仓库
 # 会 403 "Resource not accessible by personal access token"（已实测）。
-# 所以优先读自建的 classic PAT（GITHUB_PAT），Actions 里作为 secret 注入。
-_TOKEN_ENVS = ("GITHUB_PAT", "GITHUB_TOKEN")
+# 所以优先读自建的 classic PAT，Actions 里作为 secret 注入。
+#
+# 注意：仓库级 secret/variable 名**不能以 GITHUB_ 开头**（Actions 保留该前缀，
+# 与内置的 GITHUB_TOKEN 等环境变量区分），创建时会直接报
+# "Secret names must not start with GITHUB_"。所以 secret 叫 GH_PAT，
+# GITHUB_PAT 只作为本地 .env 的历史别名保留。
+_PAT_ENVS = ("GH_PAT", "GITHUB_PAT")
+_TOKEN_ENVS = _PAT_ENVS + ("GITHUB_TOKEN",)
+_ACTIONS_TOKEN_ENV = "GITHUB_TOKEN"
+_PAT_ENV = _PAT_ENVS[0]
+
+# 401/403 的通用结论：认证不足。区分"完全没 token"和"只有 Actions 的 token"，
+# 否则运维只会看到"star 增速不可用"，无从下手。
+_AUTH_HINT = (
+    f"；认证不足（401/403）通常是缺少 {_PAT_ENV}，或用的是只作用于本仓库的 "
+    "GITHUB_TOKEN——后者访问别人的公开仓库一律 403"
+)
+
+_warned: set[str] = set()
+
+
+def _warn_once(key: str, message: str) -> None:
+    """同一类告警只打印一次。
+
+    未认证/认证不足时每个仓库、每条 velocity 查询都会失败一次，
+    逐条打印会把真正的信息淹没掉。
+    """
+    if key in _warned:
+        return
+    _warned.add(key)
+    print(message)
 
 
 def _token() -> str:
-    """读取 API 认证 token，GITHUB_PAT 优先于 GITHUB_TOKEN"""
+    """读取 API 认证 token，GH_PAT 优先于 GITHUB_TOKEN（含历史别名 GITHUB_PAT）"""
     for name in _TOKEN_ENVS:
         val = os.getenv(name, "").strip()
         if val:
             return val
+    return ""
+
+
+def _token_source() -> str:
+    """当前生效的 token 来自哪个环境变量（仅用于日志定位，不返回 token 本身）"""
+    for name in _TOKEN_ENVS:
+        if os.getenv(name, "").strip():
+            return name
     return ""
 
 
@@ -384,6 +421,11 @@ def stars_gained_since(repo: str, days: int,
     由调用方决定退化策略（本模块退化为按累计星数排序）。
     """
     if not _has_token():
+        _warn_once(
+            "no_token",
+            f"[GitHubCollector] ⚠️ 未配置 {_PAT_ENV} / GITHUB_TOKEN，"
+            "star 增速排序不可用（stargazers 端点要求认证）",
+        )
         return None
 
     since = ((now or datetime.now(timezone.utc)) - timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -395,7 +437,12 @@ def stars_gained_since(repo: str, days: int,
         ) as resp:
             link = resp.headers.get("Link", "")
     except urllib.error.HTTPError as e:
-        print(f"[GitHubCollector] stargazers 失败 {repo}: HTTP {e.code} {e.reason}")
+        hint = _AUTH_HINT if e.code in (401, 403) else ""
+        _warn_once(
+            f"http_{e.code}",
+            f"[GitHubCollector] ⚠️ stargazers 失败 {repo}: "
+            f"HTTP {e.code} {e.reason}{hint}",
+        )
         return None
     except Exception as e:
         print(f"[GitHubCollector] stargazers 失败 {repo}: {type(e).__name__}: {e}")
@@ -431,8 +478,18 @@ def rank_by_velocity(items: list[dict], days: int = 7) -> list[dict]:
 
     scored.sort(key=lambda p: p[0], reverse=True)
     if degraded:
-        print("[GitHubCollector] star 增速不可用（缺少 GITHUB_TOKEN 或请求失败），"
-              "退化为按累计星数排序")
+        src = _token_source()
+        if src == _ACTIONS_TOKEN_ENV:
+            reason = (
+                "只有 Actions 注入的 GITHUB_TOKEN，它只作用于本仓库，"
+                "访问别人的公开仓库会 403；请在仓库 Settings → Secrets and variables → "
+                f"Actions 里配置自建 classic PAT（名字 {_PAT_ENV}，勾 public_repo scope）"
+            )
+        elif not src:
+            reason = f"未配置 {_PAT_ENV} / GITHUB_TOKEN"
+        else:
+            reason = f"{_PAT_ENV} 已配置但 stargazers 请求仍失败"
+        print(f"[GitHubCollector] ⚠️ star 增速不可用（{reason}），退化为按累计星数排序")
     else:
         top = [(it.get("full_name"), d) for d, it in scored[:5]]
         print(f"[GitHubCollector] 近 {days} 天 star 增速 top5: "

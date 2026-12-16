@@ -49,6 +49,13 @@ def _reset_min_stars(monkeypatch):
     monkeypatch.setattr(gc, "_config_min_stars", gc._DEFAULT_MIN_STARS)
 
 
+@pytest.fixture(autouse=True)
+def _reset_warn_once(monkeypatch):
+    """_warn_once 的去重集合是模块级状态，测试之间必须清空"""
+    import workflows.github_collector as gc
+    monkeypatch.setattr(gc, "_warned", set())
+
+
 # ============================================================
 # build_query
 # ============================================================
@@ -495,22 +502,110 @@ class TestTokenPrecedence:
 
     def test_prefers_pat(self, monkeypatch):
         import workflows.github_collector as gc
-        monkeypatch.setenv("GITHUB_PAT", "pat")
+        monkeypatch.setenv("GH_PAT", "pat")
         monkeypatch.setenv("GITHUB_TOKEN", "actions")
         assert gc._token() == "pat"
 
     def test_falls_back_to_actions_token(self, monkeypatch):
         import workflows.github_collector as gc
-        monkeypatch.setenv("GITHUB_PAT", "")
+        monkeypatch.setenv("GH_PAT", "")
         monkeypatch.setenv("GITHUB_TOKEN", "actions")
         assert gc._token() == "actions"
 
     def test_no_token_at_all(self, monkeypatch):
         import workflows.github_collector as gc
-        monkeypatch.delenv("GITHUB_PAT", raising=False)
+        monkeypatch.delenv("GH_PAT", raising=False)
         monkeypatch.delenv("GITHUB_TOKEN", raising=False)
         assert gc._token() == ""
         assert gc._has_token() is False
+
+    def test_source_reports_pat_first(self, monkeypatch):
+        import workflows.github_collector as gc
+        monkeypatch.setenv("GH_PAT", "pat")
+        monkeypatch.setenv("GITHUB_TOKEN", "actions")
+        assert gc._token_source() == "GH_PAT"
+
+    def test_source_reports_actions_token_without_pat(self, monkeypatch):
+        import workflows.github_collector as gc
+        monkeypatch.setenv("GH_PAT", "")
+        monkeypatch.setenv("GITHUB_TOKEN", "actions")
+        assert gc._token_source() == "GITHUB_TOKEN"
+
+    def test_source_empty_when_no_token(self, monkeypatch):
+        import workflows.github_collector as gc
+        monkeypatch.delenv("GH_PAT", raising=False)
+        monkeypatch.delenv("GITHUB_TOKEN", raising=False)
+        assert gc._token_source() == ""
+
+    def test_whitespace_is_not_a_source(self, monkeypatch):
+        """CI 把 GITHUB_TOKEN 覆盖成空串时，不应被当成已认证"""
+        import workflows.github_collector as gc
+        monkeypatch.setenv("GH_PAT", "   ")
+        monkeypatch.setenv("GITHUB_TOKEN", "")
+        assert gc._token_source() == ""
+        assert gc._has_token() is False
+
+    def test_legacy_github_pat_alias_still_works(self, monkeypatch):
+        """本地 .env 里旧的 GITHUB_PAT 仍被识别"""
+        import workflows.github_collector as gc
+        monkeypatch.delenv("GH_PAT", raising=False)
+        monkeypatch.setenv("GITHUB_PAT", "legacy")
+        assert gc._token() == "legacy"
+        assert gc._token_source() == "GITHUB_PAT"
+
+    def test_gh_pat_wins_over_legacy_alias(self, monkeypatch):
+        import workflows.github_collector as gc
+        monkeypatch.setenv("GH_PAT", "new")
+        monkeypatch.setenv("GITHUB_PAT", "legacy")
+        assert gc._token() == "new"
+
+    def test_primary_pat_env_does_not_use_reserved_prefix(self):
+        """回归守卫：Actions 保留 GITHUB_ 前缀，仓库级 secret 名不能用它。
+
+        曾经把 secret 命名成 GITHUB_PAT，GitHub 直接报
+        "Secret names must not start with GITHUB_"，那行配置永远是空串，
+        velocity 全程空转。这里约束的是"Actions 里该建的那个名字"。
+        """
+        import workflows.github_collector as gc
+        assert not gc._PAT_ENV.startswith("GITHUB_")
+
+
+class TestWarnOnce:
+    """认证不足时的提示：可操作、且不刷屏"""
+
+    def test_same_key_prints_only_once(self, capsys):
+        import workflows.github_collector as gc
+        gc._warn_once("k", "msg")
+        gc._warn_once("k", "msg")
+        assert capsys.readouterr().out.count("msg") == 1
+
+    def test_distinct_keys_both_print(self, capsys):
+        import workflows.github_collector as gc
+        gc._warn_once("a", "A")
+        gc._warn_once("b", "B")
+        out = capsys.readouterr().out
+        assert "A" in out and "B" in out
+
+    def test_missing_token_warns_once_across_repos(self, monkeypatch, capsys):
+        """未认证时每个仓库都会失败一次，日志里只能出现一条提示"""
+        import workflows.github_collector as gc
+        monkeypatch.delenv("GH_PAT", raising=False)
+        monkeypatch.delenv("GITHUB_TOKEN", raising=False)
+        for repo in ("a/b", "c/d", "e/f"):
+            assert gc.stars_gained_since(repo, 7) is None
+        out = capsys.readouterr().out
+        assert out.count("未配置 GH_PAT") == 1
+
+    def test_velocity_degrade_tells_operator_to_set_pat(self, monkeypatch, capsys):
+        """只有 Actions token 时，退化日志要直接指出该配 GH_PAT"""
+        import workflows.github_collector as gc
+        monkeypatch.delenv("GH_PAT", raising=False)
+        monkeypatch.setenv("GITHUB_TOKEN", "actions")
+        monkeypatch.setattr(gc, "stars_gained_since",
+                           lambda repo, days, now=None: None)
+        ranked = gc.rank_by_velocity([_repo("a/b", 1), _repo("c/d", 2)], 7)
+        assert [r["full_name"] for r in ranked] == ["a/b", "c/d"]
+        assert "GH_PAT" in capsys.readouterr().out
 
 
 class TestToSource:

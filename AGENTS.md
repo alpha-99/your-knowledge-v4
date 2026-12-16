@@ -171,10 +171,15 @@ python patterns/supervisor.py "采集并分析今天的 AI 领域进展"
 **star 增速的前提**：`velocity: true` 依赖 `stargazers` 端点，该端点要求认证
 （未认证返回 `401 Requires authentication`）。
 
-⚠️ **必须用自建 classic PAT**（`GITHUB_PAT`，勾 `public_repo` scope）。
+⚠️ **必须用自建 classic PAT**（`GH_PAT`，勾 `public_repo` scope）。
 GitHub Actions 自动注入的 `GITHUB_TOKEN` 只作用于当前仓库，访问别人的公开仓库会
 `403 Resource not accessible by personal access token`（已实测）；fine-grained PAT
 同理，它只能访问创建时勾选的仓库。无可用 token 时自动退化为按累计星数，不报错。
+
+> 为什么叫 `GH_PAT` 而不是 `GITHUB_PAT`：仓库级 secret / variable 名**不能以
+> `GITHUB_` 开头**（Actions 保留该前缀），创建时会报
+> `Secret names must not start with GITHUB_`。`GITHUB_PAT` 仍作为本地 `.env`
+> 的历史别名被识别，但 Actions 里建不出来。
 
 **跨天去重复用 `knowledge/articles/index.json`**，不必打开任何文章文件：
 GitHub 条目的 `title` 就是 `owner/repo`，`id` 前 10 位是采集日期。去重另有同批次内
@@ -182,7 +187,7 @@ GitHub 条目的 `title` 就是 `owner/repo`，`id` 前 10 位是采集日期。
 
 | 环境变量 | 含义 | 默认 |
 |---------|------|------|
-| `GITHUB_PAT` | 自建 classic PAT（`public_repo` scope），star 增速排序用；优先于 `GITHUB_TOKEN` | 未设置 |
+| `GH_PAT` | 自建 classic PAT（`public_repo` scope），star 增速排序用；优先于 `GITHUB_TOKEN`。不能作为 Actions secret 名 `GITHUB_PAT`（`GITHUB_` 前缀被保留），故用 `GH_PAT`；本地 `.env` 仍认 `GITHUB_PAT` 别名 | 未设置 |
 | `GITHUB_MIN_STARS` | star 数下限，低于它的仓库不采；覆盖 yaml 顶层的 `min_stars` | 未设置 |
 | `GITHUB_DEDUP_TTL_DAYS` | `0`=永久去重；`N`=早于 N 天采过的仓库重新可采 | `0` |
 | `GITHUB_OVERSAMPLE` | 去重前多抓的余量，保证去重后仍凑够 limit | `6` |
