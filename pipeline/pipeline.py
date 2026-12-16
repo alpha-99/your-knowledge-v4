@@ -89,6 +89,11 @@ async def run_pipeline(publish: bool = True) -> list[dict]:
             max_iter = current_plan.get("max_iterations", 3)
             passed = "通过" if node_output["review_passed"] else "未通过"
             logger.info(f"[Pipeline] review: {passed} ({node_output.get('iteration', '?')}/{max_iter})")
+        if node_output.get("needs_human_review"):
+            logger.warning(
+                "[Pipeline] ⚠️ 审核循环耗尽，本批条目为降级放行（未经审核门槛），"
+                "原文已留档 knowledge/pending_review/，建议人工抽查"
+            )
 
     articles = final_state.get("articles", [])
     cost = final_state.get("cost_tracker", {}).get("total_cost_yuan", 0)

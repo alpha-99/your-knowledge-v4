@@ -6,13 +6,14 @@ LangGraph 工作流编排 — 知识库采集→分析→整理→审核→保�
                                       │
                                       ├── (未通过, iter < 3)  → revise → review (循环)
                                       │
-                                      └── (未通过, iter >= 3) → human_flag → END
+                                      └── (未通过, iter >= 3) → human_flag → organize → END
+                                                              ↑ 留档后降级放行
 
   plan → sources → analyses → review ─[pass]→ organize → END
                                   ↓
                                 revise → review（循环）
                                   ↓[>max]
-                                human_flag → END                                    
+                                human_flag → organize → END
 """
 
 import sys
@@ -38,7 +39,7 @@ def route_after_review(state: KBState) -> str:
     根据 review_passed 和 iteration 决定下一步:
       - 通过                      → organize (最终整理后进入 save)
       - 不通过 且 iteration < 3   → revise  (调用 LLM 修正后重新审核)
-      - 不通过 且 iteration >= 3  → human_flag (标记人工处理)
+      - 不通过 且 iteration >= 3  → human_flag (留档 + 降级放行，继续进 organize)
     """
     plan = state.get("plan", {}) or {}
     max_iter = int(plan.get("max_iterations", 3))
@@ -86,9 +87,11 @@ def build_graph() -> StateGraph:
 
     graph.add_edge("revise", "review")
 
-    # 两个终点
+    # human_flag 不是终点：留档后把条目交回 organize 正常产出。
+    # 早期这里是 human_flag → END，审核循环没跑过就把当天整批条目丢弃，
+    # 实测导致整天 0 条入库（见 2026-12-15 的运行日志）。
+    graph.add_edge("human_flag", "organize")
     graph.add_edge("organize", END)
-    graph.add_edge("human_flag", END)
 
     # 【修改】入口从 "collect" 改为 "plan"
     graph.set_entry_point("plan")
@@ -152,7 +155,7 @@ if __name__ == "__main__":
                 print(f"  修订 analyses: {len(analyses)} 条（将重新进入审核）")
 
             elif node_name == "human_flag":
-                print(f"  [需人工处理] 自动修订已达上限")
+                print(f"  [需人工处理] 自动修订已达上限，已留档后降级放行")
 
             elif node_name == "save":
                 print(f"  已保存到 knowledge/articles/{{YYYY-MM-DD}}/")
