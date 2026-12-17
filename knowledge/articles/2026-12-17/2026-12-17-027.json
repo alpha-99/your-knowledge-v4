@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-17-027",
+  "title": "Google scraps plan to force schools to allow AI summaries to use search",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+  "collected_at": "2026-12-17T03:42:02.639476+00:00",
+  "summary": "Google 与美国联邦贸易委员会（FTC）达成和解，撤销此前要求学校版搜索产品强制启用 AI 概览（AI Overviews）等功能的政策。Google 教育副总裁 Chris Phillips 宣布，学校管理员将很快可以选择使用不包含 AI 概览的搜索版本。此举回应了 FTC 对教育环境中 AI 功能可能带来的隐私与公平性担忧，体现了科技公司在教育领域部署生成式 AI 时需兼顾监管合规与用户选择权。",
+  "tags": [
+    "AI搜索",
+    "教育科技",
+    "FTC监管",
+    "政策合规"
+  ],
+  "relevance_score": 0.7,
+  "category": "tool",
+  "key_insight": "监管压力迫使 Google 在教育场景放弃强制 AI 摘要，转向用户可选模式，凸显 AI 功能落地需平衡创新与合规。"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-17-018",
+  "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/tokenizers-v1-release",
+  "collected_at": "2026-12-17T03:42:02.639476+00:00",
+  "summary": "Hugging Face 发布 tokenizers v1.0.0，这是其 Rust 实现的 tokenizer 库的稳定版本。该版本在性能上大幅提升，通过优化算法和内存使用，实现更快的分词速度。同时，它修复了多个与 Unicode 规范化、预分词规则相关的正确性问题，确保与原始实现行为一致。v1.0.0 还扩展了对更多模型架构（如 GPT-2、Llama、BERT 等）的支持，并提供了更友好的 Python 和 Node.js 绑定，使得跨语言使用更加便捷。此版本标志着 tokenizers 库从实验性走向生产就绪，为大规模语言模型训练和推理提供可靠基础。",
+  "tags": [
+    "tokenizer",
+    "HuggingFace",
+    "Rust",
+    "性能优化",
+    "NLP"
+  ],
+  "relevance_score": 0.85,
+  "category": "framework",
+  "key_insight": "tokenizers v1.0.0 通过 Rust 重写和算法优化，在保证正确性的前提下显著提升分词速度，成为 LLM 训练和推理的关键基础设施。"
+}

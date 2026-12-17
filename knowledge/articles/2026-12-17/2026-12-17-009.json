@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-17-009",
+  "title": "RAAP: A Resource-Aware Adaptive Prediction System for Event-Structured Dynamic Interactions -- Evidence from Battle-Royale Fight Prediction",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.25746v1",
+  "collected_at": "2026-12-17T03:42:02.639476+00:00",
+  "summary": "RAAP是一个资源感知的自适应预测系统，面向事件结构动态交互场景。它通过事件感知log-odds校正（R2e）提升基础预测器性能，将教师模型蒸馏为轻量学生模型，并采用置信度门控策略动态决定是否等待下一次观测。在Apex Legends战斗预测中，RAAP在多个等待惩罚参数下显著优于固定采样策略，且置信度边际是一阶因素，继续项作为保护栏和路由器。",
+  "tags": [
+    "事件驱动预测",
+    "自适应采样",
+    "模型蒸馏"
+  ],
+  "relevance_score": 0.8,
+  "category": "framework",
+  "key_insight": "通过事件感知校正和置信度门控策略，RAAP在资源受限下实现了预测精度与等待成本的动态平衡。"
+}

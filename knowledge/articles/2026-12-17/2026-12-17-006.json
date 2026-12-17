@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-17-006",
+  "title": "ResLorB: Residual Connections with Nonlinear Low-rank Branches",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.25762v1",
+  "collected_at": "2026-12-17T03:42:02.639476+00:00",
+  "summary": "ResLorB 针对深层 Transformer 的残差连接设计，在每个块输入端加入轻量非线性低秩分支，实现可学习的神经元级交互。相比整隐藏状态连接或固定坐标交互，它仅增加约1%参数和少量延迟，无需特殊优化。实验显示，在 DeepSeek-V3 风格模型上，9B 规模训练 LM 损失降低0.011、下游平均提升2%，3B 规模约提升1%，并可与 mHC 等多状态架构组合进一步增益。",
+  "tags": [
+    "Transformer架构",
+    "残差连接",
+    "低秩分支",
+    "LLM训练优化"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "在残差路径中引入可学习低秩非线性分支，能以极小开销增强跨层信息交互并稳定提升大模型性能。"
+}

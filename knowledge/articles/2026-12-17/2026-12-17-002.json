@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-17-002",
+  "title": "CubeSA: Token-Level Sparse Attention for Multimodal Diffusion Transformers",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.25814v1",
+  "collected_at": "2026-12-17T03:42:02.639476+00:00",
+  "summary": "CubeSA是一种面向预训练多模态扩散Transformer（DiTs）的token级稀疏注意力框架。针对全时空注意力二次方开销问题，它将局部时空查询分组为立方体，共享动态选择的独立键列表，从而摊销键值内存流量和评分成本，同时为每个查询评估不同权重。键通过低秩索引器在线选择，并利用逐层自蒸馏校准，无需反向传播骨干网络。在联合视听生成、图像/参考条件任务及少步调度中，实现1.40-1.63倍实测DiT加速，视听PSNR较动态BF16块稀疏提升2.7-5.7 dB，在128个保留视听片段中赢得119个。",
+  "tags": [
+    "稀疏注意力",
+    "扩散Transformer",
+    "多模态生成",
+    "加速推理",
+    "视听生成"
+  ],
+  "relevance_score": 0.85,
+  "category": "framework",
+  "key_insight": "通过立方体分组共享键选择，在保持逐查询权重差异的同时摊销内存访问，实现token级稀疏注意力的高效GPU利用。"
+}

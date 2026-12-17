@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-17-007",
+  "title": "Multi-objective molecular inverse design through weighted and autonomous preference optimization",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.25761v1",
+  "collected_at": "2026-12-17T03:42:02.639476+00:00",
+  "summary": "该研究提出一种用于生成式分子逆向设计的框架，通过加权偏好平衡竞争性属性。权重控制分子比较的组合方式，直接用于偏好优化，将设计优先级转化为训练信号，使模型在追求多个目标时避免单一属性过度损失。实验证明加权偏好能引导生成属性分布，并缓解因严格目标导致的分子独特性损失，涵盖药物样分子、二氧化碳结合化合物和含能材料体系。此外，权重可根据目标自动更新，动态调整训练中的目标平衡，为多目标分子设计提供结构化偏好优化方法。",
+  "tags": [
+    "多目标优化",
+    "分子逆向设计",
+    "偏好优化",
+    "生成模型"
+  ],
+  "relevance_score": 0.75,
+  "category": "framework",
+  "key_insight": "通过可调权重将多目标设计偏好转化为直接偏好优化的训练信号，实现分子属性的平衡与自主调整。"
+}

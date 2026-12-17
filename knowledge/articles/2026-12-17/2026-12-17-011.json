@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-17-011",
+  "title": "ADAPT-M: Adaptive Observation-Conditioned Priors for Multi-Task Robotic Manipulation",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.25728v1",
+  "collected_at": "2026-12-17T03:42:02.639476+00:00",
+  "summary": "ADAPT-M提出一种自适应先验的条件变分自编码器（CVAE）动作头，用于多任务机器人操作。传统ACT-style CVAE头使用固定、与观测无关的潜在先验，导致训练与推理不匹配。ADAPT-M通过从可部署观测中预测潜在统计量，构建自适应先验，在固定后验和解码器下，将期望后验-先验KL散度分解为不可约条件信息项和可约先验近似项，并证明包含固定先验的自适应先验族能达到更小KL。仅改变先验，LIBERO上SFT成功率从94.8%提升至97.5%，RoboTwin2.0从58.3%提升至65.8%；冻结自适应先验策略后残差细化达98.6%和79.5%，步骤数减少16.2%，且无需真机微调即可迁移至物理双臂平台。在匹配预算下，自适应先验头优于扩散、流匹配和归一化流头，表明其作为VLA动作头具有竞争力和可扩展性。",
+  "tags": [
+    "CVAE",
+    "机器人操作",
+    "VLA",
+    "自适应先验",
+    "动作生成"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "通过将CVAE动作头的潜在先验从固定改为观测条件自适应，可消除训练-推理不匹配，显著提升多任务机器人操作的成功率与效率。"
+}

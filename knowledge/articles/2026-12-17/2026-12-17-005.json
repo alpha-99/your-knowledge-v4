@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-17-005",
+  "title": "PPOC-LL: Prototype Learning-based Progressive Offset Correction for Landmark Localization in Medical Images",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.25765v1",
+  "collected_at": "2026-12-17T03:42:02.639476+00:00",
+  "summary": "PPOC-LL提出基于原型学习的渐进式偏移校正框架，用于医学图像解剖关键点定位。方法通过多尺度动态感知从共享特征金字塔逐步采样关键点中心补丁，实现由粗到精校正，避免重复全局特征提取；利用可学习关键点原型匹配局部特征估计偏移，并加入误差感知可靠性正则化约束匹配置信度与实际误差一致。在三个数据集上优于全监督方法，CE-Test1/2达1.09/1.43 mm，FHU 7.34像素，IUGC 12.28像素。",
+  "tags": [
+    "医学图像分析",
+    "关键点定位",
+    "原型学习",
+    "渐进式偏移校正",
+    "监督学习"
+  ],
+  "relevance_score": 0.82,
+  "category": "framework",
+  "key_insight": "通过共享特征金字塔上的渐进式局部采样与原型匹配，可在低计算开销下实现高精度医学解剖关键点定位。"
+}

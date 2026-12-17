@@ -7614,5 +7614,208 @@
     "category": "agent",
     "relevance_score": 0.8,
     "path": "knowledge/articles/2026-12-16/2026-12-16-028.json"
+  },
+  {
+    "id": "2026-12-17-000",
+    "title": "Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms",
+    "category": "cryptography",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-17/2026-12-17-000.json"
+  },
+  {
+    "id": "2026-12-17-001",
+    "title": "It's Not Wasted Data: Difference in Training Data for Humans vs. AI",
+    "category": "llm",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-17/2026-12-17-001.json"
+  },
+  {
+    "id": "2026-12-17-002",
+    "title": "CubeSA: Token-Level Sparse Attention for Multimodal Diffusion Transformers",
+    "category": "framework",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-17/2026-12-17-002.json"
+  },
+  {
+    "id": "2026-12-17-003",
+    "title": "What Is in a Likelihood? Format, Confidence and Knowledge in Models of Human Behaviour",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-17/2026-12-17-003.json"
+  },
+  {
+    "id": "2026-12-17-004",
+    "title": "Sensitive Data Retrieval and Transfer in Agents: The Role of Additional Tool Parameters",
+    "category": "agent",
+    "relevance_score": 0.92,
+    "path": "knowledge/articles/2026-12-17/2026-12-17-004.json"
+  },
+  {
+    "id": "2026-12-17-005",
+    "title": "PPOC-LL: Prototype Learning-based Progressive Offset Correction for Landmark Localization in Medical Images",
+    "category": "framework",
+    "relevance_score": 0.82,
+    "path": "knowledge/articles/2026-12-17/2026-12-17-005.json"
+  },
+  {
+    "id": "2026-12-17-006",
+    "title": "ResLorB: Residual Connections with Nonlinear Low-rank Branches",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-17/2026-12-17-006.json"
+  },
+  {
+    "id": "2026-12-17-007",
+    "title": "Multi-objective molecular inverse design through weighted and autonomous preference optimization",
+    "category": "framework",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-17/2026-12-17-007.json"
+  },
+  {
+    "id": "2026-12-17-008",
+    "title": "An evidence-traceable knowledge graph of dengue research cases",
+    "category": "framework",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-17/2026-12-17-008.json"
+  },
+  {
+    "id": "2026-12-17-009",
+    "title": "RAAP: A Resource-Aware Adaptive Prediction System for Event-Structured Dynamic Interactions -- Evidence from Battle-Royale Fight Prediction",
+    "category": "framework",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-17/2026-12-17-009.json"
+  },
+  {
+    "id": "2026-12-17-010",
+    "title": "Numeral Base Determines the Fourier Features of Language Models",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-17/2026-12-17-010.json"
+  },
+  {
+    "id": "2026-12-17-011",
+    "title": "ADAPT-M: Adaptive Observation-Conditioned Priors for Multi-Task Robotic Manipulation",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-17/2026-12-17-011.json"
+  },
+  {
+    "id": "2026-12-17-012",
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-17/2026-12-17-012.json"
+  },
+  {
+    "id": "2026-12-17-013",
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "category": "tool",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-17/2026-12-17-013.json"
+  },
+  {
+    "id": "2026-12-17-014",
+    "title": "Dynamic Weird Machine Programming",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-17/2026-12-17-014.json"
+  },
+  {
+    "id": "2026-12-17-015",
+    "title": "Advancing the Model Hardware Standard with Arm - Anthropic",
+    "category": "framework",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-17/2026-12-17-015.json"
+  },
+  {
+    "id": "2026-12-17-016",
+    "title": "Policy principles for embedding independent evaluators in frontier AI companies - Anthropic",
+    "category": "safety",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-17/2026-12-17-016.json"
+  },
+  {
+    "id": "2026-12-17-017",
+    "title": "Active concealment of information - Anthropic Alignment Blog",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-17/2026-12-17-017.json"
+  },
+  {
+    "id": "2026-12-17-018",
+    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "category": "framework",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-17/2026-12-17-018.json"
+  },
+  {
+    "id": "2026-12-17-019",
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-17/2026-12-17-019.json"
+  },
+  {
+    "id": "2026-12-17-020",
+    "title": "How we built raven-1 to evaluate million-token agent trajectories",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-17/2026-12-17-020.json"
+  },
+  {
+    "id": "2026-12-17-021",
+    "title": "raven-1: a model for evaluating agent trajectories",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-17/2026-12-17-021.json"
+  },
+  {
+    "id": "2026-12-17-022",
+    "title": "Protein binder design with Deep Agents and open-weight models",
+    "category": "agent",
+    "relevance_score": 0.82,
+    "path": "knowledge/articles/2026-12-17/2026-12-17-022.json"
+  },
+  {
+    "id": "2026-12-17-023",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-17/2026-12-17-023.json"
+  },
+  {
+    "id": "2026-12-17-024",
+    "title": "A more helpful creative agent in Google Flow",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-17/2026-12-17-024.json"
+  },
+  {
+    "id": "2026-12-17-025",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "category": "llm",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-17/2026-12-17-025.json"
+  },
+  {
+    "id": "2026-12-17-026",
+    "title": "You can talk to Muse on Meta’s AI smart glasses now",
+    "category": "tool",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-17/2026-12-17-026.json"
+  },
+  {
+    "id": "2026-12-17-027",
+    "title": "Google scraps plan to force schools to allow AI summaries to use search",
+    "category": "tool",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-17/2026-12-17-027.json"
+  },
+  {
+    "id": "2026-12-17-028",
+    "title": "OpenAI thinks AI agents need to get simpler",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-17/2026-12-17-028.json"
   }
 ]

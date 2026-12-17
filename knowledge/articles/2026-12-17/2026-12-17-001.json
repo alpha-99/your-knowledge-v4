@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-17-001",
+  "title": "It's Not Wasted Data: Difference in Training Data for Humans vs. AI",
+  "source": "Lobsters AI/ML",
+  "url": "https://www.namtao.com/it-s-not-wasted-data",
+  "collected_at": "2026-12-17T03:42:02.639476+00:00",
+  "summary": "文章探讨了人类与AI在训练数据上的本质差异：人类学习依赖少量高质量、有意义的样本，而AI（特别是大模型）需要海量数据，但并非所有数据都同等重要。作者指出，AI训练中大量数据可能冗余或低质，但并非浪费，因为模型通过统计规律捕捉模式。文章对比了人类主动学习与AI被动学习，强调数据质量与多样性对AI的重要性，并反思了数据规模与效率的权衡。",
+  "tags": [
+    "训练数据",
+    "数据质量",
+    "大模型"
+  ],
+  "relevance_score": 0.75,
+  "category": "llm",
+  "key_insight": "AI训练数据并非浪费，但需关注数据质量与多样性，而非单纯追求规模。"
+}

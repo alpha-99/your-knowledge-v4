@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-17-003",
+  "title": "What Is in a Likelihood? Format, Confidence and Knowledge in Models of Human Behaviour",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.25787v1",
+  "collected_at": "2026-12-17T03:42:02.639476+00:00",
+  "summary": "本研究剖析了语言模型在人类行为预测中似然度的构成，指出其混合了格式（是否期望有效答案）、置信度（确定程度）和知识（对个体的了解）。通过交叉验证校准实现精确分解，发现首次响应时格式占似然度一半；面对长记录，无行为训练的基础模型在33个领域中28个优于专家认知模型（70B模型为30个）。后训练使模型过度自信而非无知，导致原始似然度低估所有六个后训练模型，一个聊天模型对认知模型的胜场从8增至21。在188个未见实验中，行为训练主要教授答案格式，并隐含预训练缺乏的先验：奖励选择重复的强度（开放模型达人类效应的10-23%，行为训练模型达64-75%）。代码与协议已公开。",
+  "tags": [
+    "likelihood",
+    "language models",
+    "behavioral modeling",
+    "evaluation"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "似然度可分解为格式、置信度和知识三部分，后训练主要导致过度自信而非知识缺失，行为训练则主要教授格式和先验。"
+}

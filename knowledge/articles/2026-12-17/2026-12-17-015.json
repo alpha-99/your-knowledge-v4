@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-17-015",
+  "title": "Advancing the Model Hardware Standard with Arm - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oc3pzQ3E5OFBwaUl2bXZPUGVmY0szMVc0Zk41c3ZxOWFULWoxY0FuZTJPZ1JINGVxYnh4c0lrOWd1LVdib0JPdEdSaHMyelR1dGhia0psYy1aRmJBY0FvSksycS1zUlBUUUE?oc=5",
+  "collected_at": "2026-12-17T03:42:02.639476+00:00",
+  "summary": "Anthropic与Arm合作推进模型硬件标准（Model Hardware Standard），旨在建立统一的AI模型在Arm架构硬件上的表示和部署规范。该标准致力于解决AI模型跨硬件平台部署时的兼容性和效率问题，通过定义标准化的模型接口和硬件抽象层，使AI模型能够在Arm生态（涵盖移动设备、服务器、边缘计算等）中更高效地运行，降低模型部署的碎片化问题，推动AI基础设施的标准化进程。",
+  "tags": [
+    "硬件标准",
+    "Arm架构",
+    "模型部署",
+    "AI基础设施",
+    "跨平台兼容"
+  ],
+  "relevance_score": 0.75,
+  "category": "framework",
+  "key_insight": "Anthropic联合Arm推动模型硬件标准化，旨在解决AI模型在异构硬件上部署的碎片化问题，构建统一的硬件抽象层以提升模型可移植性和运行效率。"
+}

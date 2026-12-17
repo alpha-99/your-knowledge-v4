@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-17-016",
+  "title": "Policy principles for embedding independent evaluators in frontier AI companies - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OUVhEeENQSkExVFVNajBZVGFBSHNEbEZwMzFpZ2trSVRrOTkzTG5hbFFyVFBLcFY3UEVGWDZ4RGVoMXpBNXktQmlqelVPVzJnQ0pTbGo5SzJlWVpwTWI1eEdZektMam8wLTJKeDZCSk1OMXdaQ2k4?oc=5",
+  "collected_at": "2026-12-17T03:42:02.639476+00:00",
+  "summary": "Anthropic发布了一份关于在前沿AI公司中嵌入独立评估者的政策原则文件。该文件探讨了如何在开发前沿AI模型的公司内部建立独立评估机制，以确保AI系统的安全性和可靠性。核心内容包括独立评估者的角色定位、评估流程设计、与内部团队的协作模式，以及如何在保持评估独立性的同时有效融入公司研发流程。这反映了AI行业对安全治理和外部监督机制的重视。",
+  "tags": [
+    "AI安全",
+    "治理",
+    "独立评估",
+    "前沿AI",
+    "政策"
+  ],
+  "relevance_score": 0.75,
+  "category": "safety",
+  "key_insight": "前沿AI公司需要建立制度化的独立评估机制，将外部安全审查嵌入研发流程，而非仅依赖内部自评。"
+}

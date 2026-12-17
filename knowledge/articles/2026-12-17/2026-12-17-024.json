@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-17-024",
+  "title": "A more helpful creative agent in Google Flow",
+  "source": "Google AI Blog",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+  "collected_at": "2026-12-17T03:42:02.639476+00:00",
+  "summary": "Google Flow是Google Labs推出的创意代理，旨在通过多模态生成式AI辅助创意工作流。该代理能够理解用户意图，自动生成图像、视频、文案等创意内容，并提供迭代优化建议。Flow的发布视频展示了其在实际创作场景中的应用，体现了AI代理在创意产业中的潜力。该技术结合了大型语言模型、扩散模型和强化学习，实现从概念到成品的端到端创作支持。",
+  "tags": [
+    "creative agent",
+    "multimodal",
+    "generative AI"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "Google Flow通过多模态生成式AI代理，将创意工作流自动化，实现从概念到成品的端到端创作支持。"
+}

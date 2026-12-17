@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-17-014",
+  "title": "Dynamic Weird Machine Programming",
+  "source": "OpenAI Blog",
+  "url": "https://openai.com/index/dynamic-weird-machine-programming",
+  "collected_at": "2026-12-17T03:42:02.639476+00:00",
+  "summary": "OpenAI 利用 GPT-6 Cyber 与动态奇怪机器编程，自动生成并运行可交互的异常状态机/程序，对 NGINX HTTP/2 实现进行动态探测。该方法能持续构造边界输入、观察响应并推断漏洞路径，使部分缺陷的可利用性比既有分析更明确。文章展示了大模型在自动化漏洞挖掘、协议安全测试与动态验证中的能力，也提示静态审计可能低估真实风险。",
+  "tags": [
+    "LLM安全",
+    "漏洞挖掘",
+    "HTTP/2",
+    "自动化测试",
+    "GPT-6 Cyber"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "大模型可通过动态生成和运行异常交互程序，将静态漏洞分析推进为更可靠的动态可利用性验证。"
+}

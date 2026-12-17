@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-17-023",
+  "title": "Advancing frontier cyber defense with Gemini Titanium",
+  "source": "Google AI Blog",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "collected_at": "2026-12-17T03:42:02.639476+00:00",
+  "summary": "Google AI Blog 介绍了 Gemini Titanium 模型在前沿网络防御中的应用。该模型结合了先进的推理能力、长上下文理解和多模态分析，能够辅助安全团队快速识别复杂威胁、分析恶意代码、解读攻击模式，并生成防御策略。文章强调 Gemini Titanium 在威胁情报聚合、漏洞评估和事件响应中的潜力，通过自动化分析减轻安全分析师负担，提升响应速度。同时，讨论了模型的安全性和可靠性，确保在关键基础设施中的可信部署。",
+  "tags": [
+    "Gemini Titanium",
+    "网络防御",
+    "AI安全",
+    "威胁情报",
+    "事件响应"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "Gemini Titanium 通过多模态推理和长上下文能力，将 AI 从辅助工具升级为网络防御中的主动决策引擎，显著提升威胁检测与响应效率。"
+}
