@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-18-018",
+  "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+  "collected_at": "2026-12-18T02:55:49.397218+00:00",
+  "summary": "该项目为vLLM推理引擎添加了对Molmo 3多模态模型的支持，重点实现了图像分割（segmentation）和无文本指向（text-free pointing）功能。Molmo 3是艾伦AI研究所开发的视觉-语言模型，其独特之处在于支持基于坐标的指向交互，无需文本描述即可定位图像区域。通过集成到vLLM，项目利用其高效调度和批处理能力，显著提升了Molmo 3的推理速度和吞吐量，同时保持了分割和指向的准确性。该工作为多模态交互式AI应用（如图像标注、视觉问答）提供了高性能的推理基础设施。",
+  "tags": [
+    "多模态",
+    "vLLM",
+    "推理优化",
+    "图像分割",
+    "指向交互"
+  ],
+  "relevance_score": 0.8,
+  "category": "framework",
+  "key_insight": "将Molmo 3的视觉-语言能力（分割和指向）集成到vLLM，实现了高效的多模态推理，为交互式AI应用提供了可扩展的推理框架。"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-18-011",
+  "title": "Fast 4D Image Registration with Time-Conditioned Implicit Neural Representations",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.27099v1",
+  "collected_at": "2026-12-18T02:55:49.397218+00:00",
+  "summary": "本文提出Fast Temporal-IDIR (ftIDIR)，一种时间条件隐式神经表示，用于4D医学图像配准。通过贪心前向选择从最小基网络构建，并针对速度和最小折叠进行调优，网络参数仅0.14M，训练时间比Temporal-IDIR快29-49倍。在公共肺CT和内部心脏CTA数据集上，ftIDIR的配准精度与基线相当或更优，且折叠体素显著减少。该方法在保持高精度的同时大幅提升效率，适用于动态医学影像分析。",
+  "tags": [
+    "4D图像配准",
+    "隐式神经表示",
+    "医学影像",
+    "网络压缩",
+    "时间条件"
+  ],
+  "relevance_score": 0.8,
+  "category": "framework",
+  "key_insight": "通过贪心前向选择精简时间条件INR网络，可在不损失精度甚至提升精度的前提下，实现数十倍加速的4D图像配准。"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-18-005",
+  "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.27226v1",
+  "collected_at": "2026-12-18T02:55:49.397218+00:00",
+  "summary": "提出MOSAIC基准与ReWAM稀疏检索框架，研究机器人先积累历史经验、后接收指令的late-bound操作。共享历史与不同后续指令配对，并标注相关事件。方法保留详细视觉历史，推理时仅读取少量任务相关片段。实验表明简单任务可用全历史，时序、关系和轨迹任务受益于选择性回忆；干预实验区分证据检索与利用失败，稀疏访问使长历史推理延迟基本恒定。",
+  "tags": [
+    "机器人操作",
+    "记忆检索",
+    "基准测试",
+    "稀疏检索",
+    "世界动作建模"
+  ],
+  "relevance_score": 0.82,
+  "category": "framework",
+  "key_insight": "任务指令晚到时，只检索与当前任务相关的历史片段，比压缩或处理完整历史更有效。"
+}

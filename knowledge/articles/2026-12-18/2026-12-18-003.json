@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-18-003",
+  "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.27231v1",
+  "collected_at": "2026-12-18T02:55:49.397218+00:00",
+  "summary": "本文提出噪声语义学习，通过语义去噪器将噪声潜在表示与预训练表示对齐，以克服信息黑客、高噪声偏差、干净目标混淆和通道不平衡四个障碍，从而推动VAE的重建-可扩散性前沿。所提出的NoLA VAEs在图像和视频多模态合成中显著提高上界，并自然扩展到语音等其他模态。核心观点是改进噪声潜在表示的对齐，而非仅关注干净潜在，是突破困境的关键。",
+  "tags": [
+    "VAE",
+    "潜在扩散模型",
+    "多模态合成",
+    "噪声语义学习",
+    "重建-可扩散性权衡"
+  ],
+  "relevance_score": 0.8,
+  "category": "framework",
+  "key_insight": "改进噪声潜在表示的对齐是推动VAE重建-可扩散性前沿的关键。"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-18-027",
+  "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+  "collected_at": "2026-12-18T02:55:49.397218+00:00",
+  "summary": "OpenAI最新旗舰模型（文中称GPT-6.3 Astra）的多模态视觉能力被用户用于隐私侵犯，如猜测PIN码、读唇语、重建碎纸文件、从笔迹运动解读书写内容。这些能力通过病毒式视频传播，引发对AI监控和隐私泄露的担忧。文章强调，尽管这些演示可能夸大，但模型确实具备强大的信息提取能力，需要警惕其被滥用于监视。",
+  "tags": [
+    "privacy",
+    "surveillance",
+    "multimodal"
+  ],
+  "relevance_score": 0.8,
+  "category": "llm",
+  "key_insight": "多模态大模型的信息提取能力可被轻易转化为监控工具，需加强隐私防护。"
+}

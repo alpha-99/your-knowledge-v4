@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-18-010",
+  "title": "CARI: Chain-Aware Recursive Induction Towards Coherent Multi-Step Visual Reasoning",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.27114v1",
+  "collected_at": "2026-12-18T02:55:49.397218+00:00",
+  "summary": "该项目提出CAVR基准，将抽象视觉推理组织为相互依赖的推理链，并包含无真值掩码后缀，以测试跨步骤规则传播。对应CARI框架采用共享参数递归推理，在可学习规则空间中复用同一模型；GARI模块通过对比匹配激活当前步骤规则算子，并用步骤自适应门控过滤残差，抑制外观捷径和误差累积。实验显示CAVR显著挑战现有模型，CARI在CAVR上表现优异，同时在标准AVR基准达到或超过SOTA。",
+  "tags": [
+    "抽象视觉推理",
+    "多步推理",
+    "递归归纳",
+    "基准测试",
+    "门控注意力"
+  ],
+  "relevance_score": 0.75,
+  "category": "framework",
+  "key_insight": "多步抽象视觉推理的关键在于跨步骤规则传播与误差过滤，而非单步模式匹配。"
+}

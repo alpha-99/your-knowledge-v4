@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-18-020",
+  "title": "Building a CLI for coding agents",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/building-a-cli-for-coding-agents",
+  "collected_at": "2026-12-18T02:55:49.397218+00:00",
+  "summary": "LangSmith CLI 针对编码代理（coding agents）进行了重构，因为这类代理现在占据了其大部分流量。新 CLI 围绕代理的实际需求设计，在调试任务中相比原始 API 减少了 30–78% 的 token 消耗。这表明为特定工作流定制工具接口能带来显著效率提升。",
+  "tags": [
+    "CLI",
+    "coding agents",
+    "LangSmith",
+    "token优化",
+    "调试"
+  ],
+  "relevance_score": 0.85,
+  "category": "tool",
+  "key_insight": "为编码代理定制 CLI 接口，可大幅降低调试任务的 token 消耗，比通用 API 更高效。"
+}

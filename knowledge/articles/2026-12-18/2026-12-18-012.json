@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-18-012",
+  "title": "Global post-election report",
+  "source": "OpenAI Blog",
+  "url": "https://openai.com/index/global-post-election-report",
+  "collected_at": "2026-12-18T02:55:49.397218+00:00",
+  "summary": "OpenAI发布全球选后报告，回顾ChatGPT在2026年选举中帮助选民查找可靠信息的情况。报告关注AI生成内容、虚假信息、平台治理与选举系统保护，提出减少AI滥用、提升透明度、加强事实核查和增强选举系统韧性的措施。",
+  "tags": [
+    "ChatGPT",
+    "选举信息",
+    "AI安全",
+    "虚假信息",
+    "政策治理"
+  ],
+  "relevance_score": 0.8,
+  "category": "llm",
+  "key_insight": "大语言模型在公共信息场景中既是可靠信息入口，也会放大虚假信息风险，需要治理机制与系统韧性协同应对。"
+}

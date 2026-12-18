@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-18-009",
+  "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.27115v1",
+  "collected_at": "2026-12-18T02:55:49.397218+00:00",
+  "summary": "ThinkMorph-MiHa提出统一视觉想象与外部工具调用的多模态推理模型。它在同一问题上演示生成图像、调用视觉工具、直接回答和文本推理，并加入失败后切换路线的训练轨迹，使两种视觉路线互补。仅用SFT即在五个基准取得最高平均；再以最终答案奖励做RL，可增强偏好路线并提升性能。导航基准中失败切换使准确率从44.7%升至65.2%。",
+  "tags": [
+    "多模态推理",
+    "视觉工具使用",
+    "视觉想象",
+    "强化学习",
+    "思维链"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "视觉推理不必二选一：统一生成式想象与工具调用，并训练失败切换，可让两条路线互相增强。"
+}

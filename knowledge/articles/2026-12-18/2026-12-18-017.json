@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-18-017",
+  "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+  "collected_at": "2026-12-18T02:55:49.397218+00:00",
+  "summary": "本文介绍了如何微调NVIDIA Nemotron 3.5模型，使其能够作为多代理系统中的决策者，智能地判断何时将任务从当前模型交接给另一个模型。通过定制化微调，模型学会了根据任务复杂度、上下文和代理能力做出最优交接决策，从而提升整体系统的效率和准确性。文章详细描述了微调数据构建、训练流程和评估结果，展示了该模型在复杂代理工作流中的实用价值。",
+  "tags": [
+    "fine-tuning",
+    "Nemotron",
+    "agent",
+    "model handoff",
+    "decision making"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "通过微调Nemotron 3.5，可以构建一个可靠的模型交接决策器，使多代理系统能够动态选择最合适的模型处理任务，显著提升整体性能。"
+}

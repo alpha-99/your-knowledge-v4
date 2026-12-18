@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-18-008",
+  "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.27189v1",
+  "collected_at": "2026-12-18T02:55:49.397218+00:00",
+  "summary": "该研究探讨了语言模型在微调阶段已见过校准样本时，共形预测（Conformal Prediction）的可靠性问题。通过48个微调检查点、8个模型-基准组合的受控实验，发现校准数据暴露会显著降低经验覆盖率：在Qwen2.5-1.5B的MMLU子集上，暴露校准使覆盖率从90.0%降至59.1%，平均预测集大小从2.28降至0.98，且8.2%的预测集为空。即使仅一半校准样本暴露，覆盖率也仅达81.1%。累积评分可部分缓解该问题，但会增加预测集大小。研究强调校准数据来源对可靠不确定性量化至关重要，但未解决偶然暴露的普遍性问题。",
+  "tags": [
+    "conformal prediction",
+    "calibration leakage",
+    "uncertainty quantification",
+    "language models",
+    "fine-tuning"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "校准数据若在微调时已暴露，会严重破坏共形预测的覆盖率保证，需重视校准数据的来源与隔离。"
+}

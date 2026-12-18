@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-18-021",
+  "title": "How we built raven-1 to evaluate million-token agent trajectories",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
+  "collected_at": "2026-12-18T02:55:49.397218+00:00",
+  "summary": "raven-1 是一个用于评估超长代理轨迹（最高达 5M token）的轻量级模型。它通过将 70M 参数的投影模型与剪枝的混合专家（MoE）决策模型相结合，在保持评估质量的同时大幅降低计算成本。该模型专为代理（agent）轨迹的自动评估设计，能够处理百万级 token 的上下文，解决了传统评估方法在长轨迹场景下成本过高或无法处理的问题。其核心创新在于用投影模型压缩轨迹信息，再由剪枝 MoE 做出决策，实现了高效且可扩展的轨迹评估。",
+  "tags": [
+    "agent",
+    "evaluation",
+    "mixture-of-experts"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "通过将 70M 参数投影模型与剪枝 MoE 决策模型结合，raven-1 能以极低成本评估百万 token 级代理轨迹，为长上下文代理评估提供了可扩展的解决方案。"
+}

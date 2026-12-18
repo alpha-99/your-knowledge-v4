@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-18-000",
+  "title": "OpenHands/OpenHands",
+  "source": "github",
+  "url": "https://github.com/OpenHands/OpenHands",
+  "collected_at": "2026-12-18T02:55:43.814996+00:00",
+  "summary": "OpenHands 是一个开源的 AI 驱动软件开发代理平台，前身是 OpenDevin。它通过大语言模型、代码执行环境、文件编辑、终端命令、测试运行和浏览器交互等工具，让 AI 自主完成需求理解、代码修改、调试与验证。项目提供 Web UI、CLI、事件流架构和沙箱运行时，支持多智能体协作与可扩展工具集成，目标是构建可审计、可复用的自动化软件工程系统。",
+  "tags": [
+    "AI Agent",
+    "软件工程",
+    "LLM",
+    "代码生成",
+    "自动化开发",
+    "沙箱执行"
+  ],
+  "relevance_score": 0.95,
+  "category": "agent",
+  "key_insight": "OpenHands 的核心价值在于将 LLM 与真实开发工具链和沙箱环境结合，使 AI 从代码补全升级为可执行、可验证的软件开发代理。"
+}

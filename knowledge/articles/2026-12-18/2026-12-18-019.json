@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-18-019",
+  "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+  "collected_at": "2026-12-18T02:55:49.397218+00:00",
+  "summary": "Granite Switch 4.1.2 是 IBM 发布的一种增强前沿模型的技术，通过引入路由机制将 Granite 模型与前沿大模型（如 GPT-4、Llama 等）结合，实现动态选择或融合，以提升推理效率与性能。该模型在特定任务上可降低计算成本，同时保持或超越前沿模型的表现，体现了模型路由与混合专家（MoE）思想在开源模型中的应用。",
+  "tags": [
+    "模型路由",
+    "混合专家",
+    "IBM Granite"
+  ],
+  "relevance_score": 0.75,
+  "category": "llm",
+  "key_insight": "Granite Switch 通过路由机制将轻量级 Granite 模型与前沿模型协同，在保持性能的同时降低推理开销。"
+}

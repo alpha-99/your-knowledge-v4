@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-18-015",
+  "title": "Introducing Claude Conjectures - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5",
+  "collected_at": "2026-12-18T02:55:49.397218+00:00",
+  "summary": "Anthropic 发布了名为 'Claude Conjectures' 的新项目，旨在探索 Claude 模型在数学猜想、科学推理或开放式问题生成方面的能力。该项目可能通过引导模型提出并验证猜想，来评估其深度推理和创造性思维，为 AI 在科研辅助领域的应用提供新视角。具体细节尚未公开，但标题暗示其聚焦于模型对未知命题的推测与论证能力。",
+  "tags": [
+    "Claude",
+    "Anthropic",
+    "推理"
+  ],
+  "relevance_score": 0.75,
+  "category": "llm",
+  "key_insight": "Claude Conjectures 可能是一个探索模型在数学或科学猜想生成与验证方面能力的新研究项目。"
+}

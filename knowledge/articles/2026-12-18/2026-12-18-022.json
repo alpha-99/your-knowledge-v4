@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-18-022",
+  "title": "raven-1: a model for evaluating agent trajectories",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+  "collected_at": "2026-12-18T02:55:49.397218+00:00",
+  "summary": "raven-1是一个用于评估智能体（agent）轨迹的模型，能够处理数百万token的轨迹数据，以Opus 5.5约90%的准确率进行评判，而成本降低450倍。该模型不仅给出评分，还提供每个答案背后的证据，使评估过程更具可解释性。它旨在解决传统评估方法昂贵且难以扩展的问题，为智能体开发提供高效、低成本的轨迹质量评估方案。",
+  "tags": [
+    "agent评估",
+    "轨迹分析",
+    "成本效率",
+    "可解释性"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "raven-1以极低成本提供接近顶级模型的agent轨迹评估，并通过证据链增强评估的可解释性。"
+}

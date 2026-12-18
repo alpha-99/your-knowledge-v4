@@ -7817,5 +7817,201 @@
     "category": "agent",
     "relevance_score": 0.85,
     "path": "knowledge/articles/2026-12-17/2026-12-17-028.json"
+  },
+  {
+    "id": "2026-12-18-000",
+    "title": "OpenHands/OpenHands",
+    "category": "agent",
+    "relevance_score": 0.95,
+    "path": "knowledge/articles/2026-12-18/2026-12-18-000.json"
+  },
+  {
+    "id": "2026-12-18-001",
+    "title": "Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms",
+    "category": "cryptography",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-18/2026-12-18-001.json"
+  },
+  {
+    "id": "2026-12-18-002",
+    "title": "It's Not Wasted Data: Difference in Training Data for Humans vs. AI",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-18/2026-12-18-002.json"
+  },
+  {
+    "id": "2026-12-18-003",
+    "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+    "category": "framework",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-18/2026-12-18-003.json"
+  },
+  {
+    "id": "2026-12-18-004",
+    "title": "Sampling a Language Model by Perturbing Its Weights",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-18/2026-12-18-004.json"
+  },
+  {
+    "id": "2026-12-18-005",
+    "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+    "category": "framework",
+    "relevance_score": 0.82,
+    "path": "knowledge/articles/2026-12-18/2026-12-18-005.json"
+  },
+  {
+    "id": "2026-12-18-006",
+    "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+    "category": "ai_safety",
+    "relevance_score": 0.86,
+    "path": "knowledge/articles/2026-12-18/2026-12-18-006.json"
+  },
+  {
+    "id": "2026-12-18-007",
+    "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
+    "category": "tool",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-18/2026-12-18-007.json"
+  },
+  {
+    "id": "2026-12-18-008",
+    "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-18/2026-12-18-008.json"
+  },
+  {
+    "id": "2026-12-18-009",
+    "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-18/2026-12-18-009.json"
+  },
+  {
+    "id": "2026-12-18-010",
+    "title": "CARI: Chain-Aware Recursive Induction Towards Coherent Multi-Step Visual Reasoning",
+    "category": "framework",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-18/2026-12-18-010.json"
+  },
+  {
+    "id": "2026-12-18-011",
+    "title": "Fast 4D Image Registration with Time-Conditioned Implicit Neural Representations",
+    "category": "framework",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-18/2026-12-18-011.json"
+  },
+  {
+    "id": "2026-12-18-012",
+    "title": "Global post-election report",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-18/2026-12-18-012.json"
+  },
+  {
+    "id": "2026-12-18-013",
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "category": "llm",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-18/2026-12-18-013.json"
+  },
+  {
+    "id": "2026-12-18-014",
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-18/2026-12-18-014.json"
+  },
+  {
+    "id": "2026-12-18-015",
+    "title": "Introducing Claude Conjectures - Anthropic",
+    "category": "llm",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-18/2026-12-18-015.json"
+  },
+  {
+    "id": "2026-12-18-016",
+    "title": "Inside Anthropic \\ Episode 3 - Anthropic",
+    "category": "llm",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-18/2026-12-18-016.json"
+  },
+  {
+    "id": "2026-12-18-017",
+    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-18/2026-12-18-017.json"
+  },
+  {
+    "id": "2026-12-18-018",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "category": "framework",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-18/2026-12-18-018.json"
+  },
+  {
+    "id": "2026-12-18-019",
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "category": "llm",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-18/2026-12-18-019.json"
+  },
+  {
+    "id": "2026-12-18-020",
+    "title": "Building a CLI for coding agents",
+    "category": "tool",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-18/2026-12-18-020.json"
+  },
+  {
+    "id": "2026-12-18-021",
+    "title": "How we built raven-1 to evaluate million-token agent trajectories",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-18/2026-12-18-021.json"
+  },
+  {
+    "id": "2026-12-18-022",
+    "title": "raven-1: a model for evaluating agent trajectories",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-18/2026-12-18-022.json"
+  },
+  {
+    "id": "2026-12-18-023",
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "category": "rag",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-18/2026-12-18-023.json"
+  },
+  {
+    "id": "2026-12-18-024",
+    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "category": "tool",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-18/2026-12-18-024.json"
+  },
+  {
+    "id": "2026-12-18-025",
+    "title": "What artists taught us about creative tools in 2026",
+    "category": "tool",
+    "relevance_score": 0.72,
+    "path": "knowledge/articles/2026-12-18/2026-12-18-025.json"
+  },
+  {
+    "id": "2026-12-18-026",
+    "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+    "category": "energy",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-18/2026-12-18-026.json"
+  },
+  {
+    "id": "2026-12-18-027",
+    "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-18/2026-12-18-027.json"
   }
 ]

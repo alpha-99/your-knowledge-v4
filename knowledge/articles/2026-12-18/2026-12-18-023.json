@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-18-023",
+  "title": "Introducing EmbeddingGemma for Biomedicine",
+  "source": "Google AI Blog",
+  "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+  "collected_at": "2026-12-18T02:55:49.397218+00:00",
+  "summary": "Google 推出面向生物医学的 EmbeddingGemma，基于 Gemma 架构微调，将临床记录、研究文献和医学文本转为稠密向量。模型支持长文本与多语言，可提升语义检索、相似病例/文献匹配、知识问答与 RAG 效果，帮助医疗团队在隐私可控环境中构建检索增强应用。",
+  "tags": [
+    "EmbeddingGemma",
+    "生物医学",
+    "语义检索",
+    "RAG"
+  ],
+  "relevance_score": 0.85,
+  "category": "rag",
+  "key_insight": "EmbeddingGemma 将通用嵌入模型适配到生物医学场景，使医疗文本检索与知识问答更贴近专业语义。"
+}

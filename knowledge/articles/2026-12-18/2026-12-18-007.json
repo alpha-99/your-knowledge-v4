@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-18-007",
+  "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.27211v1",
+  "collected_at": "2026-12-18T02:55:49.397218+00:00",
+  "summary": "PCBUnit是一个为电路板设计的单元测试框架，旨在弥补AI代理在硬件设计时缺乏自检的问题。其核心洞察是数据手册和标准中已包含测试预言机，框架为每个部件分配物理类别单元，代理填写故障模式和引用限制，模拟读数附带误差带，且代理无法给自己的测试评分。在15个开源板上，PCBUnit检查了2.8倍部件，引用所有限制，产生25倍来自验证模拟器的判定，将风险从82%降至0.1%，且无损坏板子的步骤。",
+  "tags": [
+    "unit-testing",
+    "circuit-board",
+    "AI-hardware-design"
+  ],
+  "relevance_score": 0.8,
+  "category": "tool",
+  "key_insight": "利用数据手册和标准作为测试预言机，结合误差带评分，防止AI代理自评，从而闭环硬件设计反馈。"
+}
