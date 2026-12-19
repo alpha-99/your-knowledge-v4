@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-19-009",
+  "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.29421v1",
+  "collected_at": "2026-12-19T02:52:51.115190+00:00",
+  "summary": "本文提出ATOM，一种用于3D掩码自编码器的自适应tokenization方法。传统方法用固定几何先验分割点云，token数量取决于区域大小。ATOM通过轻量模型预测被掩码点，将token边界置于预测变化处，使均匀表面用少token，细节区域用多token。结合独立体素掩码训练MAE，在分割、视觉定位、问答等任务上匹配或超越现有方法，同时显著减少token数和GFLOPs。在ScanNet上，ATOM比Volt-B少5.5倍token和5.7倍GFLOPs，表明自适应token能提升3D编码器效率。",
+  "tags": [
+    "3D点云",
+    "自监督学习",
+    "掩码自编码器",
+    "自适应tokenization",
+    "场景理解"
+  ],
+  "relevance_score": 0.8,
+  "category": "framework",
+  "key_insight": "token应随场景内容复杂度自适应分配，而非固定几何先验，从而大幅减少计算量并保持性能。"
+}

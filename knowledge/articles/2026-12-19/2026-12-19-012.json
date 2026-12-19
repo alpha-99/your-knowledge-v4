@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-19-012",
+  "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.29410v1",
+  "collected_at": "2026-12-19T02:52:51.115190+00:00",
+  "summary": "该论文提出Ask Twice，一种双向交叉编码器评分方法，用于评估LLM生成回答中每个声明对其引用证据的忠实度。传统词法匹配和标准NLI模型在归因质量评估上存在局限，大型微调模型虽在基准上表现好但泛化能力差。作者引入双向性，即同时评估声明对证据和证据对声明的蕴含关系，构建轻量且可扩展的模型，避免标准NLI和词重叠的缺陷，并与SOTA LLM方法竞争。该架构基于对词法距离与忠实归因差距的深入理解，揭示了归因质量评估的概念机制。",
+  "tags": [
+    "faithfulness",
+    "attribution",
+    "NLI",
+    "cross-encoder",
+    "LLM evaluation"
+  ],
+  "relevance_score": 0.8,
+  "category": "llm",
+  "key_insight": "双向交叉编码器评分通过同时建模声明与证据的双向蕴含关系，以轻量方式实现与SOTA LLM评估器相当的忠实度判断，并克服了词法匹配和标准NLI的缺陷。"
+}

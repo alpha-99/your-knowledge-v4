@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-19-031",
+  "title": "ChatGPT’s Skydive voice control is now on Windows",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+  "collected_at": "2026-12-19T02:52:51.115190+00:00",
+  "summary": "OpenAI 将 Skydive 语音控制模式从 macOS 扩展到 Windows 版 ChatGPT 桌面应用，并暂时向更多低价套餐开放。该功能允许用户通过语音指令操控电脑，此前仅限 Pro 套餐用户。此举降低了使用门槛，加速了跨平台语音交互的普及。",
+  "tags": [
+    "语音控制",
+    "ChatGPT",
+    "Windows"
+  ],
+  "relevance_score": 0.8,
+  "category": "tool",
+  "key_insight": "OpenAI 通过跨平台扩展和套餐下沉，快速扩大语音控制功能的用户覆盖面。"
+}

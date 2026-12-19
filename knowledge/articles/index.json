@@ -8013,5 +8013,243 @@
     "category": "llm",
     "relevance_score": 0.8,
     "path": "knowledge/articles/2026-12-18/2026-12-18-027.json"
+  },
+  {
+    "id": "2026-12-19-000",
+    "title": "GPT‑Live‑1.2 with full-duplex video",
+    "category": "llm",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-19/2026-12-19-000.json"
+  },
+  {
+    "id": "2026-12-19-001",
+    "title": "Lies, Damned Lies, and AI Benchmarks",
+    "category": "llm",
+    "relevance_score": 0.92,
+    "path": "knowledge/articles/2026-12-19/2026-12-19-001.json"
+  },
+  {
+    "id": "2026-12-19-002",
+    "title": "Claude Conjectures",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-19/2026-12-19-002.json"
+  },
+  {
+    "id": "2026-12-19-003",
+    "title": "What Was AlphaFold?",
+    "category": "framework",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-19/2026-12-19-003.json"
+  },
+  {
+    "id": "2026-12-19-004",
+    "title": "Expanding our safeguards on AI research",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-19/2026-12-19-004.json"
+  },
+  {
+    "id": "2026-12-19-005",
+    "title": "A Cascaded Approach to Duplex Problems",
+    "category": "llm",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-19/2026-12-19-005.json"
+  },
+  {
+    "id": "2026-12-19-006",
+    "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+    "category": "framework",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-19/2026-12-19-006.json"
+  },
+  {
+    "id": "2026-12-19-007",
+    "title": "Joint Discrete Diffusion",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-19/2026-12-19-007.json"
+  },
+  {
+    "id": "2026-12-19-008",
+    "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-19/2026-12-19-008.json"
+  },
+  {
+    "id": "2026-12-19-009",
+    "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+    "category": "framework",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-19/2026-12-19-009.json"
+  },
+  {
+    "id": "2026-12-19-010",
+    "title": "Executable annotations of SAE features",
+    "category": "interpretability",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-19/2026-12-19-010.json"
+  },
+  {
+    "id": "2026-12-19-011",
+    "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+    "category": "framework",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-19/2026-12-19-011.json"
+  },
+  {
+    "id": "2026-12-19-012",
+    "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-19/2026-12-19-012.json"
+  },
+  {
+    "id": "2026-12-19-013",
+    "title": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion",
+    "category": "causal-inference",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-19/2026-12-19-013.json"
+  },
+  {
+    "id": "2026-12-19-014",
+    "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-19/2026-12-19-014.json"
+  },
+  {
+    "id": "2026-12-19-015",
+    "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-19/2026-12-19-015.json"
+  },
+  {
+    "id": "2026-12-19-016",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "category": "agent",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-19/2026-12-19-016.json"
+  },
+  {
+    "id": "2026-12-19-017",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "category": "framework",
+    "relevance_score": 0.86,
+    "path": "knowledge/articles/2026-12-19/2026-12-19-017.json"
+  },
+  {
+    "id": "2026-12-19-018",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-19/2026-12-19-018.json"
+  },
+  {
+    "id": "2026-12-19-019",
+    "title": "Expanding our safeguards on AI research - Anthropic",
+    "category": "framework",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-19/2026-12-19-019.json"
+  },
+  {
+    "id": "2026-12-19-020",
+    "title": "Progress on FlashProve: New features and improved efficiency - Anthropic",
+    "category": "tool",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-19/2026-12-19-020.json"
+  },
+  {
+    "id": "2026-12-19-021",
+    "title": "Introducing Claude Conjectures - Anthropic",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-19/2026-12-19-021.json"
+  },
+  {
+    "id": "2026-12-19-022",
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-19/2026-12-19-022.json"
+  },
+  {
+    "id": "2026-12-19-023",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-19/2026-12-19-023.json"
+  },
+  {
+    "id": "2026-12-19-024",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "category": "framework",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-19/2026-12-19-024.json"
+  },
+  {
+    "id": "2026-12-19-025",
+    "title": "raven-1: a model for evaluating agent trajectories",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-19/2026-12-19-025.json"
+  },
+  {
+    "id": "2026-12-19-026",
+    "title": "Agents Are Going Async",
+    "category": "agent",
+    "relevance_score": 0.86,
+    "path": "knowledge/articles/2026-12-19/2026-12-19-026.json"
+  },
+  {
+    "id": "2026-12-19-027",
+    "title": "Building Persistent Agents",
+    "category": "agent",
+    "relevance_score": 0.92,
+    "path": "knowledge/articles/2026-12-19/2026-12-19-027.json"
+  },
+  {
+    "id": "2026-12-19-028",
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-19/2026-12-19-028.json"
+  },
+  {
+    "id": "2026-12-19-029",
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-19/2026-12-19-029.json"
+  },
+  {
+    "id": "2026-12-19-030",
+    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "category": "tool",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-19/2026-12-19-030.json"
+  },
+  {
+    "id": "2026-12-19-031",
+    "title": "ChatGPT’s Skydive voice control is now on Windows",
+    "category": "tool",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-19/2026-12-19-031.json"
+  },
+  {
+    "id": "2026-12-19-032",
+    "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+    "category": "policy",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-19/2026-12-19-032.json"
+  },
+  {
+    "id": "2026-12-19-033",
+    "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-19/2026-12-19-033.json"
   }
 ]

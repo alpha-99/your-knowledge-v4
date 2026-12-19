@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-19-021",
+  "title": "Introducing Claude Conjectures - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5",
+  "collected_at": "2026-12-19T02:52:51.115190+00:00",
+  "summary": "Anthropic推出Claude Conjectures，旨在利用Claude模型自动生成和评估数学或科学猜想。该工具可能结合推理与验证，帮助研究人员探索新假设。通过大规模生成和筛选，Claude Conjectures有望加速发现过程，但需注意验证可靠性。具体细节未公开，但表明Anthropic正探索AI在假设生成方面的潜力。",
+  "tags": [
+    "AI推理",
+    "假设生成",
+    "科学研究"
+  ],
+  "relevance_score": 0.8,
+  "category": "llm",
+  "key_insight": "Claude Conjectures将AI从回答问题扩展到提出可验证猜想，可能重塑科学发现流程。"
+}

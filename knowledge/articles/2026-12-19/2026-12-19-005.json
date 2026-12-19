@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-19-005",
+  "title": "A Cascaded Approach to Duplex Problems",
+  "source": "Lobsters AI/ML",
+  "url": "https://avartha.ai/blog/cascaded-approach-to-duplex/",
+  "collected_at": "2026-12-19T02:52:51.115190+00:00",
+  "summary": "本文提出一种级联（cascaded）方法来解决双工（duplex）问题，即同时处理双向交互的复杂场景。通过将任务分解为多个级联阶段，每个阶段专注于特定子问题，从而降低整体复杂度并提升鲁棒性。该方法在对话系统、实时通信等需要全双工能力的AI应用中具有潜在价值，能够有效处理并发输入与输出，减少冲突和延迟。文章可能结合了多模态或强化学习技术，展示了级联架构在动态环境下的优势。",
+  "tags": [
+    "cascaded",
+    "duplex",
+    "dialogue-system"
+  ],
+  "relevance_score": 0.75,
+  "category": "llm",
+  "key_insight": "级联分解可有效应对双工交互中的并发冲突，提升系统稳定性。"
+}

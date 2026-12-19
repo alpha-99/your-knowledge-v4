@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-19-004",
+  "title": "Expanding our safeguards on AI research",
+  "source": "Lobsters AI/ML",
+  "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+  "collected_at": "2026-12-19T02:52:51.115190+00:00",
+  "summary": "Anthropic宣布扩大其AI研究的安全保障措施，旨在应对日益强大的AI模型带来的潜在风险。新措施包括加强模型评估、扩展红队测试范围、以及实施更严格的部署前审查流程，特别关注生物、网络安全等危险能力。此举反映了Anthropic在推进AI能力的同时，致力于确保安全性和负责任使用的承诺，通过动态调整防护措施来适应快速发展的AI技术。",
+  "tags": [
+    "AI安全",
+    "模型评估",
+    "红队测试",
+    "政策",
+    "保障措施"
+  ],
+  "relevance_score": 0.8,
+  "category": "llm",
+  "key_insight": "AI研究的安全保障需要随模型能力提升而动态扩展，以防范新兴风险。"
+}

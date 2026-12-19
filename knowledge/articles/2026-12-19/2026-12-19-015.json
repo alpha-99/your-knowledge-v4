@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-19-015",
+  "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.29399v1",
+  "collected_at": "2026-12-19T02:52:51.115190+00:00",
+  "summary": "CRISP提出干预式链式思维（CoT）忠实性评估的两项有效性标准：回放有效性和干预有效性。通过受控推理干预与风格匹配扰动，无需基线即可解释答案变化。在15个模型、9个基准上测试发现，128 token预算下30/135对失败回放有效性，26对失败干预有效性；扩大预算至4096 token后，22对失败对全部通过回放，说明原预算过小。该方法以一次教师强制条件和3次评估调用，确保干预测量结果可解释。",
+  "tags": [
+    "chain-of-thought",
+    "faithfulness",
+    "intervention",
+    "validity",
+    "evaluation"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "干预式CoT忠实性测量必须验证回放与干预有效性，否则结果不可解释；CRISP通过受控扰动和参考点0/1实现无需基线的可靠评估。"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-19-011",
+  "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.29411v1",
+  "collected_at": "2026-12-19T02:52:51.115190+00:00",
+  "summary": "本文提出FOCUS框架，用于量化机器人离线演示数据的可观测性，即策略观测包含动作相关信息的能力。通过计算辅助观测与动作在给定策略观测下的条件互信息，评估演示数据的质量，并据此过滤低可观测性样本。在六个操作任务中，仅保留60%演示数据，闭环策略成功率平均提升20.5个百分点。该方法与人类可观测性判断高度一致。",
+  "tags": [
+    "机器人学习",
+    "模仿学习",
+    "数据筛选",
+    "信息论",
+    "可观测性"
+  ],
+  "relevance_score": 0.75,
+  "category": "framework",
+  "key_insight": "通过条件互信息量化策略观测对动作的可观测性，过滤低可观测性数据可显著提升模仿学习性能。"
+}

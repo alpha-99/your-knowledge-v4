@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-19-008",
+  "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.29424v1",
+  "collected_at": "2026-12-19T02:52:51.115190+00:00",
+  "summary": "FrontierCutBench 是面向专业视频剪辑与创作的端到端 AI Agent 基准，包含 225 个真实任务、9 类场景，覆盖素材理解、剪辑规划、工具/代码调用与成片渲染。评估分确定性、参考引导和开放式三级，支持可编辑工程交付与可分析协议。13 个 Agent 均未达 60 分，Manus 2.0 领先，GPT-6.3-astra 与 Gemini 4 Neon 各有专长。结果显示程序化视频生成强于真实素材后期与长时序剪辑，时空精度和叙事控制是主要瓶颈。",
+  "tags": [
+    "AI Agent",
+    "视频编辑",
+    "Benchmark",
+    "多模态",
+    "Code2Video"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "端到端视频创作基准显示，当前 AI Agent 的核心瓶颈不是生成能力，而是真实素材上的细粒度时空控制与长时序叙事规划。"
+}

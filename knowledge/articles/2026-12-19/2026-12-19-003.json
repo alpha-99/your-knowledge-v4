@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-19-003",
+  "title": "What Was AlphaFold?",
+  "source": "Lobsters AI/ML",
+  "url": "https://blog.cappnc.org/blog/alphafold-part-two/",
+  "collected_at": "2026-12-19T02:52:51.115190+00:00",
+  "summary": "本文是对AlphaFold蛋白质结构预测系统的回顾性分析。AlphaFold由DeepMind开发，利用深度学习（特别是Evoformer和结构模块）从氨基酸序列预测蛋白质三维结构，在CASP14竞赛中取得突破性成果，并预测了约2亿个蛋白质结构。文章探讨了AlphaFold的技术架构、实际影响力及其在结构生物学领域的意义，同时可能涉及对其局限性和后续发展（如AlphaFold2/3）的讨论。",
+  "tags": [
+    "蛋白质结构预测",
+    "深度学习",
+    "AlphaFold",
+    "结构生物学",
+    "AI4Science"
+  ],
+  "relevance_score": 0.75,
+  "category": "framework",
+  "key_insight": "AlphaFold通过端到端深度学习将蛋白质结构预测从数月缩短到分钟级，开创了AI驱动科学发现的范式转变。"
+}

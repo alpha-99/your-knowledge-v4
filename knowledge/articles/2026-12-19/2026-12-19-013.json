@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-19-013",
+  "title": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.29405v1",
+  "collected_at": "2026-12-19T02:52:51.115190+00:00",
+  "summary": "本文研究广义front-door调整集的算法问题。作者将广义front-door准则归约为d-separation语句，从而在约束I⊆Z⊆R下，给出线性时间算法测试给定集合、寻找调整集和最小调整集，以及O(n(n+m))算法寻找最小尺寸调整集，并枚举所有调整集和最小调整集，延迟为O(n(n+m))。与Pearl准则相比，广义准则不仅适用更广，算法上也更简单。作者将准则和算法扩展到CPDAG、MAG和PAG，并改进了最小d-separator和协变量调整集的算法。结合Freni等人的完整准则，证明最小广义front-door集恰好是最小识别集。",
+  "tags": [
+    "因果推断",
+    "front-door调整",
+    "图算法",
+    "d-separation",
+    "最小调整集"
+  ],
+  "relevance_score": 0.8,
+  "category": "causal-inference",
+  "key_insight": "广义front-door准则不仅比Pearl准则更广泛适用，而且其算法问题可归约为d-separation，从而获得线性时间算法，比Pearl准则的算法更简单高效。"
+}

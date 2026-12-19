@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-19-028",
+  "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+  "source": "Google AI Blog",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+  "collected_at": "2026-12-19T02:52:51.115190+00:00",
+  "summary": "Google 2026年度回顾聚焦于代理时代（agentic era）的研究突破，涵盖多模态模型、具身智能与自主代理。文中展示了机器人执行厨房任务、蜂鸟动态捕捉等视觉成果，并提及Gemini Neon与Gemma 4模型系列。核心进展包括：提升代理的长期规划与工具使用能力，强化视觉-语言-动作联合训练，以及推动模型在真实世界中的交互与适应。这些工作标志着AI从被动响应向主动执行复杂任务的转变。",
+  "tags": [
+    "agentic AI",
+    "multimodal",
+    "embodied intelligence",
+    "Gemini",
+    "Gemma"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "2026年AI研究重心转向代理能力，通过多模态与具身学习实现从感知到自主行动的全链路突破。"
+}

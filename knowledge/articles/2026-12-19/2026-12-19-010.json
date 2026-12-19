@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-19-010",
+  "title": "Executable annotations of SAE features",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.29416v1",
+  "collected_at": "2026-12-19T02:52:51.115190+00:00",
+  "summary": "该项目提出用可执行标注替代LLM文本描述来解释稀疏自编码器(SAE)特征。将特征标注建模为基于token及上下文one-hot的布尔函数，并用单调线性阈值函数学习(offset, token)字面量，直接在留出文本上作为逐token检测器评估。结果显示其F1显著优于LLM描述，在自然触发率下提升5-24倍，可揭示多语言概念、模板与叠加结构，并迁移到蛋白语言模型识别结构基序。",
+  "tags": [
+    "稀疏自编码器",
+    "可解释性",
+    "特征标注",
+    "可执行检测器",
+    "模型分析"
+  ],
+  "relevance_score": 0.85,
+  "category": "interpretability",
+  "key_insight": "SAE特征标注应被当作可执行检测器学习，而非依赖平衡评估的LLM描述。"
+}

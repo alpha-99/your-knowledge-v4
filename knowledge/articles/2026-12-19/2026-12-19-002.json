@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-19-002",
+  "title": "Claude Conjectures",
+  "source": "Hacker News Best",
+  "url": "https://www.anthropic.com/conjectures",
+  "collected_at": "2026-12-19T02:52:51.115190+00:00",
+  "summary": "Anthropic 发布 Claude Conjectures，旨在通过系统化方法探索 Claude 模型的内部机制与行为边界，提升可解释性与安全性。文章结合了模型行为分析、可解释性研究及安全评估，试图揭示模型推理模式与潜在风险，为后续模型迭代提供理论依据。该项目在社区引发广泛讨论，涉及模型透明度、对齐策略及未来 AI 治理等议题。",
+  "tags": [
+    "Claude",
+    "可解释性",
+    "AI安全",
+    "模型行为分析",
+    "对齐"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "通过系统化研究模型内部机制，可提升 AI 可解释性与安全性，为模型迭代提供关键依据。"
+}

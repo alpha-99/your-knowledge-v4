@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-19-001",
+  "title": "Lies, Damned Lies, and AI Benchmarks",
+  "source": "Hacker News Best",
+  "url": "https://hamel.dev/blog/posts/benchmarks/",
+  "collected_at": "2026-12-19T02:52:51.115190+00:00",
+  "summary": "Hamel Husain 深入剖析了 AI 基准测试（Benchmark）的根本性问题。文章指出：基准测试分数与真实世界性能之间存在巨大鸿沟；模型容易对基准数据进行过拟合（数据污染）；基准测试饱和后失去区分度；基准测试创造了错误的优化激励，导致团队追求刷分而非解决实际业务问题。文章强调，评估 AI 系统应关注端到端任务完成质量，而非单一基准分数，并建议构建针对具体应用场景的定制化评估体系。",
+  "tags": [
+    "AI评估",
+    "基准测试",
+    "模型评测",
+    "数据污染",
+    "Hamel Husain"
+  ],
+  "relevance_score": 0.92,
+  "category": "llm",
+  "key_insight": "AI 基准测试分数与真实世界部署效果之间存在系统性脱节，盲目追求基准分数会误导模型开发方向，应建立面向实际业务场景的端到端评估体系。"
+}

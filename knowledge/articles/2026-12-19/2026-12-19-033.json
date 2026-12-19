@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-19-033",
+  "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+  "collected_at": "2026-12-19T02:52:51.115190+00:00",
+  "summary": "Anthropic宣布其Claude AI代理在生物学领域生成了数万个潜在发现（猜想），并计划提供高达1亿美元的资助，鼓励人类科学家在现实世界中测试这些假设。此举旨在将AI生成的科学猜想转化为可验证的实验，推动AI驱动的科学发现进程，同时强调人类验证的必要性。",
+  "tags": [
+    "AI for Science",
+    "生物学",
+    "Claude"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "AI生成的科学假设需要人类实验验证，Anthropic通过巨额资助推动AI与生物学的深度融合。"
+}

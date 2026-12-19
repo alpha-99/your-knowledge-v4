@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-19-014",
+  "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.29403v1",
+  "collected_at": "2026-12-19T02:52:51.115190+00:00",
+  "summary": "本文指出过程奖励模型的步级AUROC在吸收标签下存在捷径：只看步骤位置或语料来源即可虚高。跨语料池化时93.84%比较对来自不同语料，仅知语料的打分器可达0.9228，超过31B验证器0.9151；吸收标签可使位置打分提升0.3124。作者提出A[hazard]首错指标，按同语料、同位置、同长度比较首错与正确步，使语料/位置/长度捷径得0.5，训练验证器保持0.77/0.73，并在best-of-8中更可靠。",
+  "tags": [
+    "过程奖励模型",
+    "AUROC评估",
+    "吸收标签",
+    "捷径学习",
+    "LLM推理验证"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "步级AUROC可被语料和位置捷径主导，首错同条件比较能更真实反映验证器能力。"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-19-026",
+  "title": "Agents Are Going Async",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/agents-are-going-async",
+  "collected_at": "2026-12-19T02:52:51.115190+00:00",
+  "summary": "文章介绍 Deep Agents 中的异步子代理机制：主代理可保持响应，同时将耗时任务交给后台工作者执行。通过编排器调度子任务，并结合通知与审批机制处理异步结果、权限确认和状态同步，从而提升长任务场景下的交互体验与系统可控性。",
+  "tags": [
+    "异步Agent",
+    "子代理",
+    "Deep Agents",
+    "任务编排",
+    "审批机制"
+  ],
+  "relevance_score": 0.86,
+  "category": "agent",
+  "key_insight": "异步子代理让 Agent 在长任务执行期间保持响应，并通过编排、通知和审批机制实现可控的后台协作。"
+}

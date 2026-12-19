@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-19-020",
+  "title": "Progress on FlashProve: New features and improved efficiency - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DS203NlA1SUNZRVA2X0pSWV9pVkdSZVQxc2NtQldHbEt5RFc5OTFacXdNc01UaXRic3VLVmJZdkVnOEpJd25YRjdYUlVrRkxWdzZIaklpSlJURE9vbjBZOXp4cVVVT3hK?oc=5",
+  "collected_at": "2026-12-19T02:52:51.115190+00:00",
+  "summary": "Anthropic 发布了 FlashProve 的最新进展，重点介绍了新增功能与效率优化。FlashProve 是一种用于验证 AI 模型输出或计算正确性的工具，通过改进算法和架构，显著提升了证明生成与验证的速度。此次更新可能引入了更高效的证明协议、并行化处理或更紧凑的证明表示，从而降低计算开销。这有助于增强 AI 系统的可信度，尤其在需要可验证推理或安全审计的场景中具有重要价值。",
+  "tags": [
+    "FlashProve",
+    "验证",
+    "效率提升",
+    "Anthropic",
+    "可信AI"
+  ],
+  "relevance_score": 0.8,
+  "category": "tool",
+  "key_insight": "FlashProve 通过新特性与效率优化，使 AI 输出的可验证性更实用，为构建可信 AI 系统提供关键基础设施。"
+}

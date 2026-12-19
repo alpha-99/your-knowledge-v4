@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-19-032",
+  "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+  "collected_at": "2026-12-19T02:52:51.115190+00:00",
+  "summary": "美国联邦贸易委员会（FTC）和司法部（DOJ）发布政策声明，指出科技巨头通过“反向收购”（reverse acquihires）获取初创公司的技术和人才，此类交易仍需接受反垄断审查。声明强调，即使交易结构看似为雇佣关系，只要涉及技术转移，就应按照并购法规进行申报。此举旨在防止AI时代的大型科技公司通过规避传统并购审查来消除竞争，确保市场公平。",
+  "tags": [
+    "反垄断",
+    "反向收购",
+    "AI监管"
+  ],
+  "relevance_score": 0.7,
+  "category": "policy",
+  "key_insight": "反向收购不能规避反垄断审查，AI领域的并购交易将面临更严格的监管。"
+}
