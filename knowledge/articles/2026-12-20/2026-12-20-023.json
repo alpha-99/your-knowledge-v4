@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-20-023",
+  "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+  "source": "Google AI Blog",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+  "collected_at": "2026-12-20T02:36:03.493967+00:00",
+  "summary": "Google AI发布2026年度回顾，聚焦代理时代的研究突破。文章展示了多模态模型Gemini Neon和Gemma 4的最新进展，以及机器人在厨房等真实场景中的应用。研究强调AI从被动工具向主动代理的转变，通过自主决策、环境感知和交互能力，推动AI在复杂任务中的落地。年度回顾涵盖视觉、语言、机器人等多个领域，体现了Google在代理式AI方向上的全面布局。",
+  "tags": [
+    "Google AI",
+    "Agentic AI",
+    "Gemini",
+    "Gemma",
+    "Multimodal"
+  ],
+  "relevance_score": 0.9,
+  "category": "agent",
+  "key_insight": "AI正从被动工具演变为主动代理，开启自主决策与交互的新时代。"
+}

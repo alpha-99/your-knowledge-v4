@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-20-007",
+  "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.29410v1",
+  "collected_at": "2026-12-20T02:36:03.493967+00:00",
+  "summary": "该项目针对LLM问答中引用证据的忠实性评估问题，提出一种双向交叉编码器评分方法。该方法将生成声明与引用证据进行双向匹配，弥补传统NLI单向推理和词重叠方法的不足。其模型轻量、可扩展，在AttributionBench等基准上接近SOTA LLM评估器，并解释了词汇距离与忠实归因之间的概念差距。",
+  "tags": [
+    "忠实性评估",
+    "交叉编码器",
+    "RAG",
+    "NLI",
+    "LLM评估"
+  ],
+  "relevance_score": 0.85,
+  "category": "rag",
+  "key_insight": "忠实性评估不应依赖单向蕴含或词汇重叠，而应通过双向语义对齐判断声明与证据是否相互支持。"
+}

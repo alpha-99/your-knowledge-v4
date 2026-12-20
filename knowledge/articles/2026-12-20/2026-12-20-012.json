@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-20-012",
+  "title": "How we built Intelligent UI in ChatGPT",
+  "source": "OpenAI Blog",
+  "url": "https://openai.com/index/how-we-built-intelligent-ui",
+  "collected_at": "2026-12-20T02:36:03.493967+00:00",
+  "summary": "OpenAI在ChatGPT中构建了智能UI，采用新的响应格式、服务端编译器、客户端运行时和平台原生渲染器。该架构将模型输出编译为平台原生组件，实现动态交互界面，同时保持跨平台一致性。通过服务端编译和客户端运行时，系统能够高效生成并渲染UI，提升用户体验和交互流畅度。这一创新展示了LLM应用在界面层的新范式。",
+  "tags": [
+    "智能UI",
+    "响应格式",
+    "服务端编译器",
+    "客户端运行时",
+    "原生渲染器"
+  ],
+  "relevance_score": 0.9,
+  "category": "framework",
+  "key_insight": "通过服务端编译和原生渲染，将LLM输出转化为动态UI，实现AI与用户的高效交互。"
+}

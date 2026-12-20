@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-20-013",
+  "title": "Introducing GPT-Live-1.2 with full-duplex video",
+  "source": "OpenAI Blog",
+  "url": "https://openai.com/index/introducing-gpt-live-1-2",
+  "collected_at": "2026-12-20T02:36:03.493967+00:00",
+  "summary": "OpenAI推出GPT-Live-1.2，将全双工视频能力引入ChatGPT与API。模型可在实时对话中同步观看用户共享的屏幕或视频，并边听边看边回应，支持打断与低延迟交互。其核心是把视觉输入从异步理解升级为流式实时感知，使助手能结合画面上下文进行即时推理、纠错和任务执行，适用于远程协助、教学、调试等场景。",
+  "tags": [
+    "多模态大模型",
+    "实时视频理解",
+    "全双工交互",
+    "低延迟推理",
+    "OpenAI"
+  ],
+  "relevance_score": 0.92,
+  "category": "llm",
+  "key_insight": "全双工视频让多模态模型从被动接收图像转为实时感知并同步对话，显著降低交互延迟并提升上下文连续性。"
+}

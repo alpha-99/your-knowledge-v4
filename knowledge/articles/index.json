@@ -8251,5 +8251,194 @@
     "category": "agent",
     "relevance_score": 0.8,
     "path": "knowledge/articles/2026-12-19/2026-12-19-033.json"
+  },
+  {
+    "id": "2026-12-20-000",
+    "title": "What Was AlphaFold?",
+    "category": "tool",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-20/2026-12-20-000.json"
+  },
+  {
+    "id": "2026-12-20-001",
+    "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+    "category": "framework",
+    "relevance_score": 0.82,
+    "path": "knowledge/articles/2026-12-20/2026-12-20-001.json"
+  },
+  {
+    "id": "2026-12-20-002",
+    "title": "Joint Discrete Diffusion",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-20/2026-12-20-002.json"
+  },
+  {
+    "id": "2026-12-20-003",
+    "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-20/2026-12-20-003.json"
+  },
+  {
+    "id": "2026-12-20-004",
+    "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+    "category": "framework",
+    "relevance_score": 0.82,
+    "path": "knowledge/articles/2026-12-20/2026-12-20-004.json"
+  },
+  {
+    "id": "2026-12-20-005",
+    "title": "Executable annotations of SAE features",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-20/2026-12-20-005.json"
+  },
+  {
+    "id": "2026-12-20-006",
+    "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+    "category": "framework",
+    "relevance_score": 0.82,
+    "path": "knowledge/articles/2026-12-20/2026-12-20-006.json"
+  },
+  {
+    "id": "2026-12-20-007",
+    "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
+    "category": "rag",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-20/2026-12-20-007.json"
+  },
+  {
+    "id": "2026-12-20-008",
+    "title": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion",
+    "category": "causal_inference",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-20/2026-12-20-008.json"
+  },
+  {
+    "id": "2026-12-20-009",
+    "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-20/2026-12-20-009.json"
+  },
+  {
+    "id": "2026-12-20-010",
+    "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
+    "category": "llm",
+    "relevance_score": 0.82,
+    "path": "knowledge/articles/2026-12-20/2026-12-20-010.json"
+  },
+  {
+    "id": "2026-12-20-011",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-20/2026-12-20-011.json"
+  },
+  {
+    "id": "2026-12-20-012",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "category": "framework",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-20/2026-12-20-012.json"
+  },
+  {
+    "id": "2026-12-20-013",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "category": "llm",
+    "relevance_score": 0.92,
+    "path": "knowledge/articles/2026-12-20/2026-12-20-013.json"
+  },
+  {
+    "id": "2026-12-20-014",
+    "title": "Expanding our safeguards on AI research - Anthropic",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-20/2026-12-20-014.json"
+  },
+  {
+    "id": "2026-12-20-015",
+    "title": "Progress on FlashProve: New features and improved efficiency - Anthropic",
+    "category": "tool",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-20/2026-12-20-015.json"
+  },
+  {
+    "id": "2026-12-20-016",
+    "title": "Introducing Claude Conjectures - Anthropic",
+    "category": "llm",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-20/2026-12-20-016.json"
+  },
+  {
+    "id": "2026-12-20-017",
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-20/2026-12-20-017.json"
+  },
+  {
+    "id": "2026-12-20-018",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-20/2026-12-20-018.json"
+  },
+  {
+    "id": "2026-12-20-019",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "category": "framework",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-20/2026-12-20-019.json"
+  },
+  {
+    "id": "2026-12-20-020",
+    "title": "Patterns for building persistent agents",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-20/2026-12-20-020.json"
+  },
+  {
+    "id": "2026-12-20-021",
+    "title": "raven-1: a model for evaluating agent trajectories",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-20/2026-12-20-021.json"
+  },
+  {
+    "id": "2026-12-20-022",
+    "title": "Agents Are Going Async",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-20/2026-12-20-022.json"
+  },
+  {
+    "id": "2026-12-20-023",
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "category": "agent",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-20/2026-12-20-023.json"
+  },
+  {
+    "id": "2026-12-20-024",
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "category": "embedding",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-20/2026-12-20-024.json"
+  },
+  {
+    "id": "2026-12-20-025",
+    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "category": "tool",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-20/2026-12-20-025.json"
+  },
+  {
+    "id": "2026-12-20-026",
+    "title": "The year AI got better, and the backlash got worse",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-20/2026-12-20-026.json"
   }
 ]

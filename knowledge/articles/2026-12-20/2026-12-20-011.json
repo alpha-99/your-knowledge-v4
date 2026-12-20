@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-20-011",
+  "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+  "source": "OpenAI Blog",
+  "url": "https://openai.com/index/human-oversight-of-ai-research",
+  "collected_at": "2026-12-20T02:36:03.493967+00:00",
+  "summary": "OpenAI通过跟踪Codex在设计实验时的决策，测量了人类对AI代理研究的监督程度。研究关注研究人员能否识别AI做出的决策，以及监督的有效性。结果表明，尽管AI代理能自主设计实验，但人类监督不可或缺，且需要提高决策的可识别性，以确保AI研究的安全性和可靠性。",
+  "tags": [
+    "human oversight",
+    "AI agent",
+    "Codex",
+    "research autonomy",
+    "transparency"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "AI代理在科研中的自主性需要人类监督，且监督的可识别性至关重要。"
+}

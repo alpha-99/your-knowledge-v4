@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-20-008",
+  "title": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.29405v1",
+  "collected_at": "2026-12-20T02:36:03.493967+00:00",
+  "summary": "本文研究广义前门准则的算法问题，将其简化为d-分离判定，从而在约束条件下实现线性时间测试、寻找调整集和最小调整集，以及O(n(n+m))时间的最小尺寸调整集算法和枚举算法。该准则比Pearl前门准则更广泛适用且算法更简单，并扩展到CPDAG、MAG和PAG图类。结合完整准则，证明最小广义前门集恰为最小识别集，同时改进了最小d-分离器和协变量调整集的算法。",
+  "tags": [
+    "因果推断",
+    "前门调整",
+    "d-分离",
+    "图模型",
+    "算法"
+  ],
+  "relevance_score": 0.8,
+  "category": "causal_inference",
+  "key_insight": "广义前门准则可简化为d-分离问题，从而在保持更广泛适用性的同时实现更高效的算法。"
+}

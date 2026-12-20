@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-20-004",
+  "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.29421v1",
+  "collected_at": "2026-12-20T02:36:03.493967+00:00",
+  "summary": "该项目提出ATOM自适应分词方法，用于3D掩码自编码器。传统3D点云编码器依赖体素网格或最远点采样等固定几何先验，导致token数量由区域大小而非内容复杂度决定。ATOM通过轻量模型预测被掩码点，并在预测变化处划分token边界，使均匀表面使用较少token、细节区域使用较多token。结合独立体素掩码避免位置信息泄漏，在分割、视觉定位和问答任务上取得有竞争力性能，同时显著减少token数量和计算量。",
+  "tags": [
+    "3D点云",
+    "自适应分词",
+    "掩码自编码器",
+    "自监督学习",
+    "ScanNet"
+  ],
+  "relevance_score": 0.82,
+  "category": "framework",
+  "key_insight": "让token边界跟随场景内容复杂度而非固定几何划分，可在保持3D表征性能的同时大幅降低token数量和计算开销。"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-20-010",
+  "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.29399v1",
+  "collected_at": "2026-12-20T02:36:03.493967+00:00",
+  "summary": "CRISP提出受控推理干预与风格匹配扰动，用于检验基于干预的CoT忠实度指标是否可解释。它要求未修改推理链在teacher-forced重放时复现自由生成答案，且语义扰动确实降低评估器从链中恢复答案的能力。两项有效性标准适用于任意teacher-forced干预。跨15模型9基准发现小答案预算下大量配对失败，扩大预算后失败消失，说明原失败源于截断而非忠实度；移除答案陈述使临床估计下降45%。成本为一次teacher-forced条件和每检查项3次评估调用。",
+  "tags": [
+    "chain-of-thought",
+    "faithfulness",
+    "evaluation",
+    "intervention",
+    "LLM"
+  ],
+  "relevance_score": 0.82,
+  "category": "llm",
+  "key_insight": "干预式CoT忠实度结果只有在重放有效且扰动确实改变可恢复答案时才具解释力。"
+}

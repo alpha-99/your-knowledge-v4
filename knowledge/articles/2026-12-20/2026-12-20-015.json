@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-20-015",
+  "title": "Progress on FlashProve: New features and improved efficiency - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DS203NlA1SUNZRVA2X0pSWV9pVkdSZVQxc2NtQldHbEt5RFc5OTFacXdNc01UaXRic3VLVmJZdkVnOEpJd25YRjdYUlVrRkxWdzZIaklpSlJURE9vbjBZOXp4cVVVT3hK?oc=5",
+  "collected_at": "2026-12-20T02:36:03.493967+00:00",
+  "summary": "文章报道 Anthropic 的 FlashProve 项目进展，重点介绍新增功能与效率优化。FlashProve 面向形式化证明与自动定理证明场景，可能通过 LLM 生成候选证明、调用证明助手验证，并改进搜索、缓存或工作流以降低延迟和成本。由于仅提供标题信息，具体性能数字、支持语言和架构细节需以正文为准。",
+  "tags": [
+    "形式化验证",
+    "自动定理证明",
+    "LLM",
+    "效率优化"
+  ],
+  "relevance_score": 0.8,
+  "category": "tool",
+  "key_insight": "LLM 与形式化证明助手结合，可把证明生成从一次性提示推进为可验证、可迭代的工程化流程。"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-20-009",
+  "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.29403v1",
+  "collected_at": "2026-12-20T02:36:03.493967+00:00",
+  "summary": "文章指出过程奖励模型常用逐步AUROC存在捷径：吸收标签使首个错误后全错，跨语料池化使语料身份泄漏；不读推理仅凭语料/位置即可高AUROC。提出A[hazard]首错指标，仅比较同语料、同位置、同长度解的首错与正确步，使语料/位置/长度构造打分器恰为0.5，而训练验证器保持0.77/0.73。预注册best-of-8测试显示该指标比池化AUROC更可靠。",
+  "tags": [
+    "过程奖励模型",
+    "评估指标",
+    "AUROC",
+    "LLM推理"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "逐步AUROC可被语料和位置捷径抬高，首错同分布配对指标能更真实反映验证器能力。"
+}

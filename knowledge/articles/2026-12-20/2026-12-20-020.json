@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-20-020",
+  "title": "Patterns for building persistent agents",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+  "collected_at": "2026-12-20T02:36:03.493967+00:00",
+  "summary": "本文介绍了使用LangSmith Managed Agents构建持久化代理的六种模式，每种模式都附带了设置代码。这些模式旨在帮助开发者处理代理的长期运行、状态管理、恢复和可观测性等问题。通过具体示例，文章展示了如何利用LangSmith平台的能力来管理代理生命周期，确保代理在复杂任务中保持可靠和可追踪。",
+  "tags": [
+    "persistent agents",
+    "LangSmith",
+    "agent patterns"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "LangSmith Managed Agents提供了一套模式化方法，使持久化代理的构建更加系统化和可维护。"
+}
