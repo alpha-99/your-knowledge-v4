@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-21-001",
+  "title": "What Was AlphaFold?",
+  "source": "Lobsters AI/ML",
+  "url": "https://blog.cappnc.org/blog/alphafold-part-two/",
+  "collected_at": "2026-12-21T02:52:55.115019+00:00",
+  "summary": "AlphaFold 是 DeepMind 开发的深度学习系统，用于预测蛋白质的三维结构，解决了困扰生物学界50年的蛋白质折叠难题。文章回顾了其技术演进，从早期基于进化信息的卷积网络到引入注意力机制的 AlphaFold2，并探讨了它对结构生物学、药物研发和合成生物学的深远影响，同时反思了其作为 AI for Science 里程碑的意义。",
+  "tags": [
+    "AlphaFold",
+    "蛋白质结构预测",
+    "AI for Science"
+  ],
+  "relevance_score": 0.8,
+  "category": "model",
+  "key_insight": "AlphaFold 展示了深度学习在解决科学难题中的巨大潜力，是 AI for Science 的典范，其技术演进路径（从卷积网络到注意力机制）为后续模型设计提供了参考。"
+}

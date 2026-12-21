@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-21-023",
+  "title": "Agents Are Going Async",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/agents-are-going-async",
+  "collected_at": "2026-12-21T02:52:55.115019+00:00",
+  "summary": "文章介绍Deep Agents框架中的异步子代理机制，使主代理在后台工作线程执行长任务时保持响应。通过编排器管理子代理生命周期，支持任务通知和审批流程，实现并行处理与交互式控制，提升复杂任务的执行效率和用户体验。",
+  "tags": [
+    "async",
+    "subagents",
+    "orchestration",
+    "notifications",
+    "approvals",
+    "Deep Agents"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "异步子代理通过后台执行和编排器管理，让主代理保持响应，实现并行任务处理和交互式审批，显著提升复杂代理系统的效率与可控性。"
+}

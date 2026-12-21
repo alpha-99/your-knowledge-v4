@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-21-006",
+  "title": "FIRE: Failure-Informed REcovery Post-Training for Real-Time Visual Combat",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.29995v1",
+  "collected_at": "2026-12-21T02:52:55.115019+00:00",
+  "summary": "FIRE是一种失败驱动的后训练框架，针对实时视觉战斗中的策略学习问题。传统专家数据开环收集且偏向成功轨迹，导致策略诱导的失败状态欠代表。FIRE通过闭环将策略的滚动失败转化为人类监督的课程，多模态教练将失败转化为恢复请求，构建恢复库并按失败模式检索，同时利用rollout反馈进行无critic优化和选择性回放。在《黑神话：悟空》7个Boss和2个角色配置上，FIRE在14个配置对中全部提升Boss HP Reduction，13个提升胜率，优于SFT和静态恢复。",
+  "tags": [
+    "强化学习",
+    "模仿学习",
+    "后训练"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "将策略的失败作为数据采集的课程，闭环提升后训练效率。"
+}

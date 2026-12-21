@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-21-002",
+  "title": "Measuring Solution Convergence in AI-Assisted Programming: Author-Controlled Validation and Cross-Context Evidence",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.30028v1",
+  "collected_at": "2026-12-21T02:52:55.115019+00:00",
+  "summary": "研究AI辅助编程中解决方案收敛性。作者控制验证显示标准相似度度量受作者影响（AUC 0.515-0.625），对比微调代码嵌入达到0.961且不受共享未使用模板影响。在589个在线判题问题中，ChatGPT前后，响应作者或模板的度量报告收敛，而微调度量中位数变化接近零。四小时AI允许会话中，接受解决方案比AI前更相似（+0.113），82.1%首次接受提交与AI代码答案token相同。结论：AI使用普遍时解决方案更相似，但表观收敛取决于度量。",
+  "tags": [
+    "AI辅助编程",
+    "代码相似度",
+    "对比学习",
+    "代码嵌入",
+    "收敛性"
+  ],
+  "relevance_score": 0.8,
+  "category": "llm",
+  "key_insight": "解决方案收敛性取决于度量方法，对比微调代码嵌入能准确测量AI对代码相似性的影响，而标准度量受作者模板干扰。"
+}

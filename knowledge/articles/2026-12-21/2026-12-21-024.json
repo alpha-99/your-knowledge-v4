@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-21-024",
+  "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+  "source": "Google AI Blog",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+  "collected_at": "2026-12-21T02:52:55.115019+00:00",
+  "summary": "该文章回顾 Google 2026 年面向 agentic era 的 AI 研究进展，重点呈现多模态模型、具身智能与自主智能体相关成果。视觉素材包括厨房机器人、蜂鸟以及 Gemini Neon 和 Gemma 4 模型瓦片，反映 Google 在感知、理解、规划与执行能力上的持续投入。",
+  "tags": [
+    "Google AI",
+    "agentic AI",
+    "多模态模型",
+    "具身智能",
+    "Gemini"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "Google 正将多模态基础模型与具身执行能力结合，推动 AI 从对话助手转向可完成复杂任务的自主智能体。"
+}

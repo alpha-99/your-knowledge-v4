@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-21-009",
+  "title": "OS-Native Agents: Autonomous Task Management in the Dynamic Mobile World",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.29976v1",
+  "collected_at": "2026-12-21T02:52:55.115019+00:00",
+  "summary": "本文提出OS-native agents，将自主代理集成到操作系统原生状态、能力和信任机制中，使其能实时接收应用与系统变化，并通过原生接口在权限检查下执行任务。作者在Android上实现该概念，并构建DynamicWorld基准，模拟共享手机上的多任务动态场景。实验显示，GPT-5.4驱动的OS-native代理完成78.4%的任务，远超GUI代理MobileClaw的47.0%，且模型调用减少51.1%，证明了OS级集成对动态移动环境中自主任务管理的有效性。",
+  "tags": [
+    "OS-native agents",
+    "autonomous task management",
+    "mobile agents",
+    "Android",
+    "DynamicWorld"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "将代理嵌入操作系统原生机制，使其能感知动态变化并高效协调多任务，显著优于传统GUI代理。"
+}

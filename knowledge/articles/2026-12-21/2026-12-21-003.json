@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-21-003",
+  "title": "DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.30014v1",
+  "collected_at": "2026-12-21T02:52:55.115019+00:00",
+  "summary": "本文提出DuetHarness，一种针对LLM代理的策略与运行时（harness）双向联合优化方法。作者将策略与harness的交互建模为共同收益博弈，通过交替执行近似最佳响应步骤实现协同优化：冻结策略时，编辑器从rollout反馈中学习修订harness；固定harness时，策略则对当前及历史harness进行训练。在三个代理基准上，使用Qwen3.5-9B模型，DuetHarness一致优于vanilla agent和强基线。消融实验表明，性能提升源于交替式共同优化，而非简单同时优化两侧。代码已开源。",
+  "tags": [
+    "LLM Agent",
+    "Co-Optimization",
+    "Policy-Harness"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "将策略与harness的交互建模为共同收益博弈，通过交替最佳响应实现双向协同优化，显著提升LLM代理性能。"
+}

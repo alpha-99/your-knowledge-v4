@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-21-011",
+  "title": "Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.29963v1",
+  "collected_at": "2026-12-21T02:52:55.115019+00:00",
+  "summary": "该研究提出CoEnv，一种针对具身LVLM的黑盒、可泛化、易部署的越狱攻击方法。CoEnv通过将分解的恶意查询写入多模态环境，利用感知混淆、结构偏向认知和动作安全对齐不平衡三个漏洞，在感知、认知和动作阶段实现攻击。同时构建SafeEnvBench基准，包含人工精选的高质量样本，用于评估具身LVLM在多模态环境下的安全性。在模拟器和物理世界场景中的大量实验证明了CoEnv相比现有方法的有效性和优越性。",
+  "tags": [
+    "jailbreak",
+    "LVLM",
+    "embodied agent",
+    "safety",
+    "benchmark"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "看似无害的多模态环境线索组合可传达恶意意图，暴露了具身LVLM在感知、认知和动作阶段的安全漏洞。"
+}

@@ -8440,5 +8440,208 @@
     "category": "agent",
     "relevance_score": 0.8,
     "path": "knowledge/articles/2026-12-20/2026-12-20-026.json"
+  },
+  {
+    "id": "2026-12-21-000",
+    "title": "Ebony-Vinyl/dsh-our-free-model",
+    "category": "tool",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-21/2026-12-21-000.json"
+  },
+  {
+    "id": "2026-12-21-001",
+    "title": "What Was AlphaFold?",
+    "category": "model",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-21/2026-12-21-001.json"
+  },
+  {
+    "id": "2026-12-21-002",
+    "title": "Measuring Solution Convergence in AI-Assisted Programming: Author-Controlled Validation and Cross-Context Evidence",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-21/2026-12-21-002.json"
+  },
+  {
+    "id": "2026-12-21-003",
+    "title": "DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-21/2026-12-21-003.json"
+  },
+  {
+    "id": "2026-12-21-004",
+    "title": "VideoTBA: Building Time Budget Awareness into Long-Video Reasoning Agents",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-21/2026-12-21-004.json"
+  },
+  {
+    "id": "2026-12-21-005",
+    "title": "Spectral Perturbation based Active Learning for Tiny Object Detection",
+    "category": "computer_vision",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-21/2026-12-21-005.json"
+  },
+  {
+    "id": "2026-12-21-006",
+    "title": "FIRE: Failure-Informed REcovery Post-Training for Real-Time Visual Combat",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-21/2026-12-21-006.json"
+  },
+  {
+    "id": "2026-12-21-007",
+    "title": "R3DBridge: Structured-Latent Bridge for 3D Restoration",
+    "category": "framework",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-21/2026-12-21-007.json"
+  },
+  {
+    "id": "2026-12-21-008",
+    "title": "Masked Video-Action Prediction",
+    "category": "framework",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-21/2026-12-21-008.json"
+  },
+  {
+    "id": "2026-12-21-009",
+    "title": "OS-Native Agents: Autonomous Task Management in the Dynamic Mobile World",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-21/2026-12-21-009.json"
+  },
+  {
+    "id": "2026-12-21-010",
+    "title": "SafeDarwin: Anchored Evolution of Context-Conditioned Safety Memory for Vision-Language Models",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-21/2026-12-21-010.json"
+  },
+  {
+    "id": "2026-12-21-011",
+    "title": "Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-21/2026-12-21-011.json"
+  },
+  {
+    "id": "2026-12-21-012",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-21/2026-12-21-012.json"
+  },
+  {
+    "id": "2026-12-21-013",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "category": "framework",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-21/2026-12-21-013.json"
+  },
+  {
+    "id": "2026-12-21-014",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-21/2026-12-21-014.json"
+  },
+  {
+    "id": "2026-12-21-015",
+    "title": "Expanding our safeguards on AI research - Anthropic",
+    "category": "llm",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-21/2026-12-21-015.json"
+  },
+  {
+    "id": "2026-12-21-016",
+    "title": "Progress on FlashProve: New features and improved efficiency - Anthropic",
+    "category": "tool",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-21/2026-12-21-016.json"
+  },
+  {
+    "id": "2026-12-21-017",
+    "title": "Introducing Claude Conjectures - Anthropic",
+    "category": "llm",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-21/2026-12-21-017.json"
+  },
+  {
+    "id": "2026-12-21-018",
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "category": "llm",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-21/2026-12-21-018.json"
+  },
+  {
+    "id": "2026-12-21-019",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-21/2026-12-21-019.json"
+  },
+  {
+    "id": "2026-12-21-020",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "category": "framework",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-21/2026-12-21-020.json"
+  },
+  {
+    "id": "2026-12-21-021",
+    "title": "Patterns for building persistent agents",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-21/2026-12-21-021.json"
+  },
+  {
+    "id": "2026-12-21-022",
+    "title": "raven-1: a model for evaluating agent trajectories",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-21/2026-12-21-022.json"
+  },
+  {
+    "id": "2026-12-21-023",
+    "title": "Agents Are Going Async",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-21/2026-12-21-023.json"
+  },
+  {
+    "id": "2026-12-21-024",
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-21/2026-12-21-024.json"
+  },
+  {
+    "id": "2026-12-21-025",
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "category": "rag",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-21/2026-12-21-025.json"
+  },
+  {
+    "id": "2026-12-21-026",
+    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "category": "tool",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-21/2026-12-21-026.json"
+  },
+  {
+    "id": "2026-12-21-027",
+    "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+    "category": "llm",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-21/2026-12-21-027.json"
+  },
+  {
+    "id": "2026-12-21-028",
+    "title": "The year AI got better, and the backlash got worse",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-21/2026-12-21-028.json"
   }
 ]

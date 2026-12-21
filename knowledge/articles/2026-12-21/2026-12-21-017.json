@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-21-017",
+  "title": "Introducing Claude Conjectures - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5",
+  "collected_at": "2026-12-21T02:52:55.115019+00:00",
+  "summary": "Anthropic 推出 Claude Conjectures，一项旨在增强 Claude 模型推理能力的新功能或研究框架。该机制鼓励模型在回答复杂问题前先提出并验证多个假设，通过结构化推理路径提升结论的可靠性。这类似于思维链的扩展，但更强调假设生成与证伪过程，有望改善模型在数学、科学和逻辑任务上的表现，并提高可解释性。",
+  "tags": [
+    "Claude",
+    "推理增强",
+    "假设生成",
+    "可解释性",
+    "Anthropic"
+  ],
+  "relevance_score": 0.75,
+  "category": "llm",
+  "key_insight": "通过显式生成和验证假设，Claude 的推理过程更透明且更稳健。"
+}

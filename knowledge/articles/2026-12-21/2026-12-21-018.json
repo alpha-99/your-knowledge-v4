@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-21-018",
+  "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+  "collected_at": "2026-12-21T02:52:55.115019+00:00",
+  "summary": "本文探讨了使用NVIDIA Nemotron 3.5 Transcribe模型进行阿拉伯语语音识别（ASR）时，提示词语言对转录性能的影响。研究发现，在提示词中使用阿拉伯语而非英语，能够显著提升阿拉伯语语音转录的准确率和质量。这一发现对多语言ASR系统的部署具有重要指导意义，表明模型对提示词语言具有敏感性，最佳实践应根据目标语言调整提示策略。",
+  "tags": [
+    "ASR",
+    "阿拉伯语",
+    "NVIDIA Nemotron",
+    "多语言",
+    "提示工程"
+  ],
+  "relevance_score": 0.75,
+  "category": "llm",
+  "key_insight": "在多语言ASR任务中，使用与目标语言一致的提示词语言能显著提升转录性能，提示词语言选择是影响模型表现的关键因素。"
+}

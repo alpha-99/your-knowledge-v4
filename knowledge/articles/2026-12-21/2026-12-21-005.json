@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-21-005",
+  "title": "Spectral Perturbation based Active Learning for Tiny Object Detection",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.29998v1",
+  "collected_at": "2026-12-21T02:52:55.115019+00:00",
+  "summary": "针对小目标检测中标注成本高昂且现有主动学习方法因漏检而失效的问题，提出SALT方法。通过分析深度卷积编码后特征图的频域特性，发现小目标判别信息集中于低中频段，高频含混叠残差。SALT对特征图施加自适应低通滤波，比较滤波前后预测差异，从而揭示漏检和脆弱检测，优先标注这些样本。在四个基准和三种检测器上超越现有主动学习方法，仅用25%训练图像即可优于全监督模型。",
+  "tags": [
+    "小目标检测",
+    "主动学习",
+    "频域分析"
+  ],
+  "relevance_score": 0.85,
+  "category": "computer_vision",
+  "key_insight": "通过频域低通滤波扰动特征图，比较滤波前后预测差异，可有效暴露小目标检测中的漏检和脆弱检测，从而指导主动学习标注。"
+}

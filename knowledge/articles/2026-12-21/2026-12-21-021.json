@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-21-021",
+  "title": "Patterns for building persistent agents",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+  "collected_at": "2026-12-21T02:52:55.115019+00:00",
+  "summary": "本文介绍了使用LangSmith Managed Agents构建持久化智能体的六种架构模式。持久化智能体能够在多次交互中保持状态和上下文，区别于无状态的单次调用。文章涵盖会话管理、记忆持久化、长期存储等核心模式，每种模式均提供完整的代码实现示例。这些模式帮助开发者解决智能体在长时间运行任务中的状态维护、上下文窗口管理和跨会话记忆等关键挑战，适用于需要多轮对话、任务追踪和知识积累的AI应用场景。",
+  "tags": [
+    "persistent-agents",
+    "LangSmith",
+    "agent-architecture",
+    "state-management",
+    "LangChain"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "持久化智能体的核心挑战在于状态管理，通过六种模式（如会话持久化、外部记忆存储等）可实现智能体跨交互的连续性和上下文保持。"
+}

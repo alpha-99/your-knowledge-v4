@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-21-014",
+  "title": "Introducing GPT-Live-1.2 with full-duplex video",
+  "source": "OpenAI Blog",
+  "url": "https://openai.com/index/introducing-gpt-live-1-2",
+  "collected_at": "2026-12-21T02:52:55.115019+00:00",
+  "summary": "GPT-Live-1.2是OpenAI推出的新一代多模态大模型，首次为ChatGPT和API引入全双工视频能力。它能够同时接收用户共享的视觉信息（如屏幕、摄像头画面）并实时进行语音交互，实现真正的双向实时通信。该模型融合了视觉理解、语音识别与生成、以及自然语言推理，支持用户边看边聊，适用于远程协作、实时辅导、视频会议等场景。通过API，开发者可构建具备实时视觉感知能力的智能应用，推动AI从文本对话向多模态实时交互演进。",
+  "tags": [
+    "全双工视频",
+    "多模态交互",
+    "实时AI"
+  ],
+  "relevance_score": 0.8,
+  "category": "llm",
+  "key_insight": "GPT-Live-1.2通过全双工视频实现实时视觉与语音双向交互，标志着AI助手从文本对话向多模态实时协作的范式转变。"
+}

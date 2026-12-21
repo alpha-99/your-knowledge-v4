@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-21-010",
+  "title": "SafeDarwin: Anchored Evolution of Context-Conditioned Safety Memory for Vision-Language Models",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.29966v1",
+  "collected_at": "2026-12-21T02:52:55.115019+00:00",
+  "summary": "SafeDarwin 针对视觉语言模型在上下文安全中出现的“记忆误用”问题（即自反思记忆检索到的过往经验反而破坏了本可正确回答的无记忆答案），提出一种免训练框架。该框架维护一个由上下文条件化安全策略组成的紧凑种群，每个策略显式定义其适用/不适用条件及响应方式。通过成对内容评判器作为无标签的决策适应度函数，以胜/平/负判定选择最终输出和存活策略。锚定进化将种群成员资格与输出可用性解耦，新变体需在后续输入中赢得净胜才被接纳，而祖先策略即使退出种群仍作为精英参与输出竞争。在 MM-SafetyBench++ 上，SafeDarwin 将记忆破坏正确无记忆答案的比率从 8.1% 降至 3.4%，平均上下文正确率达 94.5%，优于已发表防御方法，并在 OCR 攻击和 SIUO 上领先，且可扩展至更大模型。",
+  "tags": [
+    "vision-language model",
+    "safety",
+    "memory",
+    "evolution",
+    "training-free"
+  ],
+  "relevance_score": 0.8,
+  "category": "llm",
+  "key_insight": "通过锚定进化解耦种群成员资格与输出可用性，让祖先策略作为精英持续竞争，从而避免自反思记忆破坏正确的无记忆回答。"
+}

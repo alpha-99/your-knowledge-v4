@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-21-008",
+  "title": "Masked Video-Action Prediction",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.29977v1",
+  "collected_at": "2026-12-21T02:52:55.115019+00:00",
+  "summary": "本文提出Video-Action Joint Predictor (VAJP)，将轨迹表示为帧和动作的交错序列，训练单一双向Transformer通过掩码填充统一实现前向预测、动作推断和规划。针对联合训练中的动作盲区问题，提出块跨度掩码和视觉正则化加以消除。该模型仅1.15M参数，规划仅需1.8ms前向传播，无需CEM搜索，在3D Cube和Navier-Stokes任务上超越匹配或更大规模的CEM规划器，并优于17倍大的DINO-WM。在移动相机和亮度/噪声扰动下表现鲁棒，且以小于LeWM一半的尺寸在测试域上超越LeWM。",
+  "tags": [
+    "world model",
+    "masked prediction",
+    "planning",
+    "video prediction",
+    "action inference"
+  ],
+  "relevance_score": 0.85,
+  "category": "framework",
+  "key_insight": "通过将帧和动作交错序列进行掩码预测，统一了前向预测、动作推断和规划，使规划成为掩码推理而非搜索，实现了高效且鲁棒的世界建模。"
+}

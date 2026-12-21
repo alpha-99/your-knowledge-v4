@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-21-004",
+  "title": "VideoTBA: Building Time Budget Awareness into Long-Video Reasoning Agents",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.30006v1",
+  "collected_at": "2026-12-21T02:52:55.115019+00:00",
+  "summary": "VideoTBA提出时间预算感知的长视频问答新问题，要求智能体在用户指定的墙钟时间内作答。通过两阶段训练：先用模拟学生时钟的SFT蒸馏教师轨迹，再用时间预算GRPO奖励按时且基于证据的答案。在四个基准上，8B模型在15-120秒预算下均达到最优准确率，最高提升12.1分，按时回答率超97%。消融显示模拟时钟和接地判断是关键。",
+  "tags": [
+    "长视频理解",
+    "时间预算",
+    "多模态智能体"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "让视频智能体学会根据时间预算调整推理策略，可在不牺牲准确率的前提下按时作答。"
+}
