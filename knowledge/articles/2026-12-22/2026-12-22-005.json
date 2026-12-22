@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-22-005",
+  "title": "A Graded Delegation Architecture for Agentic Commerce",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.31368v1",
+  "collected_at": "2026-12-22T04:36:47.476256+00:00",
+  "summary": "本文提出一种分级委托架构，用于消费者代理商务中自主代理与不可逆支付之间的交互。通过决策权、执行自主权和异常权三个可观察轴定位部署，并定义六个典型配置。核心贡献包括：构建绑定人类委托人和代理的策略层，利用治理通道的延迟和带外认证限制欺骗收益；将委托级别表示为令牌和决策记录的谓词合取，使审计员可验证级别声明；证明异常权独立于普通行动限制，不可逆承诺后的补救措施需单独约束。设计逐约束推导，并实现测试台验证级别声明、注入故障、测量成本及比较四个代理臂。",
+  "tags": [
+    "agentic commerce",
+    "delegation",
+    "governance",
+    "security",
+    "autonomy"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "通过三个可观察轴（决策权、执行自主权、异常权）量化代理委托程度，并设计策略层和审计机制，以在安全与自主性之间取得平衡。"
+}

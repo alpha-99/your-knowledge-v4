@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-22-012",
+  "title": "Choose Your Moment: Selective Evolution of LLM Agents via Latent Reasoning Dynamics",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.33056v1",
+  "collected_at": "2026-12-22T04:36:47.476256+00:00",
+  "summary": "本文提出Latch框架，解决长程LLM智能体自我进化中何时更新参数的问题。通过编码潜在推理轨迹并提取深度到浅层的推理修正，判断这些修正是否可由共享参数变化局部实现且跨查询一致，从而预测立即更新相对于等待的有限时域优势。对预测有益的步骤，采用冻结深层推理路径监督浅层模型进行on-policy自蒸馏，并用经验回放缓解能力退化。实验表明该方法在长程基准上提升累积任务效用与能力保持，同时降低更新开销。",
+  "tags": [
+    "LLM agent",
+    "self-evolution",
+    "latent reasoning",
+    "selective distillation",
+    "experience replay"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "通过潜在推理动态预测更新时机，选择性进化比盲目频繁更新更高效且能保持已有能力。"
+}

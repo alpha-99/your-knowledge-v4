@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-22-007",
+  "title": "DNPMorph: Direct Noise-Path Optimization for Smooth and Consistent Diffusion Morphing",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.33102v1",
+  "collected_at": "2026-12-22T04:36:47.476256+00:00",
+  "summary": "DNPMorph 是一种基于扩散模型的图像变形方法，直接优化变形路径上的噪声潜变量以最小化生成帧的平滑度目标，采用零阶优化避免对扩散采样过程求导，将路径初始化为球面线性插值并粗到细优化。理论分析条件下降，实验在四个基准上优于现有方法，在路径平滑度上全部领先，FID 上三胜一负，成为新的 SOTA，但测试时计算成本较高。",
+  "tags": [
+    "扩散模型",
+    "图像变形",
+    "零阶优化"
+  ],
+  "relevance_score": 0.75,
+  "category": "diffusion",
+  "key_insight": "直接优化噪声路径而非通过采样过程求导，用零阶优化实现平滑一致的扩散变形。"
+}

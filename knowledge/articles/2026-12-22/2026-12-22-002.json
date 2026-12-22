@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-22-002",
+  "title": "OpenAI Voyager",
+  "source": "Hacker News Best",
+  "url": "https://openai.com/index/voyager/",
+  "collected_at": "2026-12-22T04:36:47.476256+00:00",
+  "summary": "OpenAI Voyager是一个基于LLM的自主智能体，能够在Minecraft中终身学习。它通过自动课程生成任务，利用技能库存储可复用的代码，并通过迭代提示机制不断改进。Voyager的独特贡献在于：首次将LLM作为控制器与开放世界环境（Minecraft）结合，实现了无需人工干预的终身学习；其技能库机制允许智能体积累和复用复杂行为，自动课程则根据当前能力动态调整任务难度，从而突破了传统强化学习在稀疏奖励环境中的局限。Voyager展示了LLM在开放世界中的探索、技能获取和适应能力，为具身智能和自主代理提供了新范式。",
+  "tags": [
+    "LLM",
+    "自主智能体",
+    "Minecraft",
+    "终身学习",
+    "技能库"
+  ],
+  "relevance_score": 0.9,
+  "category": "agent",
+  "key_insight": "Voyager的独特贡献在于将LLM作为控制器，结合技能库和自动课程，在开放世界（Minecraft）中实现了无需人工干预的终身学习，为具身智能提供了新范式。"
+}

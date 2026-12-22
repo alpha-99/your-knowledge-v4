@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-22-030",
+  "title": "Nvidia scandal propels Congress to crack down on chip exports",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+  "collected_at": "2026-12-22T04:36:47.476256+00:00",
+  "summary": "美国国会因英伟达大规模安全丑闻，在年底最后几周罕见地以331-0全票通过三项芯片出口管制法案，包括AI OVERWATCH Act、MATCH Act和Chip法案，并提交总统特朗普签署。这些法案旨在加强AI芯片出口监管，防止技术泄露，可能重塑全球AI芯片供应链，对依赖先进芯片的AI产业产生深远影响。",
+  "tags": [
+    "芯片出口管制",
+    "英伟达",
+    "AI政策"
+  ],
+  "relevance_score": 0.75,
+  "category": "tool",
+  "key_insight": "英伟达安全丑闻促使美国国会全票通过芯片出口管制法案，标志着AI硬件供应链将面临更严格的政府监管。"
+}

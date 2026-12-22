@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-22-031",
+  "title": "Anthropic debuts new models with controversial restrictions on AI research",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+  "collected_at": "2026-12-22T04:36:47.476256+00:00",
+  "summary": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6 模型，宣称是更智能的日常编码和专业工作工具。但更受关注的是，Anthropic 提前宣布将限制其模型协助更多形式的 AI 研究，引发关于 AI 安全与开放研究之间矛盾的争议。",
+  "tags": [
+    "AI安全",
+    "模型限制",
+    "Anthropic",
+    "Claude",
+    "研究伦理"
+  ],
+  "relevance_score": 0.8,
+  "category": "llm",
+  "key_insight": "Anthropic 在推出新模型的同时收紧对 AI 研究的限制，凸显了 AI 安全与学术自由之间的张力。"
+}

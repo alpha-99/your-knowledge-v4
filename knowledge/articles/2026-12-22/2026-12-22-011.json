@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-22-011",
+  "title": "Understanding the \"Recursive\" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.33075v1",
+  "collected_at": "2026-12-22T04:36:47.476256+00:00",
+  "summary": "本文提出RSI-Kernel，一个两循环AI加速器内核优化框架，实现递归自我改进。内环进行证据引导的细化，外环从父策略中蒸馏可复用规则并初始化后继更新。在QuantMatmul上超过强编码代理，在DepthwiseConv2D上继承学习父策略优于从头重写，在KDA内核上实现1.53倍加速。该框架表明，利用执行经验改进优化器本身而非仅目标内核，可突破局部最优。",
+  "tags": [
+    "递归自我改进",
+    "内核优化",
+    "编码代理"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "递归自我改进的关键在于将执行经验用于改进优化器本身，而不仅是目标内核，从而突破局部最优。"
+}

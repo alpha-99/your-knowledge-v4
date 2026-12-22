@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-22-003",
+  "title": "Piloting a speed limit on AI self-improvement",
+  "source": "Lobsters AI/ML",
+  "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+  "collected_at": "2026-12-22T04:36:47.476256+00:00",
+  "summary": "Anthropic提出了一种对AI自我改进设置速度限制的试点方案。该方案旨在通过监控和限制模型自我改进的速率，防止AI系统在自我迭代过程中出现失控加速，从而降低安全风险。具体措施可能包括：对模型改进的幅度设定上限、引入人工审核环节、以及建立可追溯的改进日志。该试点反映了Anthropic在AI安全领域的前沿探索，为未来AGI治理提供了实践参考。",
+  "tags": [
+    "AI安全",
+    "自我改进",
+    "Anthropic",
+    "速度限制",
+    "AGI治理"
+  ],
+  "relevance_score": 0.8,
+  "category": "safety",
+  "key_insight": "Anthropic的试点方案通过限制AI自我改进的速度，为防范失控性自我迭代提供了可操作的治理机制。"
+}

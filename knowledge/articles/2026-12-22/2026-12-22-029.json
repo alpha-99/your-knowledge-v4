@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-22-029",
+  "title": "Introducing EmbeddingGemma for Biomedicine",
+  "source": "Google AI Blog",
+  "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+  "collected_at": "2026-12-22T04:36:47.476256+00:00",
+  "summary": "EmbeddingGemma for Biomedicine 是 Google 推出的基于 Gemma 架构的嵌入模型，专门针对生物医学领域优化。该模型通过在海量生物医学文本上训练，能够生成高质量的向量表示，用于语义检索、文档分类和知识发现等任务。它旨在提升生物医学信息检索的准确性和效率，支持研究人员快速获取相关文献和数据。",
+  "tags": [
+    "嵌入模型",
+    "生物医学",
+    "Gemma"
+  ],
+  "relevance_score": 0.8,
+  "category": "llm",
+  "key_insight": "基于Gemma的领域专用嵌入模型，显著提升生物医学文本的语义检索能力。"
+}

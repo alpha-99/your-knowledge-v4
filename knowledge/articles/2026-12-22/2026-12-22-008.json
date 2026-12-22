@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-22-008",
+  "title": "Frontier vision-language models match specialised models on chest X-rays and locate findings better",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.33094v1",
+  "collected_at": "2026-12-22T04:36:47.476256+00:00",
+  "summary": "该研究首次将前沿视觉语言模型（如Claude、GPT、Gemini）与15个医学专用VLM、16个通用VLM及2个分类器在1000张胸片上进行对比。结果显示，前沿VLM在肺实变和气胸的分类准确率上超越或匹敌专用模型（AUROC最高0.866），在病灶定位上平均重叠度更高，且对提示词变化更稳健（AUROC变化≤0.024）。最佳开源医学VLM仅43亿参数，可在本地GPU运行，兼顾性能与数据隐私。",
+  "tags": [
+    "视觉语言模型",
+    "医学影像",
+    "模型对比"
+  ],
+  "relevance_score": 0.9,
+  "category": "llm",
+  "key_insight": "通用前沿VLM在胸片诊断和病灶定位上已超越医学专用模型，且对提示词更鲁棒，开源小模型可本地部署。"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-22-009",
+  "title": "Breaking the High-Frequency Transmission Bottleneck of SAM3 for Complex Scene Segmentation",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.33088v1",
+  "collected_at": "2026-12-22T04:36:47.476256+00:00",
+  "summary": "针对SAM3在复杂场景中细粒度边界分割不足的问题，作者通过频域分析发现预训练编码器仍保留边界高频线索，但SimpleFPN各分支传递不均，形成高频传输瓶颈；同时高范数token会带来异常背景响应。据此提出语义引导的高频传输恢复框架：内部路径从浅层特征提取结构线索并注入深层特征，外部路径利用图像域高频先验优化高分辨率FPN特征，并通过语义净化抑制背景纹理与噪声。实验显示其在伪装、玻璃和透明物体分割上显著提升SAM3性能。",
+  "tags": [
+    "SAM3",
+    "语义分割",
+    "频域分析",
+    "细粒度边界",
+    "参数高效"
+  ],
+  "relevance_score": 0.78,
+  "category": "segmentation",
+  "key_insight": "SAM3的细粒度边界失败源于高频线索在FPN分支中的不均匀传递，而非编码器完全缺失高频信息。"
+}

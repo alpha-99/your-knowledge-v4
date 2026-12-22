@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-22-023",
+  "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+  "collected_at": "2026-12-22T04:36:47.476256+00:00",
+  "summary": "该博客介绍了一种针对Qwen4模型的高效harness适配器方案，通过单一LoRA适配器实现不同推理水平下的代理编码任务。该适配器能够动态适应从基础到高级的推理需求，无需为每个推理级别单独训练或加载模型，显著降低了部署复杂度和资源消耗，同时保持了编码性能。实验表明，该方案在多种编码基准上均能达到与全量微调相当的效果，为多级别推理场景提供了轻量级、可扩展的解决方案。",
+  "tags": [
+    "Qwen4",
+    "LoRA",
+    "Agentic Coding",
+    "推理适配",
+    "高效微调"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "单一LoRA适配器可覆盖多个推理级别，实现高效代理编码，简化部署并保持性能。"
+}

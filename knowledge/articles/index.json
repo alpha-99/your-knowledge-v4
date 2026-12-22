@@ -8643,5 +8643,236 @@
     "category": "agent",
     "relevance_score": 0.8,
     "path": "knowledge/articles/2026-12-21/2026-12-21-028.json"
+  },
+  {
+    "id": "2026-12-22-000",
+    "title": "Upload your agent logs to accelerate open-source LLM research",
+    "category": "agent",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-22/2026-12-22-000.json"
+  },
+  {
+    "id": "2026-12-22-001",
+    "title": "Claude sabotaged latest Strata release?",
+    "category": "tool",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-22/2026-12-22-001.json"
+  },
+  {
+    "id": "2026-12-22-002",
+    "title": "OpenAI Voyager",
+    "category": "agent",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-22/2026-12-22-002.json"
+  },
+  {
+    "id": "2026-12-22-003",
+    "title": "Piloting a speed limit on AI self-improvement",
+    "category": "safety",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-22/2026-12-22-003.json"
+  },
+  {
+    "id": "2026-12-22-004",
+    "title": "Is this a pigeon? (×300)",
+    "category": "tool",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-22/2026-12-22-004.json"
+  },
+  {
+    "id": "2026-12-22-005",
+    "title": "A Graded Delegation Architecture for Agentic Commerce",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-22/2026-12-22-005.json"
+  },
+  {
+    "id": "2026-12-22-006",
+    "title": "Stochastic Constraint Sampling for Energy-Based Constraint Satisfaction Problems: A Two-Stage Analysis",
+    "category": "tool",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-22/2026-12-22-006.json"
+  },
+  {
+    "id": "2026-12-22-007",
+    "title": "DNPMorph: Direct Noise-Path Optimization for Smooth and Consistent Diffusion Morphing",
+    "category": "diffusion",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-22/2026-12-22-007.json"
+  },
+  {
+    "id": "2026-12-22-008",
+    "title": "Frontier vision-language models match specialised models on chest X-rays and locate findings better",
+    "category": "llm",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-22/2026-12-22-008.json"
+  },
+  {
+    "id": "2026-12-22-009",
+    "title": "Breaking the High-Frequency Transmission Bottleneck of SAM3 for Complex Scene Segmentation",
+    "category": "segmentation",
+    "relevance_score": 0.78,
+    "path": "knowledge/articles/2026-12-22/2026-12-22-009.json"
+  },
+  {
+    "id": "2026-12-22-010",
+    "title": "All-amplitude modulation in a joint Fourier-Spatial optical convolutional neural network for multi-task classification",
+    "category": "optical-computing",
+    "relevance_score": 0.78,
+    "path": "knowledge/articles/2026-12-22/2026-12-22-010.json"
+  },
+  {
+    "id": "2026-12-22-011",
+    "title": "Understanding the \"Recursive\" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-22/2026-12-22-011.json"
+  },
+  {
+    "id": "2026-12-22-012",
+    "title": "Choose Your Moment: Selective Evolution of LLM Agents via Latent Reasoning Dynamics",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-22/2026-12-22-012.json"
+  },
+  {
+    "id": "2026-12-22-013",
+    "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
+    "category": "agent",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-22/2026-12-22-013.json"
+  },
+  {
+    "id": "2026-12-22-014",
+    "title": "CLEAR: Combining Scene Changes and Action Trajectories for Robot Control",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-22/2026-12-22-014.json"
+  },
+  {
+    "id": "2026-12-22-015",
+    "title": "Introducing OpenAI Voyager",
+    "category": "llm",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-22/2026-12-22-015.json"
+  },
+  {
+    "id": "2026-12-22-016",
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-22/2026-12-22-016.json"
+  },
+  {
+    "id": "2026-12-22-017",
+    "title": "The next generation of game development",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-22/2026-12-22-017.json"
+  },
+  {
+    "id": "2026-12-22-018",
+    "title": "How AI is changing AI research - Anthropic",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-22/2026-12-22-018.json"
+  },
+  {
+    "id": "2026-12-22-019",
+    "title": "Piloting a speed limit on AI self-improvement - Anthropic",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-22/2026-12-22-019.json"
+  },
+  {
+    "id": "2026-12-22-020",
+    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 - Anthropic",
+    "category": "llm",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-22/2026-12-22-020.json"
+  },
+  {
+    "id": "2026-12-22-021",
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-22/2026-12-22-021.json"
+  },
+  {
+    "id": "2026-12-22-022",
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-22/2026-12-22-022.json"
+  },
+  {
+    "id": "2026-12-22-023",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-22/2026-12-22-023.json"
+  },
+  {
+    "id": "2026-12-22-024",
+    "title": "Patterns for building persistent agents",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-22/2026-12-22-024.json"
+  },
+  {
+    "id": "2026-12-22-025",
+    "title": "Building a CLI for coding agents",
+    "category": "tool",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-22/2026-12-22-025.json"
+  },
+  {
+    "id": "2026-12-22-026",
+    "title": "How we built raven-1 to evaluate million-token agent trajectories",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-22/2026-12-22-026.json"
+  },
+  {
+    "id": "2026-12-22-027",
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-22/2026-12-22-027.json"
+  },
+  {
+    "id": "2026-12-22-028",
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "category": "agent",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-22/2026-12-22-028.json"
+  },
+  {
+    "id": "2026-12-22-029",
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-22/2026-12-22-029.json"
+  },
+  {
+    "id": "2026-12-22-030",
+    "title": "Nvidia scandal propels Congress to crack down on chip exports",
+    "category": "tool",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-22/2026-12-22-030.json"
+  },
+  {
+    "id": "2026-12-22-031",
+    "title": "Anthropic debuts new models with controversial restrictions on AI research",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-22/2026-12-22-031.json"
+  },
+  {
+    "id": "2026-12-22-032",
+    "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+    "category": "llm",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-22/2026-12-22-032.json"
   }
 ]

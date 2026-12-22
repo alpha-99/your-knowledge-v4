@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-22-019",
+  "title": "Piloting a speed limit on AI self-improvement - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw?oc=5",
+  "collected_at": "2026-12-22T04:36:47.476256+00:00",
+  "summary": "Anthropic 提出对 AI 自我改进能力实施速度限制的试点方案。该方案旨在防止 AI 系统以过快速度提升自身能力，从而降低失控风险。通过设定改进速率的上限，确保人类有足够时间进行监督和调整。此举措体现了对前沿 AI 安全性的关注，并尝试在技术发展速度与安全可控性之间取得平衡。",
+  "tags": [
+    "AI安全",
+    "自我改进",
+    "速度限制"
+  ],
+  "relevance_score": 0.8,
+  "category": "llm",
+  "key_insight": "对 AI 自我改进设置速度上限，是平衡技术发展与安全风险的关键策略。"
+}

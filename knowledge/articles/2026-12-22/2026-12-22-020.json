@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-22-020",
+  "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUl9Gc3RDdDlSWllGc0RwM3RVMFFNS3Frakg0T2lONGROTGRYZi1ZaVlEYnlfTlpuQlBoeUJ3NW8za2VwTzZ3NFRZQVVWNDZFUDJvR3hSU2RxOWNDUGEtUjZKaGFMY1U?oc=5",
+  "collected_at": "2026-12-22T04:36:47.476256+00:00",
+  "summary": "Anthropic发布Claude Opus 5.6和Sonnet 5.6，作为其最新一代大语言模型。这些模型在推理能力、上下文长度、多模态理解等方面均有显著提升，旨在提供更智能、更可靠的AI助手体验。新版本可能优化了长文本处理、代码生成和复杂任务执行能力，并加强了安全对齐。",
+  "tags": [
+    "Claude",
+    "Anthropic",
+    "大模型",
+    "多模态",
+    "推理"
+  ],
+  "relevance_score": 0.9,
+  "category": "llm",
+  "key_insight": "Claude Opus 5.6和Sonnet 5.6通过增强推理与多模态能力，进一步巩固Anthropic在高端AI模型市场的竞争力。"
+}

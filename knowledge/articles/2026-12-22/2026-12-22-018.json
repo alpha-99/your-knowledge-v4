@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-22-018",
+  "title": "How AI is changing AI research - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zZ2NoMEF3bzF6cDlfZFFZaF9fMUlnSExMMDJYSTUtMGllRnp2dm5LeW9tZk5oVUVTSHlzRFhYNTRObHpZY2oxLTlYYlNIVDR1YmFnb1l0MjZiaHI3YkNyMnFBYk1JLVFWQ3c?oc=5",
+  "collected_at": "2026-12-22T04:36:47.476256+00:00",
+  "summary": "Anthropic 探讨了 AI 如何正在改变 AI 研究本身。文章指出，大语言模型正被用于自动化研究流程，包括文献综述、假设生成、实验设计和代码编写，从而加速科学发现。这种'AI 辅助研究'不仅提高了效率，还使研究人员能够探索更复杂的问题。Anthropic 强调，AI 在研究中扮演的角色正从工具演变为协作伙伴，推动 AI 领域自身的发展。",
+  "tags": [
+    "AI research",
+    "automation",
+    "Anthropic"
+  ],
+  "relevance_score": 0.8,
+  "category": "llm",
+  "key_insight": "AI 正在从研究工具转变为自主协作伙伴，加速 AI 领域的科学发现进程。"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-22-010",
+  "title": "All-amplitude modulation in a joint Fourier-Spatial optical convolutional neural network for multi-task classification",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.33076v1",
+  "collected_at": "2026-12-22T04:36:47.476256+00:00",
+  "summary": "本文提出联合傅里叶-空间光卷积神经网络FS-OCNN，用于多任务图像分类。网络包含三层级联4f卷积层和两层空间调制层，均采用无源振幅掩模；通过联合优化四个共享掩模与任务特定傅里叶平面掩模，仅替换最终掩模即可切换任务，无需改动共享光学结构。在MNIST、Fashion-MNIST和Kuzushiji-MNIST上验证了共享架构的多任务分类可行性，展示了资源高效的灵活光学计算方案。",
+  "tags": [
+    "光学卷积神经网络",
+    "多任务分类",
+    "傅里叶光学计算",
+    "振幅掩模优化"
+  ],
+  "relevance_score": 0.78,
+  "category": "optical-computing",
+  "key_insight": "通过共享无源光学调制结构并仅替换任务特定傅里叶掩模，可实现低成本、可复用的多任务光学分类。"
+}

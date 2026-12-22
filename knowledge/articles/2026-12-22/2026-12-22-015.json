@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-22-015",
+  "title": "Introducing OpenAI Voyager",
+  "source": "OpenAI Blog",
+  "url": "https://openai.com/index/voyager",
+  "collected_at": "2026-12-22T04:36:47.476256+00:00",
+  "summary": "OpenAI Voyager 是 OpenAI 推出的一个新项目，旨在为企业和研究人员提供下一代 AI 能力的访问权限。该项目致力于帮助解决长期存在的难题，实现此前不可能的结果。Voyager 代表了 OpenAI 在推动 AI 前沿能力商业化落地方面的最新举措，预计将涉及大语言模型等核心 AI 技术的深度应用与开放合作。",
+  "tags": [
+    "OpenAI",
+    "AI能力",
+    "研究项目",
+    "前沿AI"
+  ],
+  "relevance_score": 0.75,
+  "category": "llm",
+  "key_insight": "OpenAI 通过 Voyager 项目将前沿 AI 能力系统化地向企业和研究者开放，加速 AI 从实验室到实际应用的转化。"
+}

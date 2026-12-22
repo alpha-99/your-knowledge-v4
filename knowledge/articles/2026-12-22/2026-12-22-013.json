@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-22-013",
+  "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.33053v1",
+  "collected_at": "2026-12-22T04:36:47.476256+00:00",
+  "summary": "本文提出一种基于行为评分（behavioral rubrics）的harness进化方法（RHE），将行为目标与具体实现解耦，作为执行证据与harness修改之间的实现无关接口。通过分层经验记忆保留执行证据、行为评分与历史实现间的溯源关系，实现持续复用。在SWE-bench Verified和AppWorld上，RHE在三个骨干模型上均优于现有harness进化与经验自改进方法，且跨环境迁移实验表明行为评分可泛化，支持通用harness进化。",
+  "tags": [
+    "LLM Agent",
+    "自我进化",
+    "行为评分",
+    "Harness进化",
+    "递归自我改进"
+  ],
+  "relevance_score": 0.9,
+  "category": "agent",
+  "key_insight": "通过行为评分将行为目标与harness实现解耦，使单一评分可指导多种实现，实现可泛化的agent自我进化。"
+}

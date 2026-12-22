@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-22-014",
+  "title": "CLEAR: Combining Scene Changes and Action Trajectories for Robot Control",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.33052v1",
+  "collected_at": "2026-12-22T04:36:47.476256+00:00",
+  "summary": "CLEAR是一种结合场景变化与动作轨迹的机器人控制方法。它通过几何正则化的效应空间，使相似场景变化具有相近的效应表征，并利用冻结的当前与未来视觉特征差异作为相似性参考，提供超越重建的监督信号。效应条件ActionVAE从演示中学习动作轨迹表征，策略网络预测效应、解码未来视觉特征，并利用密集过渡特征预测动作潜变量，条件化流匹配专家。在LIBERO四个任务套件上平均成功率99.1%，RoboTwin干净/随机评估达93.86%/90.92%，真实任务上成功率68.9%，执行时间较π0.5减少43.6-45.5%。",
+  "tags": [
+    "world-action model",
+    "robot control",
+    "action trajectory",
+    "scene change",
+    "flow matching"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "通过分离场景变化与动作轨迹的表征，并引入几何正则化，使策略能更准确地理解动作如何导致视觉变化，从而提升机器人控制的鲁棒性和效率。"
+}

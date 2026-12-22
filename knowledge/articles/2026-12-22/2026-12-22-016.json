@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-22-016",
+  "title": "GPT-Ada helps physicists make progress on decades-old problems",
+  "source": "OpenAI Blog",
+  "url": "https://openai.com/index/gpt-ada-physics",
+  "collected_at": "2026-12-22T04:36:47.476256+00:00",
+  "summary": "GPT-Ada是OpenAI开发的语言模型，近期被物理学家用于两篇预印本研究中。在宇宙学领域，它帮助建模加速膨胀的宇宙；在粒子物理领域，它协助实时模拟标准模型。这些工作表明，大型语言模型不仅能处理文本，还能作为科学计算的辅助工具，加速解决长期存在的物理难题。",
+  "tags": [
+    "physics",
+    "LLM",
+    "simulation"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "GPT-Ada展示了LLM在物理建模和模拟中的辅助能力，为科学计算提供了新工具。"
+}

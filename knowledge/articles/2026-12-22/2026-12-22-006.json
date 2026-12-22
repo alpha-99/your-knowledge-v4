@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-22-006",
+  "title": "Stochastic Constraint Sampling for Energy-Based Constraint Satisfaction Problems: A Two-Stage Analysis",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.33108v1",
+  "collected_at": "2026-12-22T04:36:47.476256+00:00",
+  "summary": "本文提出随机约束采样（SCS），一种用于基于能量的约束满足问题的插件策略。SCS利用Horvitz-Thompson估计器从约束小批量估计局部违规数，替代精确Gibbs更新。通过两阶段分析，作者建立了局部条件失真界限和稳态Wasserstein偏差证书，并推导出样本规模缩放律。实验表明，在后期高β阶段采用SCS可减少6%-79%的约束检查，同时保持与精确Gibbs相当的解质量。",
+  "tags": [
+    "约束满足问题",
+    "能量模型",
+    "随机采样"
+  ],
+  "relevance_score": 0.8,
+  "category": "tool",
+  "key_insight": "将随机约束采样延迟到高β阶段，可在保持解质量的同时大幅减少约束检查。"
+}

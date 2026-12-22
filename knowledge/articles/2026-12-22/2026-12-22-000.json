@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-22-000",
+  "title": "Upload your agent logs to accelerate open-source LLM research",
+  "source": "Hacker News Best",
+  "url": "https://commontraces.org/",
+  "collected_at": "2026-12-22T04:36:47.476256+00:00",
+  "summary": "该项目是一个名为 Commontraces 的开放平台，鼓励用户上传其 AI agent 的运行日志（traces），以构建大规模、可共享的交互数据集。平台提供标准化的 trace 格式（如基于 OpenTelemetry 的 JSON Lines 或 NDJSON），支持自动脱敏和元数据标注，便于跨机构共享。通过汇集真实世界的 agent 行为数据，研究人员可以更深入地分析 agent 的决策过程、评估模型性能，并加速开源 LLM 研究。该倡议旨在提升研究的透明度和可复现性，降低数据获取门槛，促进社区协作。",
+  "tags": [
+    "agent",
+    "LLM",
+    "open-source",
+    "trace格式",
+    "数据共享"
+  ],
+  "relevance_score": 0.9,
+  "category": "agent",
+  "key_insight": "共享 agent 运行日志能构建高质量数据集，而标准化的 trace 格式和脱敏机制是跨机构协作的关键，从而显著加速开源 LLM 研究并提升可复现性。"
+}
