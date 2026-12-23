@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-23-002",
+  "title": "Proofs and Prompts",
+  "source": "Lobsters AI/ML",
+  "url": "https://proofsandprompts.com/",
+  "collected_at": "2026-12-23T03:49:12.476476+00:00",
+  "summary": "本文探讨了形式化证明与大语言模型提示的结合，提出了一种利用证明结构来增强提示工程的方法，以提高模型在数学推理任务上的准确性。通过将证明步骤转化为提示，模型能够更好地遵循逻辑规则，减少幻觉。文章还讨论了该方法的局限性和未来方向。",
+  "tags": [
+    "proof",
+    "prompt",
+    "LLM"
+  ],
+  "relevance_score": 0.8,
+  "category": "llm",
+  "key_insight": "将形式化证明融入提示可以显著提升LLM的数学推理能力。"
+}

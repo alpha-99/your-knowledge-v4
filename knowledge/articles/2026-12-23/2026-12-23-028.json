@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-23-028",
+  "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+  "collected_at": "2026-12-23T03:49:12.476476+00:00",
+  "summary": "Grammarly母公司Superhuman同意支付300万至350万美元，和解一起围绕其“Expert Review”AI功能的集体诉讼。该功能被指控未经授权使用Verge员工及其他专家姓名，侵犯隐私与公开权。案件由记者Julia Angwin提起，凸显AI产品在使用真实人物身份、专家背书或抓取内容时面临的法律与合规风险。",
+  "tags": [
+    "AI产品",
+    "法律纠纷",
+    "隐私与公开权",
+    "Grammarly"
+  ],
+  "relevance_score": 0.75,
+  "category": "ai_product",
+  "key_insight": "AI功能若未经授权使用真实专家姓名或身份进行背书，可能引发严重的隐私、公开权及品牌声誉风险。"
+}

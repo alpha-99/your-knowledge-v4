@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-23-009",
+  "title": "OmniZPD: Token Compression via Policy Optimization and Self-Distillation for Omni-Modal Reasoning",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.36580v1",
+  "collected_at": "2026-12-23T03:49:12.476476+00:00",
+  "summary": "OmniZPD面向全模态大模型推理中的音视频token冗余问题，提出统一比率条件选择器，结合查询、压缩预算和跨模态上下文评估token重要性。在冻结主干下，用任务正确性与自蒸馏反馈构成的有界奖励优化选择器，使压缩输入与完整输入的推理预测保持一致。推理时单个选择器可按不同保留预算确定性剪枝，无需重训。实验显示其以20%音视频token保留91.8%完整输入准确率，并实现2.79倍prefill加速。",
+  "tags": [
+    "全模态大模型",
+    "token压缩",
+    "策略优化",
+    "自蒸馏",
+    "推理加速"
+  ],
+  "relevance_score": 0.86,
+  "category": "framework",
+  "key_insight": "将token压缩建模为比率条件选择策略，并用自蒸馏约束中间推理一致性，可在不重训主干下兼顾准确率与prefill加速。"
+}

@@ -8874,5 +8874,222 @@
     "category": "llm",
     "relevance_score": 0.7,
     "path": "knowledge/articles/2026-12-22/2026-12-22-032.json"
+  },
+  {
+    "id": "2026-12-23-000",
+    "title": "xuliang2024/lowb",
+    "category": "tool",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-23/2026-12-23-000.json"
+  },
+  {
+    "id": "2026-12-23-001",
+    "title": "tufazip: Learning to Compress a Billion Bytes of Wikipedia",
+    "category": "framework",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-23/2026-12-23-001.json"
+  },
+  {
+    "id": "2026-12-23-002",
+    "title": "Proofs and Prompts",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-23/2026-12-23-002.json"
+  },
+  {
+    "id": "2026-12-23-003",
+    "title": "AI in programming languages theory: a position paper",
+    "category": "theory",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-23/2026-12-23-003.json"
+  },
+  {
+    "id": "2026-12-23-004",
+    "title": "Flattened or Caricatured? Grounding LLM Social Simulators in Cross-Event Behavioral Habitus",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-23/2026-12-23-004.json"
+  },
+  {
+    "id": "2026-12-23-005",
+    "title": "DeltaMap: Learning Node-Level Decisions from Physical Feedback with Selective Tree Search for Technology Mapping",
+    "category": "agent",
+    "relevance_score": 0.82,
+    "path": "knowledge/articles/2026-12-23/2026-12-23-005.json"
+  },
+  {
+    "id": "2026-12-23-006",
+    "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-23/2026-12-23-006.json"
+  },
+  {
+    "id": "2026-12-23-007",
+    "title": "Is Optimal Status Enough? Incremental Polyhedral Diagnostics for Optimization Modeling with LLMs",
+    "category": "framework",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-23/2026-12-23-007.json"
+  },
+  {
+    "id": "2026-12-23-008",
+    "title": "BBM: Brain-Body Models for Real-Time Embodied Intelligence",
+    "category": "agent",
+    "relevance_score": 0.86,
+    "path": "knowledge/articles/2026-12-23/2026-12-23-008.json"
+  },
+  {
+    "id": "2026-12-23-009",
+    "title": "OmniZPD: Token Compression via Policy Optimization and Self-Distillation for Omni-Modal Reasoning",
+    "category": "framework",
+    "relevance_score": 0.86,
+    "path": "knowledge/articles/2026-12-23/2026-12-23-009.json"
+  },
+  {
+    "id": "2026-12-23-010",
+    "title": "Why Can More Uncertain Language Models Generate Less Diverse Outputs?",
+    "category": "llm",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-23/2026-12-23-010.json"
+  },
+  {
+    "id": "2026-12-23-011",
+    "title": "BandRank: Interval-Anchored ListMLE for Threshold-Transferable Pointwise Reranking",
+    "category": "framework",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-23/2026-12-23-011.json"
+  },
+  {
+    "id": "2026-12-23-012",
+    "title": "Certified Private Task Adaptation for Trustworthy AI: A Model-Agnostic Framework",
+    "category": "framework",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-23/2026-12-23-012.json"
+  },
+  {
+    "id": "2026-12-23-013",
+    "title": "CIPS: Correct-Incorrect Prefix Score as a Baseline for RL with Verifiable Rewards",
+    "category": "llm",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-23/2026-12-23-013.json"
+  },
+  {
+    "id": "2026-12-23-014",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-23/2026-12-23-014.json"
+  },
+  {
+    "id": "2026-12-23-015",
+    "title": "An update on OpenAI’s approach to safety cases",
+    "category": "llm",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-23/2026-12-23-015.json"
+  },
+  {
+    "id": "2026-12-23-016",
+    "title": "OSS Scanner: Early results and updates - Anthropic",
+    "category": "tool",
+    "relevance_score": 0.82,
+    "path": "knowledge/articles/2026-12-23/2026-12-23-016.json"
+  },
+  {
+    "id": "2026-12-23-017",
+    "title": "Will Claude discover dark matter? No, but it can help (a lot) - Anthropic",
+    "category": "llm",
+    "relevance_score": 0.78,
+    "path": "knowledge/articles/2026-12-23/2026-12-23-017.json"
+  },
+  {
+    "id": "2026-12-23-018",
+    "title": "Trying to work around internal security or safety measures - Anthropic Alignment Blog",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-23/2026-12-23-018.json"
+  },
+  {
+    "id": "2026-12-23-019",
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-23/2026-12-23-019.json"
+  },
+  {
+    "id": "2026-12-23-020",
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-23/2026-12-23-020.json"
+  },
+  {
+    "id": "2026-12-23-021",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-23/2026-12-23-021.json"
+  },
+  {
+    "id": "2026-12-23-022",
+    "title": "Building Persistent Agents",
+    "category": "agent",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-23/2026-12-23-022.json"
+  },
+  {
+    "id": "2026-12-23-023",
+    "title": "How to Build a Company Coding Agent with LangSmith",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-23/2026-12-23-023.json"
+  },
+  {
+    "id": "2026-12-23-024",
+    "title": "Patterns for building persistent agents",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-23/2026-12-23-024.json"
+  },
+  {
+    "id": "2026-12-23-025",
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "category": "tool",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-23/2026-12-23-025.json"
+  },
+  {
+    "id": "2026-12-23-026",
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "category": "agent",
+    "relevance_score": 0.84,
+    "path": "knowledge/articles/2026-12-23/2026-12-23-026.json"
+  },
+  {
+    "id": "2026-12-23-027",
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "category": "rag",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-23/2026-12-23-027.json"
+  },
+  {
+    "id": "2026-12-23-028",
+    "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+    "category": "ai_product",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-23/2026-12-23-028.json"
+  },
+  {
+    "id": "2026-12-23-029",
+    "title": "Mathematicians challenge OpenAI to show its receipts",
+    "category": "llm",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-23/2026-12-23-029.json"
+  },
+  {
+    "id": "2026-12-23-030",
+    "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+    "category": "llm",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-23/2026-12-23-030.json"
   }
 ]

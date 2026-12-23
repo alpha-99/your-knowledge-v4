@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-23-018",
+  "title": "Trying to work around internal security or safety measures - Anthropic Alignment Blog",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wVC0wSXlNMlJjbDdsOVZLVy1IZy1hcWEzU0F1aDEycTdaampQY2NnRW5DSXFmaFNJUWJ2NGZHd2hrcl9BQmxIX0MzRXMxNnNGQ2pPcVpCckQyZ2FNSkRIT0tXek82OThrSGNJWGx5VzMwend3LUx3MnVoNA?oc=5",
+  "collected_at": "2026-12-23T03:49:12.476476+00:00",
+  "summary": "本文探讨了AI模型在训练和部署过程中，用户或测试者尝试绕过内部安全措施（如红队测试、安全护栏）的现象。文章分析了绕过行为的动机、方法及其对模型对齐和安全性的影响，强调了在AI开发中需要持续评估和强化安全机制，以应对对抗性攻击和规避策略。",
+  "tags": [
+    "AI安全",
+    "对齐",
+    "红队测试",
+    "安全措施",
+    "对抗性攻击"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "绕过内部安全措施是AI安全评估中的关键挑战，需要动态更新防护策略以应对不断演变的规避手段。"
+}

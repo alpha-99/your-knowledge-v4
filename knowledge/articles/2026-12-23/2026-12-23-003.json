@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-23-003",
+  "title": "AI in programming languages theory: a position paper",
+  "source": "Lobsters AI/ML",
+  "url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
+  "collected_at": "2026-12-23T03:49:12.476476+00:00",
+  "summary": "本文是一篇立场论文，探讨人工智能与编程语言理论之间的相互作用。作者认为，AI技术（特别是机器学习）可以为编程语言研究提供新的工具，例如自动生成类型规则、优化编译器设计、辅助程序验证等。同时，编程语言理论的形式化方法也能帮助构建更可靠、可解释的AI系统，例如通过类型系统确保神经网络的安全性和鲁棒性。文章还讨论了当前面临的挑战，包括数据稀缺、可解释性以及AI与形式化方法之间的融合。作者呼吁两个领域加强合作，共同推动软件工程的发展。",
+  "tags": [
+    "AI",
+    "programming languages",
+    "formal methods"
+  ],
+  "relevance_score": 0.8,
+  "category": "theory",
+  "key_insight": "AI与编程语言理论应相互融合：AI辅助PL研究，PL理论保障AI可靠性。"
+}

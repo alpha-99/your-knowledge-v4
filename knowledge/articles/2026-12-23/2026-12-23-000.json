@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-23-000",
+  "title": "xuliang2024/lowb",
+  "source": "github",
+  "url": "https://github.com/xuliang2024/lowb",
+  "collected_at": "2026-12-23T03:49:08.241315+00:00",
+  "summary": "该项目是一个AI订阅卡网比价与API中转站监控雷达，聚合了1400+卡网/发卡站的39500+商品报价，对比ChatGPT、Claude、Gemini、Grok、Cursor等主流AI服务的有货最低价、90天价格历史，并监控170+API中转站的可用率。内置AI Agent采购CLI，支持自动化比价和采购决策。该工具旨在帮助用户以最低成本获取AI订阅和API服务，通过数据聚合和实时监控降低信息不对称。",
+  "tags": [
+    "比价",
+    "监控",
+    "AI订阅",
+    "API中转",
+    "CLI"
+  ],
+  "relevance_score": 0.8,
+  "category": "tool",
+  "key_insight": "聚合1400+卡网和170+API中转站数据，实时监控AI订阅价格与可用性，降低获取AI服务的成本。"
+}

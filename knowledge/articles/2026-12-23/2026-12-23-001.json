@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-23-001",
+  "title": "tufazip: Learning to Compress a Billion Bytes of Wikipedia",
+  "source": "Lobsters AI/ML",
+  "url": "https://tufalabs.ai/research/tufazip/",
+  "collected_at": "2026-12-23T03:49:12.476476+00:00",
+  "summary": "Tufa Labs 提出的 tufazip 项目，利用机器学习方法对十亿字节规模的维基百科文本数据进行压缩。该项目探索了基于神经网络的数据压缩技术，旨在超越传统压缩算法（如 gzip、bzip2）的压缩率。通过将文本压缩建模为序列预测或自编码问题，利用模型对自然语言统计特性的学习能力，实现更优的压缩效果。该研究展示了深度学习在无损数据压缩领域的潜力，特别是在处理大规模文本语料时的优势。",
+  "tags": [
+    "learned-compression",
+    "neural-compression",
+    "text-compression",
+    "deep-learning",
+    "data-compression"
+  ],
+  "relevance_score": 0.7,
+  "category": "framework",
+  "key_insight": "利用神经网络对自然语言统计特性的建模能力，可以在大规模文本压缩任务上超越传统压缩算法的压缩率"
+}

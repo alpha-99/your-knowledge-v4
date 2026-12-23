@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-23-029",
+  "title": "Mathematicians challenge OpenAI to show its receipts",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+  "collected_at": "2026-12-23T03:49:12.476476+00:00",
+  "summary": "OpenAI和Anthropic声称利用AI解决了世界级数学难题，但数学家们指出他们未遵循数学界的基本规则——展示完整证明过程。文章质疑AI在数学推理中的可信度，强调缺乏可验证的证明使得这些声明难以被接受，反映了AI在严谨学科中面临的透明度挑战。",
+  "tags": [
+    "数学证明",
+    "可验证性",
+    "LLM",
+    "透明度",
+    "AI可信度"
+  ],
+  "relevance_score": 0.75,
+  "category": "llm",
+  "key_insight": "AI声称解决数学问题必须提供完整可验证的证明，否则无法获得数学界的认可。"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-23-007",
+  "title": "Is Optimal Status Enough? Incremental Polyhedral Diagnostics for Optimization Modeling with LLMs",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.36606v1",
+  "collected_at": "2026-12-23T03:49:12.476476+00:00",
+  "summary": "该研究指出，求解器对错误优化模型也可能返回OPTIMAL，现有LLM方法仅检查终端状态，无法发现静默错误并定位故障约束。作者提出OR-Kernel，一种无训练内核，将诊断从文本审查转向演化模型的多面体结构，通过标准求解器查询（LP割余量、极射线、不可约不一致子系统）进行局部修复，并采用事件驱动门控和防回归保护。在八个基准和六个LLM上，OR-Kernel在DeepSeek-V4.1-Flash上达到82.1% Macro和85.5% Micro Pass@1，优于所有基线；仅使用1.16倍输出token，跳过83.9%实例的终端审计调用；改进六个骨干模型6.0至15.9个Macro点，Qwen3.5-9B匹配微调SIRL(32B)。",
+  "tags": [
+    "LLM",
+    "优化建模",
+    "多面体诊断",
+    "求解器",
+    "无训练方法"
+  ],
+  "relevance_score": 0.8,
+  "category": "framework",
+  "key_insight": "仅检查求解器的OPTIMAL状态不足以发现错误模型，需利用多面体结构进行增量诊断和局部修复。"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-23-011",
+  "title": "BandRank: Interval-Anchored ListMLE for Threshold-Transferable Pointwise Reranking",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.36574v1",
+  "collected_at": "2026-12-23T03:49:12.476476+00:00",
+  "summary": "BandRank是一种区间锚定的ListMLE训练框架，用于点式神经重排序器。它通过平滑双面softplus惩罚将预测限制在查询共享的分数带内，同时用ListMLE优化相对排序，解决了点式目标忽略等级差异和列表式目标缺乏绝对锚点导致的跨查询尺度漂移问题。在MultiVENT 2.0上，nDCG@5提升7.6点，Recall@5提升5.1点，阈值迁移的tr.BA在验证负例上提升2.1点，全池候选过滤提升6.1点。该方法在视觉文档和文本段落重排序上也有效。",
+  "tags": [
+    "reranking",
+    "ListMLE",
+    "threshold-transferable"
+  ],
+  "relevance_score": 0.85,
+  "category": "framework",
+  "key_insight": "通过区间锚定ListMLE，点式重排序器在保持效率的同时获得了跨查询分数一致性和可靠的阈值迁移能力。"
+}

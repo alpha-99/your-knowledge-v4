@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-23-005",
+  "title": "DeltaMap: Learning Node-Level Decisions from Physical Feedback with Selective Tree Search for Technology Mapping",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.36630v1",
+  "collected_at": "2026-12-23T03:49:12.476476+00:00",
+  "summary": "DeltaMap是一种结合物理反馈与选择性树搜索的技术映射优化方法。传统映射依赖综合阶段的面积/延迟估计，无法准确预测物理结果。DeltaMap通过识别结构上影响显著的AIG节点，利用电路结构、部分映射特征、近期决策及候选输入几何信息引导选择性树搜索，仅对约15%的AND节点进行修改，即可在16个EPFL设计上使布局后HPWL几何平均降低9.49%，并在8个IWLS'05设计上使WNS和TNS违例幅度分别减少20.33%和11.18%。该方法证明了少量关键决策的调整即可显著改善物理指标。",
+  "tags": [
+    "technology mapping",
+    "physical feedback",
+    "tree search",
+    "reinforcement learning",
+    "EDA"
+  ],
+  "relevance_score": 0.82,
+  "category": "agent",
+  "key_insight": "仅修改少量结构关键节点的映射选择，即可通过物理反馈引导的树搜索大幅改善布局线长与时序。"
+}

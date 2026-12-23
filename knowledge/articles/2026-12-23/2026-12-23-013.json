@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-23-013",
+  "title": "CIPS: Correct-Incorrect Prefix Score as a Baseline for RL with Verifiable Rewards",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.36549v1",
+  "collected_at": "2026-12-23T03:49:12.476476+00:00",
+  "summary": "CIPS提出一种用于可验证奖励强化学习（RLVR）的前缀级基线方法，通过对比同一采样组内正确与错误答案的对数似然，区分真正的推理进展与虚假上下文/语法影响。该分数无需额外采样或奖励模型，即可在组内和推理轨迹上提供细粒度信用分配，并保留提示难度信息。实验表明，CIPS在多种模型规模和推理任务上优于仅结果训练及现有密集信用方法，并在相近步时下以约25%更短训练时间达到Dr. GRPO的最终性能。",
+  "tags": [
+    "RLVR",
+    "强化学习",
+    "过程奖励",
+    "信用分配",
+    "推理模型"
+  ],
+  "relevance_score": 0.9,
+  "category": "llm",
+  "key_insight": "用错误答案似然作为对照，使前缀分数仅反映推理进展，从而无需额外模型或采样即可实现高效密集奖励基线。"
+}

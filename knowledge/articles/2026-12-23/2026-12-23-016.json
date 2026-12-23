@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-23-016",
+  "title": "OSS Scanner: Early results and updates - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jOUZWWG5hS2hxcHljUUNVTk05TTkxbXNoMXFmT05sNS1vTzFmUlJzWTVoZ2Q4Zmpnc3VIa3NTQTY5Y3RJYkNVY0lqVDZNbWxnWmxJNDZuQXVWZXRoZHZ6cFRMMk9VQQ?oc=5",
+  "collected_at": "2026-12-23T03:49:12.476476+00:00",
+  "summary": "Anthropic 的 OSS Scanner 是面向开源软件的自动化安全扫描工具，利用 Claude 分析代码与依赖，识别漏洞、恶意包和许可证风险。文章报告早期结果与更新：工具已能扫描常见开源仓库，输出可定位的安全发现，并持续改进语言覆盖、误报控制和集成方式。其价值在于把 LLM 的代码理解能力用于供应链安全，但仍需人工验证。",
+  "tags": [
+    "LLM",
+    "代码安全",
+    "开源软件",
+    "漏洞扫描",
+    "Claude"
+  ],
+  "relevance_score": 0.82,
+  "category": "tool",
+  "key_insight": "LLM 可成为开源供应链安全审查的自动化第一道防线，但安全结论仍需人工复核。"
+}

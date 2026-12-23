@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-23-026",
+  "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+  "source": "Google AI Blog",
+  "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+  "collected_at": "2026-12-23T03:49:12.476476+00:00",
+  "summary": "Google AI Blog 的2026年度回顾聚焦智能体时代的研究进展，展示厨房机器人、蜂鸟等视觉素材，并提及Gemini Neon与Gemma 4等模型。内容强调多模态理解、具身交互、工具调用和自主任务执行等方向，反映Google将大模型能力从对话扩展到可感知环境、调用工具并持续完成目标的智能体系统。",
+  "tags": [
+    "Google AI",
+    "Agentic AI",
+    "Gemini",
+    "Gemma",
+    "多模态",
+    "年度研究回顾"
+  ],
+  "relevance_score": 0.84,
+  "category": "agent",
+  "key_insight": "Google将2026年研究主线定义为从单轮模型能力转向可感知、可行动、可协作的智能体系统。"
+}

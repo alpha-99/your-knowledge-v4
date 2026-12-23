@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-23-023",
+  "title": "How to Build a Company Coding Agent with LangSmith",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/how-to-build-a-company-coding-agent",
+  "collected_at": "2026-12-23T03:49:12.476476+00:00",
+  "summary": "本文是LangChain博客的逐步指南，介绍如何使用LangSmith Managed Agents构建公司编码代理。该代理在沙箱环境中编写代码，并自动创建拉取请求（PR）供人工审批。文章涵盖了代理的配置、工具调用、沙箱隔离、代码生成流程以及人工审核机制，强调了将AI编码能力与人类监督相结合，以确保代码质量和安全性。",
+  "tags": [
+    "coding-agent",
+    "langsmith",
+    "sandbox",
+    "pull-request",
+    "human-in-the-loop"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "通过沙箱隔离和人工审批PR，企业编码代理可以在保证安全性的前提下高效自动化代码生成。"
+}

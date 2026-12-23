@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-23-030",
+  "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+  "collected_at": "2026-12-23T03:49:12.476476+00:00",
+  "summary": "Google在2024年12月15日发布的一篇Google Cloud博客文章（后被删除）中承认，其AI搜索功能正在显著减少用户点击到来源网站的行为。Google代表Vinod Muralidhar和Mike Hansen表示，'远更少的人'会点击跳转到信息来源网站。这意味着Google的AI Overviews等AI搜索功能正在大幅降低出版商和网站的内容流量，对依赖搜索引流的传统内容生态构成系统性冲击。",
+  "tags": [
+    "AI搜索",
+    "流量下降",
+    "Google",
+    "出版商影响",
+    "AI Overviews"
+  ],
+  "relevance_score": 0.75,
+  "category": "llm",
+  "key_insight": "AI搜索正在从根本上改变互联网流量分配模式，将传统'点击-浏览'模式转变为'AI直接回答'模式，对内容出版商构成系统性威胁。"
+}

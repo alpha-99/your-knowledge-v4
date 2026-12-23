@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-23-010",
+  "title": "Why Can More Uncertain Language Models Generate Less Diverse Outputs?",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.36575v1",
+  "collected_at": "2026-12-23T03:49:12.476476+00:00",
+  "summary": "该研究指出，在强化学习中增加token熵虽常被用于鼓励探索，但并不能保证生成更多样的输出。原因在于局部随机性不等于全局多样性：当有效记忆受限时，next-token预测更不确定（熵升高），但长程相关性减弱，导致局部词汇波动在序列中相互抵消，使不同响应的词频趋于相似。作者通过两源伯努利混合模型证明，即使每token的交叉熵趋于零，响应级词频方差也可能消失。在Pythia-160M和410M上的实验证实，将上下文限制为16个token虽提高了共享前缀上的平均next-token熵，却降低了自由生成rollouts中的功能词频方差，其中跨段协方差减弱分别解释了76%和70%的下降。",
+  "tags": [
+    "LLM",
+    "强化学习",
+    "多样性",
+    "熵",
+    "上下文长度"
+  ],
+  "relevance_score": 0.9,
+  "category": "llm",
+  "key_insight": "局部token熵的增加并不保证全局生成多样性，跨token一致性（长程相关性）才是决定响应级多样性的关键因素。"
+}

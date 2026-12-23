@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-23-015",
+  "title": "An update on OpenAI’s approach to safety cases",
+  "source": "OpenAI Blog",
+  "url": "https://openai.com/index/openai-safety-cases-update",
+  "collected_at": "2026-12-23T03:49:12.476476+00:00",
+  "summary": "OpenAI采用安全案例方法，在训练运行前系统评估对齐、遏制和监控，以决定启动或暂停。安全案例包含一系列测试和指标，确保模型行为符合预期，并在训练过程中及时发现风险。文章详细介绍了团队如何评估这些方面，以及如何将安全案例整合到训练流程中，为AI安全提供结构化决策框架。",
+  "tags": [
+    "安全案例",
+    "对齐",
+    "监控",
+    "训练运行",
+    "OpenAI"
+  ],
+  "relevance_score": 0.9,
+  "category": "llm",
+  "key_insight": "安全案例通过系统评估对齐、遏制和监控，为训练运行提供明确的安全决策依据。"
+}

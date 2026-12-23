@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-23-014",
+  "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+  "source": "OpenAI Blog",
+  "url": "https://openai.com/index/chatgpt-financial-services-updates",
+  "collected_at": "2026-12-23T03:49:12.476476+00:00",
+  "summary": "OpenAI发布了针对金融服务领域的新版ChatGPT，采用GPT-6.3 Astra模型。该更新显著增强了金融推理能力，改进了金融搜索功能，新增了公司筛选工具，并扩展了金融数据覆盖范围。这些改进旨在帮助金融机构更高效地进行市场分析、投资研究和决策支持，提升整体运营效率与准确性。",
+  "tags": [
+    "金融科技",
+    "GPT-6.3",
+    "金融推理"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "GPT-6.3 Astra通过增强金融推理和搜索能力，使ChatGPT成为更强大的金融分析工具。"
+}
