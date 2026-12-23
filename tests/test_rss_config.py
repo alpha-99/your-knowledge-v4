@@ -6,7 +6,12 @@ RSS 采集条数两层配置的本地验证测试（无网络、不调用 LLM）
   - load_rss_sources: yaml 中 limit 的解析与非法值容错
   - collect_rss_sources: 逐源按两层配置抓取（monkeypatch fetch_feed，不发真实请求）
   - fetch_feed 重试: 429 限流按 Retry-After 退避重试、达到上限才放弃、404 不重试
+  - 跨天去重: index.json 已入库的标题跳过、TTL 过期后重新可采
+  - 失败源: fetch 失败生成 [ERROR] 占位条目（含失败原因）
+  - oversample: 去重前多抓余量，去重后仍截断到 limit
 """
+
+from datetime import date, timedelta
 
 import urllib.error
 
@@ -62,9 +67,10 @@ def test_fetch_feed_retries_429_then_succeeds(monkeypatch):
     monkeypatch.setattr(rc.urllib.request, "urlopen", flaky_urlopen)
     monkeypatch.setattr(rc.time, "sleep", lambda s: waits.append(s))
 
-    items, err = rc.fetch_feed({"name": "A", "url": "https://x.example/rss"}, 10)
+    items, err, detail = rc.fetch_feed({"name": "A", "url": "https://x.example/rss"}, 10)
 
     assert err == 0
+    assert detail == ""
     assert [it["title"] for it in items] == ["T1", "T2"]
     assert calls["n"] == 3
     assert waits == [2.0, 2.0]  # 尊重 Retry-After=2
@@ -79,9 +85,10 @@ def test_fetch_feed_gives_up_after_max_attempts(monkeypatch):
     )
     monkeypatch.setattr(rc.time, "sleep", lambda s: waits.append(s))
 
-    items, err = rc.fetch_feed({"name": "A", "url": "https://x.example/rss"}, 10)
+    items, err, detail = rc.fetch_feed({"name": "A", "url": "https://x.example/rss"}, 10)
 
     assert (items, err) == ([], 1)
+    assert "429" in detail  # 失败原因随 [ERROR] 占位条目进 state
     assert len(waits) == rc._MAX_ATTEMPTS - 1  # 最后一次失败不再 sleep
 
 
@@ -110,8 +117,9 @@ def test_fetch_feed_does_not_retry_404(monkeypatch):
     monkeypatch.setattr(rc.urllib.request, "urlopen", not_found)
     monkeypatch.setattr(rc.time, "sleep", lambda s: waits.append(s))
 
-    items, err = rc.fetch_feed({"name": "A", "url": "https://x.example/rss"}, 10)
+    items, err, detail = rc.fetch_feed({"name": "A", "url": "https://x.example/rss"}, 10)
     assert (items, err) == ([], 1)
+    assert "404" in detail
     assert calls["n"] == 1
     assert waits == []
 
@@ -201,9 +209,12 @@ def test_collect_applies_two_layer_limits(monkeypatch):
 
     def fake_fetch(feed, per_feed_limit):
         seen.append((feed["name"], per_feed_limit))
-        return fake[:per_feed_limit], 0
+        return fake[:per_feed_limit], 0, ""
 
     monkeypatch.setattr(rc, "fetch_feed", fake_fetch)
+    monkeypatch.setattr(rc, "load_collected_titles", lambda: {})
+    # 本用例只验证两层 limit，把 oversample 关掉让 fetch 收到的就是最终 limit
+    monkeypatch.setattr(rc, "rss_oversample_count", lambda: 0)
     monkeypatch.setattr(
         rc, "load_rss_sources",
         lambda: [
@@ -220,3 +231,119 @@ def test_collect_applies_two_layer_limits(monkeypatch):
     assert len(sources) == 13
     assert sum(1 for s in sources if s["source"] == "A") == 3
     assert sum(1 for s in sources if s["source"] == "B") == 10
+
+
+# ============================================================
+# collect_rss_sources — 跨天去重 / 失败源标记 / oversample
+# ============================================================
+
+def test_failed_feed_appends_error_marker(monkeypatch):
+    """fetch 失败的源生成 [ERROR] 占位条目，失败原因随条目进 state"""
+    monkeypatch.setenv("RSS_ENABLED", "1")
+    monkeypatch.setattr(rc, "load_collected_titles", lambda: {})
+    monkeypatch.setattr(
+        rc, "fetch_feed",
+        lambda feed, per_feed_limit: ([], 1, "HTTP 502 Bad Gateway"),
+    )
+    monkeypatch.setattr(
+        rc, "load_rss_sources",
+        lambda: [{"name": "HN", "url": "https://x.example/rss", "category": "综合技术"}],
+    )
+
+    sources, errs = rc.collect_rss_sources(per_source_limit=5)
+
+    assert errs == 1
+    assert len(sources) == 1
+    marker = sources[0]
+    assert marker["title"].startswith("[ERROR]")
+    assert "HN" in marker["title"]
+    assert "502" in marker["description"]
+    assert marker["feed_category"] == "综合技术"
+
+
+def test_cross_day_dedup_skips_collected_titles(monkeypatch):
+    """index.json 已入库的标题跳过（跨天去重），TTL 过期的重新可采"""
+    monkeypatch.setenv("RSS_ENABLED", "1")
+    today = date(2026, 12, 23)
+    monkeypatch.setattr(
+        rc, "load_collected_titles",
+        lambda: {
+            "fresh article": today - timedelta(days=1),   # TTL 内 → 跳过
+            "stale article": today - timedelta(days=120), # 超出 TTL → 保留
+        },
+    )
+    monkeypatch.setenv("RSS_DEDUP_TTL_DAYS", "90")
+    monkeypatch.setattr(
+        rc, "fetch_feed",
+        lambda feed, per_feed_limit: ([
+            {"title": "Fresh Article", "url": "https://x.example/f", "description": ""},
+            {"title": "STALE  article", "url": "https://x.example/s", "description": ""},
+            {"title": "Brand new", "url": "https://x.example/n", "description": ""},
+        ], 0, ""),
+    )
+    monkeypatch.setattr(rc, "rss_oversample_count", lambda: 0)
+    monkeypatch.setattr(
+        rc, "load_rss_sources",
+        lambda: [{"name": "A", "url": "https://a.example/rss", "category": "综合技术", "limit": 10}],
+    )
+
+    sources, errs = rc.collect_rss_sources(per_source_limit=10)
+
+    assert errs == 0
+    titles = {s["title"] for s in sources}
+    # 去重键不区分大小写与空白差异：Fresh Article 命中 TTL 内记录被跳过，
+    # STALE  article（双空格原样保留）超出 90 天 TTL 重新可采
+    assert titles == {"STALE  article", "Brand new"}
+
+
+def test_dedup_is_permanent_by_default(monkeypatch):
+    """RSS_DEDUP_TTL_DAYS 默认 0 = 永久去重：同文章隔天不再入库"""
+    monkeypatch.setenv("RSS_ENABLED", "1")
+    monkeypatch.delenv("RSS_DEDUP_TTL_DAYS", raising=False)
+    monkeypatch.setattr(
+        rc, "load_collected_titles",
+        lambda: {"old article": date(2026, 1, 1)},
+    )
+    monkeypatch.setattr(
+        rc, "fetch_feed",
+        lambda feed, per_feed_limit: (
+            [{"title": "Old Article", "url": "https://x.example/o", "description": ""}], 0, ""
+        ),
+    )
+    monkeypatch.setattr(rc, "rss_oversample_count", lambda: 0)
+    monkeypatch.setattr(
+        rc, "load_rss_sources",
+        lambda: [{"name": "A", "url": "https://a.example/rss", "category": "综合技术", "limit": 3}],
+    )
+
+    sources, errs = rc.collect_rss_sources(per_source_limit=3)
+
+    assert errs == 0
+    assert sources == []
+
+
+def test_oversample_keeps_limit_filled_after_dedup(monkeypatch):
+    """去重前多抓余量：fetch 收到 limit+slack，去重后仍截断到 limit 条"""
+    monkeypatch.setenv("RSS_ENABLED", "1")
+    monkeypatch.setattr(rc, "load_collected_titles", lambda: {})
+    seen: list[int] = []
+
+    def fake_fetch(feed, per_feed_limit):
+        seen.append(per_feed_limit)
+        return [
+            {"title": f"N-{i}", "url": f"https://x.example/{i}", "description": ""}
+            for i in range(per_feed_limit)
+        ], 0, ""
+
+    monkeypatch.setattr(rc, "fetch_feed", fake_fetch)
+    monkeypatch.setattr(rc, "rss_oversample_count", lambda: 6)
+    monkeypatch.setattr(
+        rc, "load_rss_sources",
+        lambda: [{"name": "A", "url": "https://a.example/rss", "category": "综合技术", "limit": 3}],
+    )
+
+    sources, errs = rc.collect_rss_sources(per_source_limit=10)
+
+    assert errs == 0
+    assert seen == [9]  # limit 3 + 余量 6
+    assert [s["title"] for s in sources] == ["N-0", "N-1", "N-2"]

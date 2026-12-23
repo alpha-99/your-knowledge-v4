@@ -4,29 +4,47 @@ RSS 多数据源采集模块 — 读取 pipeline/rss_sources.yaml 配置并抓�
 实现要点:
 1. 用 PyYAML 读取数据源配置，只采集 enabled: true 的源
 2. 用标准库 xml.etree.ElementTree 解析 RSS 2.0 / Atom，不引入第三方依赖
-3. 每个源独立容错：单个源网络/解析失败只记录日志并跳过，不中断整个采集
+3. 每个源独立容错：单个源网络/解析失败只记录日志并跳过，不中断整个采集；
+   失败源会生成 [ERROR] 占位条目（analyzer 跳过、pipeline 末尾告警用），
+   与 GitHub 采集的失败标记同一约定
 4. 429 限流 / 5xx / 超时会重试（尊重 Retry-After，等待封顶），避免单个源
    被限流就整天取空——arXiv export API 按 IP 限流，Actions 出口 IP 池易撞
 5. 输出与 GitHub 采集相同的 source 结构，可直接进入 analyze 节点
-6. 文本字段同样经过 tests.security.sanitize_input 清洗（防注入）
+6. 文本清洗统一在 workflows/collector.py 的 collect_node 出口做一次
+   （GitHub 与 RSS 共用同一次 sanitize，避免重复清洗）
 7. 每源采集条数为两层配置：源级 limit 优先，未配置回退全局 per_source_limit
+8. 跨天去重：按规范化标题查 knowledge/articles/index.json——index 没有 url
+   字段，与 GitHub 去重用同一机制（is_collected），只是键换成标题。博客 feed
+   的文章会停留多天，不去重就是同一文章天天重复分析+入库（2026-12 实测 32%
+   的 RSS 入库是隔天重复）。RSS_DEDUP_TTL_DAYS 控制 TTL，0=永久去重（默认）。
+   去重前每源多抓 RSS_OVERSAMPLE 条余量，避免去重后凑不满 limit
 """
 
+import json
 import os
 import re
 import time
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 
 import yaml
 
-from tests.security import sanitize_input
+from workflows.github_collector import is_collected
 
 # 配置文件路径（项目根目录下的 pipeline/rss_sources.yaml）
 DEFAULT_CONFIG_PATH = Path(__file__).resolve().parent.parent / "pipeline" / "rss_sources.yaml"
+# 跨天去重复用的索引（GitHub 采集也读它）
+INDEX_PATH = Path(__file__).resolve().parent.parent / "knowledge" / "articles" / "index.json"
+
+# index.json 的 id 形如 2026-12-07-000，前 10 位是采集日期
+_ID_DATE_RE = re.compile(r"^(\d{4}-\d{2}-\d{2})-")
+_WS_RE = re.compile(r"\s+")
+
+_DEDUP_TTL_ENV = "RSS_DEDUP_TTL_DAYS"   # 0=永久去重（默认），N=N 天前的条目重新可采
+_OVERSAMPLE_ENV = "RSS_OVERSAMPLE"      # 去重前多抓的余量，默认 6
 
 def rss_enabled() -> bool:
     """是否启用 RSS 采集，通过环境变量 RSS_ENABLED 控制（默认开启）
@@ -59,6 +77,74 @@ def resolve_feed_limit(feed: dict, global_limit: int) -> int:
         10
     """
     return _coerce_limit(feed.get(SOURCE_LIMIT_KEY)) or global_limit
+
+
+def rss_dedup_ttl_days() -> int:
+    """跨天去重的有效期（天）。0 = 永久去重（默认）；N = N 天前采过的条目重新可采"""
+    raw = os.getenv(_DEDUP_TTL_ENV, "0").strip()
+    try:
+        return max(0, int(raw))
+    except ValueError:
+        print(f"[RSSCollector] {_DEDUP_TTL_ENV} 非法({raw!r})，按永久去重处理")
+        return 0
+
+
+def rss_oversample_count() -> int:
+    """去重前每源多抓的条数余量。抓多了才能在被去重掉之后仍凑够 limit 条"""
+    raw = os.getenv(_OVERSAMPLE_ENV, "6").strip()
+    try:
+        return max(0, int(raw))
+    except ValueError:
+        print(f"[RSSCollector] {_OVERSAMPLE_ENV} 非法({raw!r})，使用默认 6")
+        return 6
+
+
+def _norm_title(title: str) -> str:
+    """跨天去重的标题键：压缩空白 + 转小写
+
+    index.json 里的标题是 organize 阶段清洗/掩码后的版本，feed 里是原文，
+    精确匹配偶有漏网；压空白+小写能覆盖绝大多数差异。
+    """
+    return _WS_RE.sub(" ", title or "").strip().lower()
+
+
+def load_collected_titles(index_path: Path | str | None = None) -> dict[str, date]:
+    """从 index.json 读出已入库文章的规范化标题及最近一次入库日期
+
+    Returns:
+        dict[str, date]: {规范化标题: 最近一次入库日期}
+    """
+    path = Path(index_path) if index_path else INDEX_PATH
+    titles: dict[str, date] = {}
+    if not path.exists():
+        return titles
+    try:
+        entries = json.loads(path.read_text(encoding="utf-8"))
+    except Exception as e:
+        print(f"[RSSCollector] 读取 index.json 失败: {e}")
+        return titles
+    if not isinstance(entries, list):
+        return titles
+
+    for entry in entries:
+        if not isinstance(entry, dict):
+            continue
+        title = str(entry.get("title", ""))
+        # [ERROR] 占位条目不会入库，防御性跳过
+        if not title or title.startswith("[ERROR]"):
+            continue
+        m = _ID_DATE_RE.match(str(entry.get("id", "")))
+        if not m:
+            continue
+        try:
+            collected = date.fromisoformat(m.group(1))
+        except ValueError:
+            continue
+        # 同一标题可能入库过多次，保留最近一次日期（TTL 判断要用）
+        key = _norm_title(title)
+        if key and (key not in titles or collected > titles[key]):
+            titles[key] = collected
+    return titles
 
 
 def _localname(tag: str) -> str:
@@ -206,14 +292,15 @@ def _body_snippet(error: urllib.error.HTTPError, limit: int = 200) -> str:
     return _SNIPPET_WS_RE.sub(" ", text).strip()[:limit]
 
 
-def fetch_feed(feed: dict, per_feed_limit: int = DEFAULT_PER_FEED_LIMIT) -> tuple[list[dict], int]:
-    """抓取单个 feed，返回 (条目列表, 错误码 0/1)
+def fetch_feed(feed: dict, per_feed_limit: int = DEFAULT_PER_FEED_LIMIT) -> tuple[list[dict], int, str]:
+    """抓取单个 feed，返回 (条目列表, 错误码 0/1, 失败原因摘要)
 
     单源容错：任何异常只记录日志，不抛出，避免中断整个采集。
     429 限流 / 5xx / 超时会在 _MAX_ATTEMPTS 次内重试（尊重 Retry-After，
     等待时长封顶 _RETRY_AFTER_CAP），其余错误立即失败。
     最终失败时把 HTTP 状态码 / Retry-After / 正文片段打进日志，
     这样每日采集的 run log 里就能直接看出是 404、429 限流还是网络超时。
+    失败原因摘要随 [ERROR] 占位条目进入 state，供 pipeline 末尾告警展示。
     """
     name = feed.get("name", "?")
     url = feed["url"]
@@ -223,16 +310,19 @@ def fetch_feed(feed: dict, per_feed_limit: int = DEFAULT_PER_FEED_LIMIT) -> tupl
             req = urllib.request.Request(url, headers={"User-Agent": "your-knowledge/4.0"})
             with urllib.request.urlopen(req, timeout=15) as resp:
                 raw = resp.read()
-            return parse_feed(raw)[:per_feed_limit], 0
+            return parse_feed(raw)[:per_feed_limit], 0, ""
         except urllib.error.HTTPError as e:
             # HTTP 有应答但非 2xx：限流/服务端故障则重试，其余直接失败
             retry_after = e.headers.get("Retry-After", "") if e.headers else ""
             snippet = _body_snippet(e)
             detail = f"[RSSCollector] 抓取失败 [{name}] {url}: HTTP {e.code} {e.reason}"
+            err_detail = f"HTTP {e.code} {e.reason}"
             if retry_after:
                 detail += f", Retry-After={retry_after}s"
+                err_detail += f", Retry-After={retry_after}s"
             if snippet:
                 detail += f", body={snippet!r}"
+                err_detail += f", body={snippet!r}"
             if e.code in _RETRYABLE_HTTP and attempt < _MAX_ATTEMPTS:
                 wait = _retry_wait_seconds(e)
                 print(f"[RSSCollector] {detail}; 第 {attempt} 次尝试，{wait}s 后重试"
@@ -240,7 +330,7 @@ def fetch_feed(feed: dict, per_feed_limit: int = DEFAULT_PER_FEED_LIMIT) -> tupl
                 time.sleep(wait)
                 continue
             print(detail)
-            return [], 1
+            return [], 1, err_detail
         except Exception as e:
             # 连不上 / 超时 / 解析失败：带上异常类型，日志里能区分网络问题和解析问题
             if attempt < _MAX_ATTEMPTS:
@@ -249,10 +339,29 @@ def fetch_feed(feed: dict, per_feed_limit: int = DEFAULT_PER_FEED_LIMIT) -> tupl
                 time.sleep(_RETRY_BACKOFF)
                 continue
             print(f"[RSSCollector] 抓取失败 [{name}] {url}: {type(e).__name__}: {e}")
-            return [], 1
+            return [], 1, f"{type(e).__name__}: {e}"
 
     # 理论上不可达：循环内必定 return 或 continue 成功
-    return [], 1
+    return [], 1, ""
+
+
+def _error_entry(feed: dict, detail: str, now: datetime) -> dict:
+    """采集失败时的占位条目，title 以 [ERROR] 开头，与 GitHub 采集行为一致
+
+    analyzer 会跳过 [ERROR] 条目；collect 节点把它们汇总进 state，
+    pipeline 末尾据此打日志/推飞书告警（失败源只留日志就没人看——
+    Reddit 两源零产出一个月才被发现）。
+    """
+    return {
+        "source": feed.get("name", "rss"),
+        "title": f"[ERROR] RSS 源 {feed.get('name', '?')} 失败",
+        "url": feed.get("url", ""),
+        "description": detail or "抓取失败（详情见日志）",
+        "stars": 0,
+        "language": "",
+        "collected_at": now.isoformat(),
+        "feed_category": feed.get("category", "其他"),
+    }
 
 
 def collect_rss_sources(per_source_limit: int = DEFAULT_PER_FEED_LIMIT) -> tuple[list[dict], int]:
@@ -261,13 +370,16 @@ def collect_rss_sources(per_source_limit: int = DEFAULT_PER_FEED_LIMIT) -> tuple
     每源条数为两层配置：per_source_limit 是全局配置（来自 plan / PER_SOURCE_LIMIT），
     源自身在 rss_sources.yaml 里配的 limit 优先于全局配置。
 
+    流程：逐源抓取（多抓 oversample 余量）→ 跨天去重（index.json 标题）→
+    截断到该源 limit → 失败源生成 [ERROR] 占位条目。
+
     Args:
         per_source_limit: 全局每源上限，源未配置 limit 时生效
 
     Returns:
         (sources, error_count):
         sources 每项: {source, title, url, description, stars, language,
-                       collected_at, feed_category}
+                       collected_at, feed_category}，含失败源的 [ERROR] 条目
     """
     if not rss_enabled():
         print("[RSSCollector] RSS 采集已禁用 (RSS_ENABLED=0)")
@@ -285,18 +397,36 @@ def collect_rss_sources(per_source_limit: int = DEFAULT_PER_FEED_LIMIT) -> tuple
         for f, l in zip(feeds, limits)
         if _coerce_limit(f.get(SOURCE_LIMIT_KEY))
     ]
-    print(f"[RSSCollector] 开始采集 {len(feeds)} 个源 (全局上限 {per_source_limit})...")
+    collected = load_collected_titles()
+    ttl = rss_dedup_ttl_days()
+    slack = rss_oversample_count()
+    now = datetime.now(timezone.utc)
+    print(f"[RSSCollector] 开始采集 {len(feeds)} 个源 (全局上限 {per_source_limit}, "
+          f"已入库标题 {len(collected)} 个, 去重 TTL {ttl} 天, 多抓余量 {slack})...")
     if overridden:
         print("[RSSCollector] 源级 limit 覆盖全局配置: " + ", ".join(overridden))
 
     sources: list[dict] = []
     error_count = 0
-    now = datetime.now(timezone.utc).isoformat()
+    deduped = 0
 
     for feed, limit in zip(feeds, limits):
-        items, err = fetch_feed(feed, limit)
-        error_count += err
+        # 多抓 slack 条余量：去重跳过的条目不占用 limit 名额
+        items, err, err_detail = fetch_feed(feed, limit + slack)
+        if err:
+            error_count += 1
+            sources.append(_error_entry(feed, err_detail, now))
+            continue
+
+        fresh = []
         for it in items:
+            key = _norm_title(it["title"])
+            if key and is_collected(collected, key, ttl, today=now.date()):
+                deduped += 1
+                continue
+            fresh.append(it)
+
+        for it in fresh[:limit]:
             sources.append({
                 "source": feed["name"],
                 "title": it["title"],
@@ -304,28 +434,15 @@ def collect_rss_sources(per_source_limit: int = DEFAULT_PER_FEED_LIMIT) -> tuple
                 "description": it["description"],
                 "stars": 0,
                 "language": "",
-                "collected_at": now,
+                "collected_at": now.isoformat(),
                 "feed_category": feed["category"],
             })
 
-    # 对每条 source 的文本字段做清洗（防注入），与 GitHub 采集保持一致
-    cleaned_sources = []
-    total_warnings = 0
-    for s in sources:
-        for field in ("title", "description"):
-            if field in s and isinstance(s[field], str):
-                cleaned, warnings = sanitize_input(s[field])
-                s[field] = cleaned
-                total_warnings += len(warnings)
-                if warnings:
-                    print(f"[RSSCollector] {s.get('url', '?')} {field} 检出注入模式：{warnings}")
-        cleaned_sources.append(s)
-
-    if total_warnings > 0:
-        print(f"[RSSCollector] 共拦截 {total_warnings} 处可疑输入")
-
-    print(f"[RSSCollector] 采集完成 — {len(cleaned_sources)} 条, 失败源 {error_count} 个")
-    return cleaned_sources, error_count
+    if deduped:
+        print(f"[RSSCollector] 跨天去重跳过 {deduped} 条已入库过的条目")
+    print(f"[RSSCollector] 采集完成 — 正常 {len(sources) - error_count} 条, "
+          f"失败源 {error_count} 个")
+    return sources, error_count
 
 
 if __name__ == "__main__":

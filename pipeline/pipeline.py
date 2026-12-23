@@ -19,9 +19,11 @@ V4 (Week4) → V3 LangGraph 的基础上 + 分发层 (formatter/publisher) + 容
 """
 
 import asyncio
+import json
 import logging
 import os
 import sys
+import urllib.request
 from datetime import datetime
 from pathlib import Path
 
@@ -33,6 +35,27 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 load_dotenv()
 
 logger = logging.getLogger(__name__)
+
+
+def _notify_failures(errors: list[str]) -> None:
+    """采集失败时推飞书群（FEISHU_WEBHOOK_URL 未配置则跳过；发送失败只记日志）
+
+    背景：失败源原来只留在 run log 里没人看——Reddit 两源零产出一个月才被发现。
+    """
+    url = os.getenv("FEISHU_WEBHOOK_URL", "").strip()
+    if not url:
+        logger.info("[V4 Pipeline] 未配置 FEISHU_WEBHOOK_URL，跳过采集失败告警推送")
+        return
+    text = "⚠️ V4 知识库采集失败告警\n" + "\n".join(f"· {e}" for e in errors[:20])
+    payload = json.dumps({"msg_type": "text", "content": {"text": text}}).encode("utf-8")
+    try:
+        req = urllib.request.Request(
+            url, data=payload, headers={"Content-Type": "application/json"}
+        )
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            logger.info(f"[V4 Pipeline] 采集失败告警已推送飞书 (HTTP {resp.status})")
+    except Exception as e:
+        logger.warning(f"[V4 Pipeline] 采集失败告警推送失败: {e}")
 
 
 async def run_pipeline(publish: bool = True) -> list[dict]:
@@ -62,6 +85,7 @@ async def run_pipeline(publish: bool = True) -> list[dict]:
     initial_state: KBState = {
         "plan": {},
         "sources": [],
+        "collect_errors": [],
         "analyses": [],
         "articles": [],
         "review_feedback": "",
@@ -98,6 +122,15 @@ async def run_pipeline(publish: bool = True) -> list[dict]:
     articles = final_state.get("articles", [])
     cost = final_state.get("cost_tracker", {}).get("total_cost_yuan", 0)
     logger.info(f"[V4 Pipeline] Stage A 完成：{len(articles)} 条文章，成本 ¥{cost}")
+
+    # ------ 采集失败告警：日志 + 飞书 webhook（未配置则跳过）------
+    collect_errors = final_state.get("collect_errors", []) or []
+    if collect_errors:
+        logger.warning(
+            f"[V4 Pipeline] 本次采集有 {len(collect_errors)} 个查询/RSS 源失败:\n  "
+            + "\n  ".join(collect_errors)
+        )
+        _notify_failures(collect_errors)
 
     # ------ Stage B: V4 新增 — 分发每日简报 ------
     if publish and articles:

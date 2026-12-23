@@ -50,10 +50,19 @@ def collect_node(state: KBState) -> dict:
     sources.extend(rss_sources)
     error_count += rss_error_count
 
+    # 失败源明细汇总（GitHub 查询失败 + RSS 源失败的 [ERROR] 占位条目）。
+    # analyzer 会跳过这些条目，这里单独提取供 pipeline 末尾告警：
+    # 失败只留在日志里没人看——Reddit 两源零产出一个月才被发现。
+    collect_errors = [
+        f"{s.get('title', '?')} — {s.get('description', '')}"
+        for s in sources
+        if str(s.get("title", "")).startswith("[ERROR]")
+    ]
+
     print(
         f"[Collector] 合并后共 {len(sources)} 条 "
-        f"(GitHub {normal_count} + RSS {len(rss_sources)}), "
+        f"(GitHub {normal_count} + RSS {len(rss_sources) - rss_error_count}), "
         f"失败源 {error_count} 个"
     )
 
-    return {"sources": sources}
+    return {"sources": sources, "collect_errors": collect_errors}

@@ -531,6 +531,7 @@ def _error_entry(name: str, detail: str, now: datetime) -> dict:
         "language": "",
         "collected_at": now.isoformat(),
         "github_query": name,
+        "feed_category": spec.get("category", "AI大模型"),
     }
 
 

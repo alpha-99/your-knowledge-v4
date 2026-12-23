@@ -10,6 +10,9 @@
 
 sources:
   # ── 综合技术 ──
+  # 2026-12-23 实测 hnrss.org 返回 502 Bad Gateway（第三方个人维护，稳定性一般，
+  # 2026-12 全月只产出 29 条 / 理论 ~69）。保留观察；若持续不稳，替代方案是
+  # hn.algolia.com 官方 API（返回 JSON，需要给采集器加 JSON 解析路径）
   - name: "Hacker News Best"
     url: "https://hnrss.org/best?q=ai+OR+llm+OR+agent+OR+machine-learning+OR+deep-learning+OR+transformer+OR+rag+OR+openai+OR+claude+OR+gpt&points=10"
     category: "综合技术"
@@ -37,10 +40,14 @@ sources:
     enabled: false # 量太大，按需开启
     limit: 3
 
+  # 2026-12-23 禁用：Reddit 拦截数据中心 IP，Actions runner 上必失败——
+  # 2026-12 全月零产出（配置却一直 enabled），每天白烧超时+重试约 1.5 分钟。
+  # 失败之所以没人发现，就是因为旧版只打日志不告警。要恢复需换 RSSHub 等
+  # 代理源，直连 www.reddit.com 无解
   - name: "Reddit r/MachineLearning"
     url: "https://www.reddit.com/r/MachineLearning/hot.rss"
     category: "AI研究"
-    enabled: true
+    enabled: false
     limit: 3
 
   # ── 公司博客 ──
@@ -94,10 +101,11 @@ sources:
     limit: 3
 
   # ── 开源社区 ──
+  # 2026-12-23 禁用，原因同上（Reddit 拦数据中心 IP）
   - name: "Reddit r/LocalLLaMA"
     url: "https://www.reddit.com/r/LocalLLaMA/hot.rss"
     category: "开源社区"
-    enabled: true
+    enabled: false
     limit: 3
 
   # ── 行业动态 ──
