@@ -1,0 +1,62 @@
+# 临时诊断 workflow — 验证仓库 secret GH_PAT 能否访问第三方公开仓库的
+# stargazers 端点（star 增速排序 velocity 的前提）。
+# 用法：Actions 页面手动 Run，或 gh workflow run gh-pat-check.yml
+# 验证通过后可删除本文件。
+name: GH PAT check (temporary)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Verify GH_PAT can read a third-party public repo's stargazers
+        env:
+          GH_PAT: ${{ secrets.GH_PAT }}
+        run: |
+          # xuliang2024/lowb：2026-12-23 本地实跑时对 GITHUB_TOKEN 返回 403 的仓库，
+          # 正好复现"Actions token 只作用于本仓库"的失败场景
+          REPO="xuliang2024/lowb"
+
+          if [ -z "$GH_PAT" ]; then
+            echo "::error::secret GH_PAT 未配置或为空 —— 仓库 Settings → Secrets and variables → Actions 里没有 GH_PAT"
+            exit 1
+          fi
+
+          # 与 workflows/github_collector.py stars_gained_since 完全相同的请求形态：
+          # Bearer 认证 + star+json 媒体类型 + since 游标
+          code=$(curl -sS -o /tmp/resp.json -w '%{http_code}' \
+            -H "Authorization: Bearer $GH_PAT" \
+            -H "Accept: application/vnd.github.v3.star+json" \
+            "https://api.github.com/repos/$REPO/stargazers?since=2026-12-16T00:00:00Z&per_page=1")
+
+          echo "stargazers HTTP $code"
+          case "$code" in
+            200)
+              echo "✅ GH_PAT 可访问第三方公开仓库的 stargazers —— star 增速排序可用"
+              ;;
+            401)
+              echo "::error::401 token 无效/已撤销 —— 检查 GH_PAT 填的是不是完整 token（ghp_ 开头），是否已过期"
+              cat /tmp/resp.json
+              exit 1
+              ;;
+            403)
+              echo "::error::403 权限不足 —— classic PAT 需勾 public_repo；fine-grained 需选 Public Repositories (read-only)"
+              cat /tmp/resp.json
+              exit 1
+              ;;
+            404)
+              echo "::error::404 测试仓库不存在 —— 换一个第三方公开仓库再试"
+              exit 1
+              ;;
+            *)
+              echo "::error::HTTP $code —— 非 200，见响应体"
+              cat /tmp/resp.json
+              exit 1
+              ;;
+          esac

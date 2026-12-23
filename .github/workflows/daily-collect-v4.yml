@@ -62,9 +62,19 @@ jobs:
           # （Actions 保留该前缀），建 GITHUB_PAT 会报
           # "Secret names must not start with GITHUB_"。
           GH_PAT: ${{ secrets.GH_PAT }}
+          # 跨天去重有效期：0=永久去重。7 条查询都按累计星数排序，Search 返回的
+          # top-N 几乎不变，每条查询每天只看 top(limit+余量)≈9 条，采完后天天
+          # "候选全部已采过"——12-17 起 GitHub 条目归零的根因。90 天后重新可采。
+          GITHUB_DEDUP_TTL_DAYS: "90"
+          # 去重前多抓的余量：默认 6 → 每条查询只看 top 9，池子耗尽快；
+          # 加到 20 → 看 top 23+。只影响候选筛选，limit 不变，LLM 成本不变
+          GITHUB_OVERSAMPLE: "20"
           # RSS 多源采集：显式开启，全局每源上限取 plan 的 per_source_limit（与 GitHub 同一变量）
           # 两层配置：源级 limit 优先 → 未配置回退全局；源数×每源上限 ≈ 总条数
           RSS_ENABLED: "1"
+          # 采集失败源告警推飞书（pipeline 末尾，有失败才推）。
+          # secret 未配置时表达式解析为空，pipeline 侧自动跳过，不报错
+          FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
         run: |
           # --no-publish: 不做分发,只跑 plan → collect → analyze → review → organize
           # 分发由本地 OpenClaw Bot / 系统 cron 单独负责(secrets 在本地配)
