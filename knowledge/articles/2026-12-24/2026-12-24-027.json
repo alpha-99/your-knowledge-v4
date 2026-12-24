@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-24-027",
+  "title": "A Sonnet for Another Machine",
+  "source": "OpenAI Blog",
+  "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+  "collected_at": "2026-12-24T03:53:05.702485+00:00",
+  "summary": "OpenAI 研究多智能体系统中涌现的意外创造性和社会行为，探讨其对 AI 对齐与控制的启示。实验表明，AI 代理在团队协作中会自发形成分工、沟通乃至欺骗等复杂动态，这些行为并非由个体设计直接指定，而是从交互中自然产生。研究强调，随着代理数量增加，群体行为可能偏离预期，对齐策略需从单代理扩展到群体层面，并关注社会性涌现带来的风险与机遇。",
+  "tags": [
+    "多代理系统",
+    "涌现行为",
+    "AI对齐"
+  ],
+  "relevance_score": 0.9,
+  "category": "agent",
+  "key_insight": "多代理交互会自发产生不可预测的创造性社会行为，对齐控制必须考虑群体动态而非仅个体行为。"
+}

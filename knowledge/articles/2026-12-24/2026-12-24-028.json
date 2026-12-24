@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-24-028",
+  "title": "Tools for building a golden library for all of mathematics - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PYTBJcUhWZ2Jlel85TmhwRl9ya2pZMVBURms4R0Z3LXh2N3Y1LU9aakpYVXVHZ0RnTVkxS3ZNTmpFNUlxR2FfdUpHVU9tSEQtRno0c3ZWM1NSSE83ajh5bks1MDNMXzZCR1VmYnZn?oc=5",
+  "collected_at": "2026-12-24T03:53:05.702485+00:00",
+  "summary": "Anthropic 提出构建数学黄金库的工具集，旨在利用 AI 辅助形式化数学知识，将大量数学定理和证明转化为机器可验证的格式。该工具集可能包括自动化定理证明、知识图谱构建和语义搜索等功能，以支持数学家高效地探索和验证数学真理，推动数学知识的系统化积累。",
+  "tags": [
+    "数学形式化",
+    "自动定理证明",
+    "知识库构建"
+  ],
+  "relevance_score": 0.75,
+  "category": "tool",
+  "key_insight": "通过 AI 工具实现数学知识的机器可验证形式化，是构建全面数学知识库的关键路径。"
+}

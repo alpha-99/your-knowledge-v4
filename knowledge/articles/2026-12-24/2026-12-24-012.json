@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-24-012",
+  "title": "zarazhangrui/frontend-slides",
+  "source": "github",
+  "url": "https://github.com/zarazhangrui/frontend-slides",
+  "collected_at": "2026-12-24T03:52:57.082293+00:00",
+  "summary": "该项目是一个利用编码代理（coding agent）的前端技能来创建精美网页幻灯片的工具。它可能通过AI代理自动生成HTML/CSS/JS代码，实现演示文稿的快速制作，适合开发者或非技术人员使用。项目聚焦于前端自动化与演示场景，结合了生成式AI与前端工程，提供了一种新颖的幻灯片创作方式。",
+  "tags": [
+    "frontend",
+    "slides",
+    "coding-agent",
+    "web",
+    "automation"
+  ],
+  "relevance_score": 0.8,
+  "category": "tool",
+  "key_insight": "利用编码代理自动生成网页幻灯片，将AI能力与前端技能结合，简化演示文稿制作流程。"
+}

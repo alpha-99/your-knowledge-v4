@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-24-031",
+  "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+  "collected_at": "2026-12-24T03:53:05.702485+00:00",
+  "summary": "本文系统梳理了当前AI评估生态系统的现状，重点分析了评估过程中的专业知识分布、访问权限和开放性。作者指出，尽管评估工具和基准数量激增，但真正具备评估专业能力的团队仍然稀缺，且许多评估资源被少数机构垄断。文章呼吁建立更开放、共享的评估基础设施，以促进模型评估的公平性和可重复性，并提出了改进建议。",
+  "tags": [
+    "AI评估",
+    "生态系统",
+    "开放性",
+    "专业知识",
+    "访问权限"
+  ],
+  "relevance_score": 0.85,
+  "category": "framework",
+  "key_insight": "AI评估生态系统的核心瓶颈在于专业知识的集中和资源访问的不平等，推动开放共享是提升评估质量的关键。"
+}

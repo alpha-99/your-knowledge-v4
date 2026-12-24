@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-24-015",
+  "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+  "source": "Hacker News Best",
+  "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+  "collected_at": "2026-12-24T03:53:05.702485+00:00",
+  "summary": "Anthropic发布Claude 5.6，取消了此前对JSON输出的保证，并规定当模型无法生成有效JSON时仍会向用户收费。这一变化影响依赖结构化输出的开发者，可能增加成本并降低可靠性。文章讨论了这一政策变更对API用户的影响，并引发社区对AI服务计费透明度的讨论。",
+  "tags": [
+    "Claude",
+    "JSON输出",
+    "API计费"
+  ],
+  "relevance_score": 0.8,
+  "category": "llm",
+  "key_insight": "Claude 5.6取消JSON输出保证并失败收费，凸显了LLM服务在可靠性与成本之间的权衡。"
+}

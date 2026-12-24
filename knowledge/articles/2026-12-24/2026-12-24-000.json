@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-24-000",
+  "title": "unclecode/crawl4ai",
+  "source": "github",
+  "url": "https://github.com/unclecode/crawl4ai",
+  "collected_at": "2026-12-24T03:52:57.082293+00:00",
+  "summary": "Crawl4AI 是一个开源（Apache-2.0）的网页抓取、提取和搜索 API，专为 AI 智能体设计。它提供托管云服务（免费 API key，每月 1000 积分），也支持自托管。核心功能包括抓取网页、提取结构化数据、搜索，并针对 LLM 优化输出格式。项目由 unclecode 开发，旨在简化 AI 代理获取网络数据的过程。",
+  "tags": [
+    "web-scraping",
+    "ai-agent",
+    "open-source",
+    "api",
+    "crawler"
+  ],
+  "relevance_score": 0.85,
+  "category": "tool",
+  "key_insight": "Crawl4AI 为 AI 代理提供开箱即用的网页数据抓取与提取能力，降低构建智能体时获取网络信息的门槛。"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-24-030",
+  "title": "Sharing our current approach to aligning Claude - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DUUp6UUxRWFQwX0x3SGhuZ2VKZTFQUHRQZUhIeUIwcUR5aDI1V1drM2VGSWtmeHZkdFlDc2EtU2tGcHBJekkyTkRXdlhRMF9RY1N1dWJ1X0NaNGtPYmhj?oc=5",
+  "collected_at": "2026-12-24T03:53:05.702485+00:00",
+  "summary": "该文章介绍 Anthropic 当前用于对齐 Claude 的技术路线，重点覆盖从预训练、监督微调、人类反馈强化学习到宪法式 AI 的多阶段训练方法。文章强调通过奖励模型、安全分类器、自动化评估、红队测试和人工审查来识别并缓解有害输出、欺骗行为与价值观偏差。整体思路是将人类偏好、安全原则与模型能力训练结合，并通过持续评估和部署后监控提升模型可靠性。",
+  "tags": [
+    "Claude",
+    "AI对齐",
+    "RLHF",
+    "安全评估"
+  ],
+  "relevance_score": 0.9,
+  "category": "llm",
+  "key_insight": "Claude 的对齐不是单一训练技巧，而是由多阶段训练、奖励建模、安全评估和持续红队测试组成的系统工程。"
+}

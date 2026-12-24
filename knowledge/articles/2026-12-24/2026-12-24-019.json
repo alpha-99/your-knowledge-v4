@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-24-019",
+  "title": "Towards Optimal Rule-Compliant Legal Decisions: Pairing Large Language Models with Numerical Solvers",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.38286v1",
+  "collected_at": "2026-12-24T03:53:05.702485+00:00",
+  "summary": "该项目研究LLM在法务预算分配等硬约束决策中的可靠性。作者构建270个含SEC合同条款、改写与隐含规则的基准，并将自然语言规则翻译为混合整数规划约束，交由精确求解器求解。实验显示，LLM+求解器在92.5%运行中满足全部规则并达到最优，双路翻译校验可达98.3%；仅用LLM即使增强提示也最多约50%。该方法显著提升合规性与最优率，并能识别不可行规则，但错误主要来自规则遗漏或误读。",
+  "tags": [
+    "LLM",
+    "混合整数规划",
+    "法律AI",
+    "约束求解",
+    "提示工程"
+  ],
+  "relevance_score": 0.92,
+  "category": "tool",
+  "key_insight": "将LLM用于规则翻译、由精确求解器负责搜索，可把法务决策从不可靠的直接生成转为可验证的约束优化。"
+}

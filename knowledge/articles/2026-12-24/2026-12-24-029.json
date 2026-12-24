@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-24-029",
+  "title": "Anthropic’s alignment evaluations - Anthropic Alignment Blog",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBWdncwOGF4dVh3TjNORElaeFBydG5MS3ZKVlBDWTBMWUhZRXVTeE92NzVWZ1JKMVdyV3dEV3hsdWtNN3ZzNWs1MkhDMTJTaGVNQnliSTY5QS0waDI3czFrQ1BUckNhY2VZWmI5cEJnazNUSnNDQmFWSQ?oc=5",
+  "collected_at": "2026-12-24T03:53:05.702485+00:00",
+  "summary": "Anthropic 发布关于对齐评估（alignment evaluations）的技术博客，探讨如何系统性地评估大语言模型是否与人类意图和价值观对齐。文章可能涵盖评估方法、基准测试、红队测试以及可解释性技术，用于检测模型在复杂场景下的潜在风险行为，并推动更安全的 AI 部署。",
+  "tags": [
+    "AI对齐",
+    "模型评估",
+    "安全"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "对齐评估是确保大模型行为符合人类意图的核心手段，需结合多种测试方法系统化实施。"
+}

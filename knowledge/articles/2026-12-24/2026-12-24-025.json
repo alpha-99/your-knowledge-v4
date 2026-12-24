@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-24-025",
+  "title": "REEF: Self-Configuring Laboratories for Autonomous Scientific Discovery",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.38216v1",
+  "collected_at": "2026-12-24T03:53:05.702485+00:00",
+  "summary": "REEF是一个可重构实验执行框架，将实验室配置视为科学发现过程的变量。它模拟设备、物料流和调度，比较不同配置策略。通过重放iPS细胞和CRISPR-Cas9发现实验，发现固定核心加移动模块的策略比按需安装设备快70-96天（2小时移动），但48小时移动时各有得失。预装所有设备最快但需预知序列。在实验可能被替换时，移动策略更稳健。共享实验室可节省84天，但按较大程序配置库存会延迟122天。",
+  "tags": [
+    "自主科学发现",
+    "实验室配置",
+    "调度优化",
+    "AI代理",
+    "可重构系统"
+  ],
+  "relevance_score": 0.75,
+  "category": "agent",
+  "key_insight": "将实验室配置作为发现过程的决策变量，通过模拟比较策略，发现移动模块在不确定实验序列下更稳健。"
+}

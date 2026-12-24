@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-24-003",
+  "title": "harry0703/MoneyPrinterTurbo",
+  "source": "github",
+  "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+  "collected_at": "2026-12-24T03:52:57.082293+00:00",
+  "summary": "MoneyPrinterTurbo是一个开源工具，利用大语言模型（LLM）生成视频脚本，结合语音合成（TTS）和图像/视频素材，通过自动化工作流一键生成高清短视频。用户只需输入主题或关键词，系统自动完成文案创作、配音、配图、字幕合成等步骤，最终输出MP4视频。支持多种语言和风格，适用于营销、教育、社交媒体内容创作。该工具展示了LLM在多媒体内容生成中的实际应用，降低了视频制作门槛。",
+  "tags": [
+    "AI视频生成",
+    "自动化工作流",
+    "大语言模型",
+    "TTS",
+    "内容创作"
+  ],
+  "relevance_score": 0.9,
+  "category": "tool",
+  "key_insight": "通过LLM驱动的自动化流水线，将文本创意直接转化为成品视频，极大降低了视频内容创作的门槛。"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-24-023",
+  "title": "Gated and Higher-Rank Delta Learning",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.38228v1",
+  "collected_at": "2026-12-24T03:53:05.702485+00:00",
+  "summary": "该研究从加权岭回归目标出发，提出两种深度Delta学习扩展：门控Delta学习（GDL）和联合修正最近r个预测的高阶版本（DDL-2），并组合为GDL-2。在固定预训练预算下，GDL-2在LAMBADA上困惑度最低；等权初始化在BABILong上准确率最高；秩1门控在MQAR和StateBench上领先。分析表明修正能量高度集中，仅保留主奇异分量会损害性能，且门控影响写入衰减但层间影响持续。",
+  "tags": [
+    "delta learning",
+    "门控",
+    "高阶更新",
+    "语言模型",
+    "权重更新"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "通过门控与高阶秩修正扩展深度Delta学习，在固定预算下提升语言建模性能，且修正能量集中于少数奇异方向，但仅保留主分量会损害性能。"
+}

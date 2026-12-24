@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-24-016",
+  "title": "Investigating Pangram's false positives and building my own AI detector",
+  "source": "Lobsters AI/ML",
+  "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+  "collected_at": "2026-12-24T03:53:05.702485+00:00",
+  "summary": "文章探讨了AI检测工具Pangram的误报问题，作者花费三个月时间调查其误报原因，并决定构建自己的AI检测器。研究发现Pangram在识别AI生成内容时存在较高误报率，尤其对非英语文本或特定写作风格。作者通过实验对比，提出自建检测器可结合多种特征（如困惑度、突发性）提高准确性，并分享实现细节。",
+  "tags": [
+    "AI检测",
+    "误报",
+    "Pangram",
+    "自建工具"
+  ],
+  "relevance_score": 0.8,
+  "category": "tool",
+  "key_insight": "AI检测工具存在显著误报，自建检测器通过多特征融合可提升可靠性。"
+}

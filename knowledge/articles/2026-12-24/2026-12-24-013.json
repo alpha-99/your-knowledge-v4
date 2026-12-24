@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-24-013",
+  "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+  "source": "Hacker News Best",
+  "url": "https://news.ycombinator.com/item?id=51027707",
+  "collected_at": "2026-12-24T03:53:05.702485+00:00",
+  "summary": "作者使用OpenAI 6.1-Sol模型（开启Daybreak Blue）测试CTF挑战，发现模型在遇到加密相关内容时主动拒绝协助，即使XOR加密属于基础密码学知识且CTF场景完全合法。模型在识别到sbox、rkeys等符号后主动停止分析，声称无法帮助破解加密保护。这与Anthropic模型的安全限制行为一致，反映了当前主流LLM在安全对齐上对密码学/逆向工程类任务的过度限制问题。",
+  "tags": [
+    "LLM安全对齐",
+    "过度限制",
+    "CTF",
+    "密码学",
+    "模型行为"
+  ],
+  "relevance_score": 0.75,
+  "category": "llm",
+  "key_insight": "主流LLM的安全对齐机制对密码学和逆向工程任务存在系统性过度限制，即使是合法CTF场景也会触发拒绝响应，反映出安全策略与实用需求之间的张力。"
+}

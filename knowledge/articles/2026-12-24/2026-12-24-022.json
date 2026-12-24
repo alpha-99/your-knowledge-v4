@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-24-022",
+  "title": "Darwin-27B: A Model with Domain-Specific Post-Training for Scientific Reasoning and Research Workflows",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.38231v1",
+  "collected_at": "2026-12-24T03:53:05.702485+00:00",
+  "summary": "Darwin-27B 是基于 Qwen3.8-27B 通过继续预训练和 SFT 改造的闭源 27B 模型，面向科学推理、复杂问题求解与研究流程。项目提出结合 AIPOCH Open-Science 工作台管理任务、工具调用与证据，并将执行记录整理为研究轨迹，经质量检查与授权筛选后用于技能复用或后续模型适配。其基准成绩来自内部材料，底层评测记录未公开，因此结论需结合独立复现与留出任务验证。",
+  "tags": [
+    "科学推理",
+    "模型后训练",
+    "研究智能体",
+    "工具调用",
+    "技能复用"
+  ],
+  "relevance_score": 0.78,
+  "category": "llm",
+  "key_insight": "将科研执行记录结构化为可审计的研究轨迹，可把一次性任务经验转化为可复用的技能与后续模型适配数据。"
+}

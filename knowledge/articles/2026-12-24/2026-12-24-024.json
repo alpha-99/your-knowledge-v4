@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-24-024",
+  "title": "Capabilities of Gemini 4 in Medicine",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.38225v1",
+  "collected_at": "2026-12-24T03:53:05.702485+00:00",
+  "summary": "该研究系统评估了Gemini 4系列（Neon、Carbon、Helium、Hydrogen）与Claude Opus 5.5、GPT-6 Astra在医学场景中的性能，涵盖12个基准套件、11,359个任务，包括扫描病历、影像、远程医疗、临床案例和实时软件操作。结果显示，Gemini 4在无微调情况下形成成本-精度前沿，在10/12基准中领先，Neon以2.6倍更低成本超越外部最优模型，Helium以6.1倍更低成本匹配Opus 5.5精度。模型展现出深度多轮工具使用、避免急诊不当拒绝，并通过多智能体验证和代码执行提升准确性。六项案例研究揭示了加速研究的同时存在数据异常、处方错误和事实缺口，强调需临床监督。",
+  "tags": [
+    "多模态医学AI",
+    "成本效益",
+    "工具使用"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "Gemini 4在医学任务中无需微调即可实现成本-精度最优，但需结合临床监督以规避事实和规划风险。"
+}

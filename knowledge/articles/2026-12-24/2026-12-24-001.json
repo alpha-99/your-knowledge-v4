@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-24-001",
+  "title": "bytedance/deer-flow",
+  "source": "github",
+  "url": "https://github.com/bytedance/deer-flow",
+  "collected_at": "2026-12-24T03:52:57.082293+00:00",
+  "summary": "deer-flow 是字节跳动开源的长时程自主代理框架，支持研究、编码和创作等复杂任务。它通过沙箱隔离执行环境、持久化记忆、可扩展工具集、技能库、子代理协作以及消息网关，实现从分钟到小时级别的任务自动化。该框架强调模块化与可扩展性，适合构建需要长时间推理和执行的智能体应用。",
+  "tags": [
+    "agent",
+    "long-horizon",
+    "sandbox"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "通过沙箱、记忆、工具和子代理的模块化组合，deer-flow 实现了长时程自主任务执行，突破了传统单轮对话代理的局限。"
+}

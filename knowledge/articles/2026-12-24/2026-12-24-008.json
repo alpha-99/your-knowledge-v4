@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-24-008",
+  "title": "headroomlabs-ai/headroom",
+  "source": "github",
+  "url": "https://github.com/headroomlabs-ai/headroom",
+  "collected_at": "2026-12-24T03:52:57.082293+00:00",
+  "summary": "该项目提供一种压缩机制，在数据进入LLM之前对工具输出、日志、文件和RAG块进行压缩，以减少token消耗。实验表明，对编码代理可减少20% token，对JSON可减少60-95%，且不影响答案质量。提供库、代理和MCP服务器三种集成方式。",
+  "tags": [
+    "token压缩",
+    "LLM优化",
+    "RAG",
+    "MCP",
+    "代理"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "通过压缩输入数据减少token消耗，同时保持输出质量不变。"
+}

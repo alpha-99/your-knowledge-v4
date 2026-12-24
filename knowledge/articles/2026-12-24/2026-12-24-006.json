@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-24-006",
+  "title": "hindsightai/hindsight",
+  "source": "github",
+  "url": "https://github.com/hindsightai/hindsight",
+  "collected_at": "2026-12-24T03:52:57.082293+00:00",
+  "summary": "Hindsight是一个让AI代理记忆可学习的系统。它通过事后反思机制，使代理能够从经验中动态调整记忆策略，提升长期任务性能。该框架可能结合了强化学习和元学习，实现记忆的自动优化，从而克服传统静态记忆的局限性。",
+  "tags": [
+    "agent-memory",
+    "learning",
+    "reinforcement-learning",
+    "llm",
+    "framework"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "让代理的记忆像模型一样可训练，通过事后学习动态优化记忆策略。"
+}

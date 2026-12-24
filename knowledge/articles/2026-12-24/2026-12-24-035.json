@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-24-035",
+  "title": "What classic machine learning finds in your eval scores",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/machine-learning-eval-scores",
+  "collected_at": "2026-12-24T03:53:05.702485+00:00",
+  "summary": "本文介绍了一种利用经典机器学习模型（如决策树、线性回归）作为代理，对LangSmith评估分数进行可解释性分析的方法。通过训练代理模型，可以识别每个评估器主要受哪些输入特征驱动，发现评估器之间的不一致或对齐问题，并据此指导后续代理变更的测试优先级。该方法将黑盒评估器转化为可解释的决策依据，帮助开发者更高效地迭代代理行为。",
+  "tags": [
+    "机器学习",
+    "评估",
+    "可解释性",
+    "LangSmith",
+    "代理"
+  ],
+  "relevance_score": 0.8,
+  "category": "llm",
+  "key_insight": "用经典ML代理模型揭示评估器背后的驱动因素，可指导代理迭代并发现评估器对齐问题。"
+}

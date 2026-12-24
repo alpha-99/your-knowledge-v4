@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-24-007",
+  "title": "mem0ai/mem0",
+  "source": "github",
+  "url": "https://github.com/mem0ai/mem0",
+  "collected_at": "2026-12-24T03:52:57.082293+00:00",
+  "summary": "mem0 是一个为 AI 代理和应用设计的记忆层基础设施，提供持久化上下文存储与管理能力。它支持跨会话记忆、动态更新和检索，帮助代理记住用户偏好、历史交互等关键信息，从而提升个性化体验。项目面向生产环境，提供易用的 API 和可扩展架构，可无缝集成到现有 AI 工作流中。",
+  "tags": [
+    "memory",
+    "ai-agent",
+    "infrastructure"
+  ],
+  "relevance_score": 0.9,
+  "category": "framework",
+  "key_insight": "mem0 为 AI 代理提供持久化记忆层，解决上下文丢失问题，是构建长期智能体的关键基础设施。"
+}

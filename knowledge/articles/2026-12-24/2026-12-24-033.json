@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-24-033",
+  "title": "Hugging Face Memo Series",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+  "collected_at": "2026-12-24T03:53:05.702485+00:00",
+  "summary": "Hugging Face 发布的安全备忘录系列（Memo Series），旨在向社区通报平台相关的安全事件、漏洞及最佳实践建议。该系列涵盖模型/数据集供应链攻击、恶意代码注入、权限滥用等安全风险，提供事件时间线、影响范围分析及缓解措施，帮助开发者在使用 Hugging Face Hub 生态时识别和防范潜在威胁，提升 AI 基础设施的整体安全性。",
+  "tags": [
+    "安全",
+    "供应链攻击",
+    "AI基础设施",
+    "Hugging Face",
+    "漏洞通报"
+  ],
+  "relevance_score": 0.7,
+  "category": "framework",
+  "key_insight": "AI 模型托管平台正成为新型供应链攻击的入口，安全备忘录机制是构建可信 AI 生态的关键基础设施。"
+}

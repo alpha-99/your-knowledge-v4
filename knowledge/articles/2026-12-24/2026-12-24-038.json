@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-24-038",
+  "title": "Claude is refusing to do a ton of math now",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+  "collected_at": "2026-12-24T03:53:05.702485+00:00",
+  "summary": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，但为安全起见，限制了模型参与预训练新 AI 模型，并实施保守防护措施，导致 Claude 拒绝执行大量数学计算任务。此举旨在防止模型自我改进或产生不可控行为，但也引发了对模型能力受限的讨论。",
+  "tags": [
+    "Claude",
+    "Anthropic",
+    "模型安全",
+    "数学能力",
+    "预训练限制"
+  ],
+  "relevance_score": 0.75,
+  "category": "llm",
+  "key_insight": "Anthropic 对 Claude 的数学能力进行限制，反映了前沿模型在安全与能力之间的权衡。"
+}

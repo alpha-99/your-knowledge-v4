@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-24-017",
+  "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.38306v1",
+  "collected_at": "2026-12-24T03:53:05.702485+00:00",
+  "summary": "WorldRUA提出一种零样本机器人操作智能体，通过内置世界模型在行动中成长。该模型采用'计划充分性'准则实现聚焦建模，仅在无法认证步骤时主动移动相机观察，并持久保留场景记忆。在RoboTwin 2.0上达到90.6%成功率，比最强基线高5.6个百分点，耗时减少37%；在真实双臂机器人上完成8/12次试验，优于基线5/12，且熟悉场景后续任务提速1.7倍。",
+  "tags": [
+    "zero-shot",
+    "world model",
+    "robot-use agent",
+    "plan sufficiency",
+    "scene memory"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "让智能体在行动中自建持久世界模型，将试错从真实机器人转移到模型内，从而大幅提升零样本机器人操作的效率与安全性。"
+}

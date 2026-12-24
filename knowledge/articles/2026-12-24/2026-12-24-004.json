@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-24-004",
+  "title": "TauricResearch/TradingAgents",
+  "source": "github",
+  "url": "https://github.com/TauricResearch/TradingAgents",
+  "collected_at": "2026-12-24T03:52:57.082293+00:00",
+  "summary": "TradingAgents 是一个基于多智能体 LLM 的金融研究框架，模拟真实金融团队协作流程，包含分析师、研究员、交易员、风控等多个角色，通过结构化对话和工具调用完成市场分析、投资决策与风险控制。项目旨在探索 Agentic Finance Research，将大模型能力应用于金融领域，提供可复现、可解释的智能投研流程。",
+  "tags": [
+    "multi-agent",
+    "finance",
+    "LLM",
+    "research",
+    "decision-making"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "通过多智能体协作模拟金融团队分工，提升投资决策的透明度和可解释性。"
+}

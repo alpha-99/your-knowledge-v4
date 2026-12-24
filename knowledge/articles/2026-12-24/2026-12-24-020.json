@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-24-020",
+  "title": "Agreeing on Allocation: Shared-Prefix Selective Adaptation for Frozen Speech Codecs",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.38256v1",
+  "collected_at": "2026-12-24T03:53:05.702485+00:00",
+  "summary": "针对冻结神经语音编解码器统一码预算问题，提出离线后处理式帧级码率分配方法：利用第一阶段 RVQ 码作为共享前缀，使编解码器无需逐帧信令即可独立恢复相同阶段分配；再通过选择性部署，在相同预算下比较候选与参考重建，仅用语句级选择信号决定是否采用。评估采用保守置信上界衡量 PESQ 下降风险，显示不同编解码器在匹配预算下质量提升，选择性部署降低簇级 PESQ 下降事件。",
+  "tags": [
+    "语音编解码",
+    "码率分配",
+    "RVQ",
+    "冻结模型",
+    "选择性部署"
+  ],
+  "relevance_score": 0.78,
+  "category": "speech-codec",
+  "key_insight": "共享前缀让冻结编解码器无需逐帧信令即可对齐码预算分配，选择性部署可把潜在质量风险转为可控收益。"
+}

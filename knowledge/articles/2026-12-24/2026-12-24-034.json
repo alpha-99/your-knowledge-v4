@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-24-034",
+  "title": "Everything You Need to Take an Agent to Production",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
+  "collected_at": "2026-12-24T03:53:05.702485+00:00",
+  "summary": "本文为将AI代理部署到生产环境提供预构建清单，提出七个关键设计问题：状态管理、工具调用、错误处理、可观测性、安全性、成本控制和延迟优化。每个问题都对应特定的基础设施需求，如状态存储、工具执行器、监控平台、安全策略、成本追踪和缓存机制。文章强调生产环境中的代理需要系统性的工程考量，而不仅仅是模型性能，帮助团队避免常见陷阱，实现可靠、高效、安全的代理服务。",
+  "tags": [
+    "agent",
+    "production",
+    "infrastructure",
+    "checklist",
+    "deployment"
+  ],
+  "relevance_score": 0.9,
+  "category": "agent",
+  "key_insight": "生产级代理需要预先规划七个关键设计问题，并匹配相应基础设施，而非仅关注模型能力。"
+}

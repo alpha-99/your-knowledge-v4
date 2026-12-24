@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-24-011",
+  "title": "wzc520pyfm/open-intelligent-ui",
+  "source": "github",
+  "url": "https://github.com/wzc520pyfm/open-intelligent-ui",
+  "collected_at": "2026-12-24T03:52:57.082293+00:00",
+  "summary": "该项目探索无组件目录的智能生成式 UI 方案：模型直接基于 UI SDK 与 DESIGN.md 生成页面，而非从预置组件库中选择。其核心思路是将设计规范、SDK 能力与模型生成能力结合，让 LLM 输出可运行的界面代码，降低传统组件目录维护成本，同时提升页面生成的灵活性与定制能力。",
+  "tags": [
+    "生成式UI",
+    "LLM",
+    "前端框架",
+    "设计规范",
+    "代码生成"
+  ],
+  "relevance_score": 0.78,
+  "category": "framework",
+  "key_insight": "用设计规范与 SDK 约束替代组件目录，让模型直接生成页面，是生成式 UI 的一种轻量化路径。"
+}

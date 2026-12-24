@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-24-009",
+  "title": "Mintplex-Labs/anything-llm",
+  "source": "github",
+  "url": "https://github.com/Mintplex-Labs/anything-llm",
+  "collected_at": "2026-12-24T03:52:57.082293+00:00",
+  "summary": "AnythingLLM 是一个开源的全栈本地优先 LLM 应用平台，旨在让用户完全拥有自己的数据和智能，无需租用云端服务。它集成了强大的 RAG（检索增强生成）能力，支持多种本地或远程 LLM 后端（如 Ollama、Llama.cpp、OpenAI 等），并提供开箱即用的智能体（Agent）功能，可连接工具和知识库。项目包含完整的聊天界面、工作区管理、多用户支持、文档解析和向量数据库集成，适合构建私有化、可定制的 AI 助手。其核心价值在于将 LLM 应用从 SaaS 租用模式转向本地自主部署，兼顾性能、隐私与成本控制。",
+  "tags": [
+    "local-first",
+    "RAG",
+    "LLM",
+    "agent",
+    "open-source"
+  ],
+  "relevance_score": 0.9,
+  "category": "framework",
+  "key_insight": "AnythingLLM 通过本地优先的架构，将 LLM、RAG 和智能体能力整合为可自托管的完整应用，让用户真正拥有自己的 AI 基础设施。"
+}

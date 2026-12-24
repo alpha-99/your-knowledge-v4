@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-24-026",
+  "title": "CREST: Contrastive Metric Learning for Perturbation Modeling and Retrieval",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.38195v1",
+  "collected_at": "2026-12-24T03:53:05.702485+00:00",
+  "summary": "CREST是一个对比度量学习框架，通过将上下文条件化的扰动查询与实测转录响应共同嵌入对比对齐空间，学习区分不同扰动条件的几何结构，用于候选排序。在LINCS L1000和Perturb-seq基准上，CREST在细胞系留出法下显著优于基线，且随上下文规模扩展性能近线性提升，而容量匹配的点式模型几乎停滞。该框架还能灵活扩展到转录响应预测，通过最近邻参考检索达到或超越专用模型。",
+  "tags": [
+    "对比学习",
+    "度量学习",
+    "扰动建模",
+    "候选检索",
+    "转录组"
+  ],
+  "relevance_score": 0.8,
+  "category": "framework",
+  "key_insight": "对比度量学习通过共享几何空间分离不同扰动条件，为跨上下文的候选检索和响应预测提供统一且可扩展的基础。"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-24-014",
+  "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+  "source": "Hacker News Best",
+  "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+  "collected_at": "2026-12-24T03:53:05.702485+00:00",
+  "summary": "该项目构建了一个情感追踪工具，通过抓取Hacker News上关于AI实验室（如OpenAI、Anthropic等）及其模型的评论，利用NLP情感分析技术，将社区态度随时间变化进行可视化展示。用户可查看不同实验室和模型的正负面评价趋势，快速了解AI社区对特定技术或公司的舆论风向。",
+  "tags": [
+    "sentiment-analysis",
+    "hacker-news",
+    "ai-labs",
+    "visualization",
+    "nlp"
+  ],
+  "relevance_score": 0.85,
+  "category": "tool",
+  "key_insight": "通过实时追踪HN社区对AI实验室的情感倾向，可揭示公众对AI技术发展的态度演变，为行业观察提供数据支撑。"
+}

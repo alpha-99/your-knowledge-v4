@@ -9091,5 +9091,285 @@
     "category": "llm",
     "relevance_score": 0.75,
     "path": "knowledge/articles/2026-12-23/2026-12-23-030.json"
+  },
+  {
+    "id": "2026-12-24-000",
+    "title": "unclecode/crawl4ai",
+    "category": "tool",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-000.json"
+  },
+  {
+    "id": "2026-12-24-001",
+    "title": "bytedance/deer-flow",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-001.json"
+  },
+  {
+    "id": "2026-12-24-002",
+    "title": "unslothai/unsloth",
+    "category": "framework",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-002.json"
+  },
+  {
+    "id": "2026-12-24-003",
+    "title": "harry0703/MoneyPrinterTurbo",
+    "category": "tool",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-003.json"
+  },
+  {
+    "id": "2026-12-24-004",
+    "title": "TauricResearch/TradingAgents",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-004.json"
+  },
+  {
+    "id": "2026-12-24-005",
+    "title": "paperclipai/paperclip",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-005.json"
+  },
+  {
+    "id": "2026-12-24-006",
+    "title": "hindsightai/hindsight",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-006.json"
+  },
+  {
+    "id": "2026-12-24-007",
+    "title": "mem0ai/mem0",
+    "category": "framework",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-007.json"
+  },
+  {
+    "id": "2026-12-24-008",
+    "title": "headroomlabs-ai/headroom",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-008.json"
+  },
+  {
+    "id": "2026-12-24-009",
+    "title": "Mintplex-Labs/anything-llm",
+    "category": "framework",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-009.json"
+  },
+  {
+    "id": "2026-12-24-010",
+    "title": "Panniantong/Agent-Reach",
+    "category": "tool",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-010.json"
+  },
+  {
+    "id": "2026-12-24-011",
+    "title": "wzc520pyfm/open-intelligent-ui",
+    "category": "framework",
+    "relevance_score": 0.78,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-011.json"
+  },
+  {
+    "id": "2026-12-24-012",
+    "title": "zarazhangrui/frontend-slides",
+    "category": "tool",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-012.json"
+  },
+  {
+    "id": "2026-12-24-013",
+    "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+    "category": "llm",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-013.json"
+  },
+  {
+    "id": "2026-12-24-014",
+    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "category": "tool",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-014.json"
+  },
+  {
+    "id": "2026-12-24-015",
+    "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-015.json"
+  },
+  {
+    "id": "2026-12-24-016",
+    "title": "Investigating Pangram's false positives and building my own AI detector",
+    "category": "tool",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-016.json"
+  },
+  {
+    "id": "2026-12-24-017",
+    "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-017.json"
+  },
+  {
+    "id": "2026-12-24-018",
+    "title": "Beyond Uniform Fisher Non-Degeneracy: Exploratory Compatible Regression for Policy Optimization",
+    "category": "rl",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-018.json"
+  },
+  {
+    "id": "2026-12-24-019",
+    "title": "Towards Optimal Rule-Compliant Legal Decisions: Pairing Large Language Models with Numerical Solvers",
+    "category": "tool",
+    "relevance_score": 0.92,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-019.json"
+  },
+  {
+    "id": "2026-12-24-020",
+    "title": "Agreeing on Allocation: Shared-Prefix Selective Adaptation for Frozen Speech Codecs",
+    "category": "speech-codec",
+    "relevance_score": 0.78,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-020.json"
+  },
+  {
+    "id": "2026-12-24-021",
+    "title": "When Should LLM Reasoning Consult Another Model? Uncertainty-Guided Cross-Source Response Acquisition",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-021.json"
+  },
+  {
+    "id": "2026-12-24-022",
+    "title": "Darwin-27B: A Model with Domain-Specific Post-Training for Scientific Reasoning and Research Workflows",
+    "category": "llm",
+    "relevance_score": 0.78,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-022.json"
+  },
+  {
+    "id": "2026-12-24-023",
+    "title": "Gated and Higher-Rank Delta Learning",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-023.json"
+  },
+  {
+    "id": "2026-12-24-024",
+    "title": "Capabilities of Gemini 4 in Medicine",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-024.json"
+  },
+  {
+    "id": "2026-12-24-025",
+    "title": "REEF: Self-Configuring Laboratories for Autonomous Scientific Discovery",
+    "category": "agent",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-025.json"
+  },
+  {
+    "id": "2026-12-24-026",
+    "title": "CREST: Contrastive Metric Learning for Perturbation Modeling and Retrieval",
+    "category": "framework",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-026.json"
+  },
+  {
+    "id": "2026-12-24-027",
+    "title": "A Sonnet for Another Machine",
+    "category": "agent",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-027.json"
+  },
+  {
+    "id": "2026-12-24-028",
+    "title": "Tools for building a golden library for all of mathematics - Anthropic",
+    "category": "tool",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-028.json"
+  },
+  {
+    "id": "2026-12-24-029",
+    "title": "Anthropic’s alignment evaluations - Anthropic Alignment Blog",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-029.json"
+  },
+  {
+    "id": "2026-12-24-030",
+    "title": "Sharing our current approach to aligning Claude - Anthropic",
+    "category": "llm",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-030.json"
+  },
+  {
+    "id": "2026-12-24-031",
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "category": "framework",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-031.json"
+  },
+  {
+    "id": "2026-12-24-032",
+    "title": "SmolSwarm: learning to collaborate through self-distillation",
+    "category": "llm",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-032.json"
+  },
+  {
+    "id": "2026-12-24-033",
+    "title": "Hugging Face Memo Series",
+    "category": "framework",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-033.json"
+  },
+  {
+    "id": "2026-12-24-034",
+    "title": "Everything You Need to Take an Agent to Production",
+    "category": "agent",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-034.json"
+  },
+  {
+    "id": "2026-12-24-035",
+    "title": "What classic machine learning finds in your eval scores",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-035.json"
+  },
+  {
+    "id": "2026-12-24-036",
+    "title": "How current models misbehave",
+    "category": "agent",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-036.json"
+  },
+  {
+    "id": "2026-12-24-037",
+    "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+    "category": "llm",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-037.json"
+  },
+  {
+    "id": "2026-12-24-038",
+    "title": "Claude is refusing to do a ton of math now",
+    "category": "llm",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-038.json"
+  },
+  {
+    "id": "2026-12-24-039",
+    "title": "Friend’s AI pendant is now $999 per month",
+    "category": "tool",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-24/2026-12-24-039.json"
   }
 ]

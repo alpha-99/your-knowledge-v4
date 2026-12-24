@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-24-010",
+  "title": "Panniantong/Agent-Reach",
+  "source": "github",
+  "url": "https://github.com/Panniantong/Agent-Reach",
+  "collected_at": "2026-12-24T03:52:57.082293+00:00",
+  "summary": "Agent-Reach 是一个命令行工具，为 AI 代理提供统一的接口，使其能够读取和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书等主流平台的内容，且无需支付任何 API 费用。它通过封装爬虫或第三方数据源，将多平台数据整合为一致的输出格式，帮助 AI 代理快速获取互联网上的实时信息，适用于研究、舆情分析、内容发现等场景。",
+  "tags": [
+    "CLI",
+    "web-scraping",
+    "AI-agent",
+    "social-media",
+    "search"
+  ],
+  "relevance_score": 0.8,
+  "category": "tool",
+  "key_insight": "通过零成本的 CLI 统一封装多平台数据源，让 AI 代理以极低成本获得互联网实时视野。"
+}

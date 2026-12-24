@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-24-005",
+  "title": "paperclipai/paperclip",
+  "source": "github",
+  "url": "https://github.com/paperclipai/paperclip",
+  "collected_at": "2026-12-24T03:52:57.082293+00:00",
+  "summary": "Paperclip 是一个开源应用，旨在为工作场景中的 AI 代理提供统一管理平台。它允许用户创建、部署、监控和协作多个代理，支持多种模型和工具集成，强调易用性和团队协作。通过直观的界面和可扩展的架构，Paperclip 降低了企业采用 AI 代理的门槛，使非技术用户也能高效管理自动化任务。",
+  "tags": [
+    "agent-management",
+    "workflow",
+    "open-source",
+    "ai-tools",
+    "productivity"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "通过开源方式提供代理管理平台，降低企业采用 AI 代理的门槛。"
+}

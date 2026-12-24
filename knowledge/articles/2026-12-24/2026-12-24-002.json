@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-24-002",
+  "title": "unslothai/unsloth",
+  "source": "github",
+  "url": "https://github.com/unslothai/unsloth",
+  "collected_at": "2026-12-24T03:52:57.082293+00:00",
+  "summary": "Unsloth是一个开源框架，旨在本地高效运行和训练大语言模型及扩散模型。它通过优化内核和内存管理，显著提升微调和推理速度，同时降低显存占用。支持多种模型格式（如GGUF、MLX）和最新架构（Qwen4、DeepSeek-V4.1、Gemma 4、FLUX等），适用于个人开发者进行本地部署和定制化训练。",
+  "tags": [
+    "LLM",
+    "微调",
+    "性能优化"
+  ],
+  "relevance_score": 0.9,
+  "category": "framework",
+  "key_insight": "Unsloth通过底层优化大幅加速本地LLM训练与推理，并兼容最新模型架构，是高效本地AI开发的关键工具。"
+}

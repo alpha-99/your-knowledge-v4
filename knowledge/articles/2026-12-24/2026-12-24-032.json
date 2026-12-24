@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-24-032",
+  "title": "SmolSwarm: learning to collaborate through self-distillation",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/smolswarm",
+  "collected_at": "2026-12-24T03:53:05.702485+00:00",
+  "summary": "SmolSwarm是一种通过自蒸馏实现多智能体协作的方法。它利用一个较小的基础模型（如SmolLM2）作为教师，通过自蒸馏训练多个专家智能体，使它们能够协同工作。这些智能体在推理时通过投票或加权融合输出，提升整体性能。该方法在数学和代码任务上表现出色，且无需额外标注数据，仅依赖模型自身生成的高置信度预测作为伪标签。",
+  "tags": [
+    "多智能体",
+    "自蒸馏",
+    "协作学习"
+  ],
+  "relevance_score": 0.75,
+  "category": "llm",
+  "key_insight": "通过自蒸馏让多个小模型学会协作，无需外部监督即可提升推理能力。"
+}
