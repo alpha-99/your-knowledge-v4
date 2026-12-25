@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-25-023",
+  "title": "Animating worlds",
+  "source": "OpenAI Blog",
+  "url": "https://openai.com/index/animating-worlds",
+  "collected_at": "2026-12-25T03:38:46.470423+00:00",
+  "summary": "OpenAI 展示了艺术家如何利用 AI 生成完全可编辑的动画。该技术允许用户通过文本或图像输入创建动态场景，并对动画中的元素进行精细调整，如运动轨迹、角色动作和场景布局。基于扩散模型，系统支持分层编辑和实时控制，为创意产业提供了高效迭代的工作流程。",
+  "tags": [
+    "AI动画",
+    "视频生成",
+    "可编辑性",
+    "创意工具"
+  ],
+  "relevance_score": 0.8,
+  "category": "tool",
+  "key_insight": "AI 生成动画的可编辑性将重塑创意工作流程，使艺术家能够更高效地迭代和细化动画。"
+}

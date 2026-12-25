@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-25-019",
+  "title": "A$^{4}$: Tree-Based Adaptive Action Anticipation and Allocation for LLM Agent Evolution",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.40763v1",
+  "collected_at": "2026-12-25T03:38:46.470423+00:00",
+  "summary": "A^4框架针对LLM智能体进化中的采样预算分配问题，将决策过程建模为树，并将轨迹级方差分解为各决策步的贡献，从而自适应地将采样预算集中于高不确定性决策点，而非均匀分配。在三个交互式环境中，相比最强基线实现11.7%的相对性能提升，并开源代码以促进可复现性。",
+  "tags": [
+    "LLM Agent",
+    "Tree Search",
+    "Adaptive Sampling",
+    "Variance Decomposition"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "通过方差分解识别高不确定性决策步，自适应分配采样预算，可显著提升LLM智能体的任务性能。"
+}

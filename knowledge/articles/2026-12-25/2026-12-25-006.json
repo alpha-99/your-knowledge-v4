@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-25-006",
+  "title": "crewAIInc/crewAI",
+  "source": "github",
+  "url": "https://github.com/crewAIInc/crewAI",
+  "collected_at": "2026-12-25T03:38:38.461379+00:00",
+  "summary": "CrewAI 是一个用于编排多智能体协作的 Python 框架，支持定义具有角色、目标和职责的自主 AI Agent，并通过任务分配、工具调用、记忆与流程控制完成复杂工作流。它强调多 Agent 协同、角色分工和可组合执行，适用于自动化研究、内容生成、数据分析等场景。",
+  "tags": [
+    "AI Agent",
+    "多智能体协作",
+    "LLM 应用框架",
+    "任务编排",
+    "Python"
+  ],
+  "relevance_score": 0.92,
+  "category": "agent",
+  "key_insight": "CrewAI 的核心价值在于将 LLM 能力封装为可协作的角色化智能体，通过任务与流程编排提升复杂任务的自动化执行能力。"
+}

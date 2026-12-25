@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-25-007",
+  "title": "microsoft/autogen",
+  "source": "github",
+  "url": "https://github.com/microsoft/autogen",
+  "collected_at": "2026-12-25T03:38:38.461379+00:00",
+  "summary": "AutoGen 是微软开源的多代理 AI 编程框架，旨在简化智能体（Agent）的构建与协作。它支持通过对话式编程定义多个代理，并利用大语言模型（LLM）进行自主推理、任务分解和工具调用，实现复杂任务的自动化解决。框架提供灵活的代理通信机制、人机协作模式以及可扩展的运行时，适用于研究原型到生产级应用。",
+  "tags": [
+    "agent",
+    "multi-agent",
+    "framework",
+    "LLM",
+    "orchestration"
+  ],
+  "relevance_score": 0.9,
+  "category": "agent",
+  "key_insight": "AutoGen 通过对话式编程范式，让多个 LLM 代理自主协作，从而高效解决复杂任务。"
+}

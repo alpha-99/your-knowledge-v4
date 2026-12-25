@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-25-004",
+  "title": "rasbt/LLMs-from-scratch",
+  "source": "github",
+  "url": "https://github.com/rasbt/LLMs-from-scratch",
+  "collected_at": "2026-12-25T03:38:38.461379+00:00",
+  "summary": "该项目基于 PyTorch 从零实现类 ChatGPT 的大语言模型，覆盖分词、Transformer 架构、预训练、微调、推理与对话等完整流程。实现细节包括 BPE 分词、多头注意力、位置编码、层归一化等组件，使用交叉熵损失函数，实现预训练与指令微调训练流程，以及自回归推理。作者通过逐步代码实现和教学式讲解，帮助开发者理解 LLM 的核心原理与工程细节，适合希望深入掌握大模型训练与推理机制的学习者。",
+  "tags": [
+    "LLM实现",
+    "PyTorch",
+    "Transformer",
+    "分词",
+    "训练与推理"
+  ],
+  "relevance_score": 0.92,
+  "category": "llm",
+  "key_insight": "区别于仅讲解理论的教程，通过完整可运行的 PyTorch 代码从零构建类 ChatGPT 模型，覆盖分词、注意力、训练与推理全流程，揭示核心原理与工程细节。"
+}

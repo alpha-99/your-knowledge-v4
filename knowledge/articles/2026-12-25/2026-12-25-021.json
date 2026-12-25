@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-25-021",
+  "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.40749v1",
+  "collected_at": "2026-12-25T03:38:46.470423+00:00",
+  "summary": "该研究揭示On-Policy Self-Distillation（OPSD）的机制：教师与学生之间的反思水平差异（训练前测量）强烈预测学生训练后表现，即“认知对比定律”。基于此提出EpiC方法，通过对比冻结模型在审议与直接上下文下的输出形成静态目标，无需参考解或验证器。理论上证明EpiC保持严格凸性且具有唯一最优解，避免迭代排斥漂移。实验覆盖14种配置、6个模型、3个家族、4种机制，EpiC一致提升性能，超越标准OPSD，并在竞赛数学上超越原生思考基线，泛化至多个推理领域。",
+  "tags": [
+    "自蒸馏",
+    "认知对比",
+    "推理能力",
+    "大语言模型"
+  ],
+  "relevance_score": 0.9,
+  "category": "llm",
+  "key_insight": "反思对比而非解内容决定OPSD有效性，EpiC通过静态目标实现超越单教师蒸馏。"
+}

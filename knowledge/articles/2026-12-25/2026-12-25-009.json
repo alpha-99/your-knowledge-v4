@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-25-009",
+  "title": "bojieli/ai-agent-book",
+  "source": "github",
+  "url": "https://github.com/bojieli/ai-agent-book",
+  "collected_at": "2026-12-25T03:38:38.461379+00:00",
+  "summary": "《深入理解 AI Agent：设计原理与工程实践》开源主仓库，由李博杰著，提供全书正文、编译版PDF及按章配套代码。内容系统讲解AI Agent的设计原理与工程实践，涵盖架构设计、推理规划、工具调用、多智能体协作等核心主题，适合开发者系统学习与实战参考。",
+  "tags": [
+    "AI Agent",
+    "设计原理",
+    "工程实践",
+    "开源书籍"
+  ],
+  "relevance_score": 0.95,
+  "category": "agent",
+  "key_insight": "以开源书籍形式系统化呈现AI Agent从设计原理到工程落地的完整知识体系。"
+}

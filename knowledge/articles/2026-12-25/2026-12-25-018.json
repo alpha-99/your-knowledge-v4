@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-25-018",
+  "title": "Can Data Flows Be Tracked and Governed Across Systems? Towards an Interoperable Data Flow Protocol for Digital Public Infrastructures, Distributed Systems and AI Agents",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.40764v1",
+  "collected_at": "2026-12-25T03:38:46.470423+00:00",
+  "summary": "本文提出一种面向数字公共基础设施（DPI）与AI代理的可互操作数据流协议，借鉴HTTP和UPI的标准化思路，将同意视为数据所有者授予的权限，并以机器可读语义描述交换条件、司法管辖约束、义务、工件元数据和安全要求。作者基于X-node架构的AnumatiDPI协议进行形式化，并构建SaRaDE Web应用与参考模拟，展示在代理化Web中如何实现知情数据共享与同意权限管理。",
+  "tags": [
+    "数据流协议",
+    "数字公共基础设施",
+    "AI代理",
+    "同意管理",
+    "互操作性"
+  ],
+  "relevance_score": 0.75,
+  "category": "framework",
+  "key_insight": "将同意视为数据权限的扩展，并通过机器可读的标准化协议实现跨系统、跨代理的受控数据交换。"
+}

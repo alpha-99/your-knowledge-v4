@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-25-001",
+  "title": "hiyouga/LlamaFactory",
+  "source": "github",
+  "url": "https://github.com/hiyouga/LlamaFactory",
+  "collected_at": "2026-12-25T03:38:38.461379+00:00",
+  "summary": "LlamaFactory 是一个统一的高效微调框架，支持 100 多种大语言模型和视觉语言模型，集成了 LoRA、QLoRA、SFT、DPO、PPO 等多种微调方法。它基于 Hugging Face Transformers，提供简洁的命令行接口和 Web UI，使研究者与开发者能够轻松定制和微调模型。训练流程包括全参数微调与参数高效微调（如 LoRA/QLoRA），通过量化技术（如 QLoRA）降低显存占用，并支持模型评估。该框架在 ACL 2024 发表，是当前 LLM 微调领域的重要开源工具。",
+  "tags": [
+    "LLM微调框架",
+    "LoRA/QLoRA",
+    "SFT/DPO/PPO",
+    "多模型支持",
+    "Web UI"
+  ],
+  "relevance_score": 0.9,
+  "category": "framework",
+  "key_insight": "区别于单一模型微调工具，通过统一接口覆盖 100+ 模型与多种对齐算法，并集成 Web UI，显著降低 LLM 定制门槛。"
+}

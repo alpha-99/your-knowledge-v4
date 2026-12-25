@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-25-016",
+  "title": "PlantTaxa: An Intelligent Context-Aware Plant Disease Diagnosis and Agricultural Advisory Framework Using Deep Learning and Environmental Intelligence",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.40773v1",
+  "collected_at": "2026-12-25T03:38:46.470423+00:00",
+  "summary": "PlantTaxa 是一个结合深度学习与环境智能的植物病害诊断和农业咨询框架。它采用 ResNet50 提取视觉特征，持久同调捕捉拓扑结构，图神经网络学习空间相关性，融合后预测病害类别。同时整合气象数据与 AI 护理建议，实现上下文感知决策。通过消融实验评估各分支贡献，兼顾性能与计算成本。该平台为混合视觉学习和农业决策支持提供了统一方案。",
+  "tags": [
+    "植物病害诊断",
+    "深度学习",
+    "图神经网络"
+  ],
+  "relevance_score": 0.8,
+  "category": "framework",
+  "key_insight": "融合视觉、拓扑和空间关系特征，结合环境上下文，实现可解释的植物病害诊断和决策支持。"
+}

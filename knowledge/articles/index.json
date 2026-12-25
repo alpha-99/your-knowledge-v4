@@ -9371,5 +9371,208 @@
     "category": "tool",
     "relevance_score": 0.7,
     "path": "knowledge/articles/2026-12-24/2026-12-24-039.json"
+  },
+  {
+    "id": "2026-12-25-000",
+    "title": "blader/humanizer",
+    "category": "agent",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-25/2026-12-25-000.json"
+  },
+  {
+    "id": "2026-12-25-001",
+    "title": "hiyouga/LlamaFactory",
+    "category": "framework",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-25/2026-12-25-001.json"
+  },
+  {
+    "id": "2026-12-25-002",
+    "title": "aaif-goose/goose",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-25/2026-12-25-002.json"
+  },
+  {
+    "id": "2026-12-25-003",
+    "title": "tt-a1i/archify",
+    "category": "tool",
+    "relevance_score": 0.82,
+    "path": "knowledge/articles/2026-12-25/2026-12-25-003.json"
+  },
+  {
+    "id": "2026-12-25-004",
+    "title": "rasbt/LLMs-from-scratch",
+    "category": "llm",
+    "relevance_score": 0.92,
+    "path": "knowledge/articles/2026-12-25/2026-12-25-004.json"
+  },
+  {
+    "id": "2026-12-25-005",
+    "title": "vllm-project/vllm",
+    "category": "framework",
+    "relevance_score": 0.95,
+    "path": "knowledge/articles/2026-12-25/2026-12-25-005.json"
+  },
+  {
+    "id": "2026-12-25-006",
+    "title": "crewAIInc/crewAI",
+    "category": "agent",
+    "relevance_score": 0.92,
+    "path": "knowledge/articles/2026-12-25/2026-12-25-006.json"
+  },
+  {
+    "id": "2026-12-25-007",
+    "title": "microsoft/autogen",
+    "category": "agent",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-25/2026-12-25-007.json"
+  },
+  {
+    "id": "2026-12-25-008",
+    "title": "HKUDS/DeepTutor",
+    "category": "agent",
+    "relevance_score": 0.88,
+    "path": "knowledge/articles/2026-12-25/2026-12-25-008.json"
+  },
+  {
+    "id": "2026-12-25-009",
+    "title": "bojieli/ai-agent-book",
+    "category": "agent",
+    "relevance_score": 0.95,
+    "path": "knowledge/articles/2026-12-25/2026-12-25-009.json"
+  },
+  {
+    "id": "2026-12-25-010",
+    "title": "Snailclimb/JavaGuide",
+    "category": "tool",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-25/2026-12-25-010.json"
+  },
+  {
+    "id": "2026-12-25-011",
+    "title": "heygen-com/hyperframes",
+    "category": "framework",
+    "relevance_score": 0.84,
+    "path": "knowledge/articles/2026-12-25/2026-12-25-011.json"
+  },
+  {
+    "id": "2026-12-25-012",
+    "title": "onlook-dev/onlook",
+    "category": "tool",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-25/2026-12-25-012.json"
+  },
+  {
+    "id": "2026-12-25-013",
+    "title": "Thinking with Metacognition: Rebalanced Exploration-Exploitation in LLMs",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-25/2026-12-25-013.json"
+  },
+  {
+    "id": "2026-12-25-014",
+    "title": "Manushya-7B: Full-Duplex Spoken Dialogue in Hindi",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-25/2026-12-25-014.json"
+  },
+  {
+    "id": "2026-12-25-015",
+    "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
+    "category": "framework",
+    "relevance_score": 0.92,
+    "path": "knowledge/articles/2026-12-25/2026-12-25-015.json"
+  },
+  {
+    "id": "2026-12-25-016",
+    "title": "PlantTaxa: An Intelligent Context-Aware Plant Disease Diagnosis and Agricultural Advisory Framework Using Deep Learning and Environmental Intelligence",
+    "category": "framework",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-25/2026-12-25-016.json"
+  },
+  {
+    "id": "2026-12-25-017",
+    "title": "All Gates Green: What Automated Checks Catch and Miss in an LLM Engine for Early-Stage Product Innovation",
+    "category": "llm",
+    "relevance_score": 0.82,
+    "path": "knowledge/articles/2026-12-25/2026-12-25-017.json"
+  },
+  {
+    "id": "2026-12-25-018",
+    "title": "Can Data Flows Be Tracked and Governed Across Systems? Towards an Interoperable Data Flow Protocol for Digital Public Infrastructures, Distributed Systems and AI Agents",
+    "category": "framework",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-25/2026-12-25-018.json"
+  },
+  {
+    "id": "2026-12-25-019",
+    "title": "A$^{4}$: Tree-Based Adaptive Action Anticipation and Allocation for LLM Agent Evolution",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-25/2026-12-25-019.json"
+  },
+  {
+    "id": "2026-12-25-020",
+    "title": "Calibrated Refusal Optimization for Multimodal Tool-Use Agents",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-25/2026-12-25-020.json"
+  },
+  {
+    "id": "2026-12-25-021",
+    "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
+    "category": "llm",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-25/2026-12-25-021.json"
+  },
+  {
+    "id": "2026-12-25-022",
+    "title": "Authorization-Preserving Context for AI Agents",
+    "category": "agent",
+    "relevance_score": 0.84,
+    "path": "knowledge/articles/2026-12-25/2026-12-25-022.json"
+  },
+  {
+    "id": "2026-12-25-023",
+    "title": "Animating worlds",
+    "category": "tool",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-25/2026-12-25-023.json"
+  },
+  {
+    "id": "2026-12-25-024",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "category": "llm",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-25/2026-12-25-024.json"
+  },
+  {
+    "id": "2026-12-25-025",
+    "title": "Updating Claude’s constitution - Anthropic",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-25/2026-12-25-025.json"
+  },
+  {
+    "id": "2026-12-25-026",
+    "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+    "category": "agent",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-25/2026-12-25-026.json"
+  },
+  {
+    "id": "2026-12-25-027",
+    "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+    "category": "llm",
+    "relevance_score": 0.82,
+    "path": "knowledge/articles/2026-12-25/2026-12-25-027.json"
+  },
+  {
+    "id": "2026-12-25-028",
+    "title": "The night sky is not your server farm",
+    "category": "infrastructure",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-25/2026-12-25-028.json"
   }
 ]

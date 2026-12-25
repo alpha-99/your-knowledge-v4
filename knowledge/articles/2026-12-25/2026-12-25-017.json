@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-25-017",
+  "title": "All Gates Green: What Automated Checks Catch and Miss in an LLM Engine for Early-Stage Product Innovation",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.40769v1",
+  "collected_at": "2026-12-25T03:38:46.470423+00:00",
+  "summary": "研究早期产品创新多步LLM引擎的自动检查门。六次运行中门返回765次、回退81次，多因缺失或格式错误。审计两份全通过报告，LLM审计标记59项，二次核验确认46个错误，其中17个严重。故障注入显示，门捕获691个形式或存在故障中的629个，但2862个语义故障仅捕获3个；更严格确定性门捕获43%注入报告故障，却只发现46个真实错误中的2个。结论：门应明确比较对象、用已知坏输入测试，不能把通过门当作结论正确证据。",
+  "tags": [
+    "LLM",
+    "多步智能体",
+    "自动化检查",
+    "故障注入",
+    "可靠性评估"
+  ],
+  "relevance_score": 0.82,
+  "category": "llm",
+  "key_insight": "自动检查门主要能发现形式与存在性错误，却难以捕获语义错误，因此通过所有门并不等于结论正确。"
+}

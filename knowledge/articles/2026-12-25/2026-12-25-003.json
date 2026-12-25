@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-25-003",
+  "title": "tt-a1i/archify",
+  "source": "github",
+  "url": "https://github.com/tt-a1i/archify",
+  "collected_at": "2026-12-25T03:38:38.461379+00:00",
+  "summary": "Archify 是一个面向 AI 编程助手（Claude Code、Codex、Cursor 等）的 Agent Skill 插件，能够将任意想法、计划或代码库自动转化为交互式架构图或单页文档。支持 10 种图表类型，具备架构诊断、故事视频生成和 PR 走查等能力。其图表生成流程包括解析输入（自然语言或代码结构）、调用图表生成引擎并输出为可交互的图表格式（如 HTML/SVG），通过 Agent Skill 接口集成到宿主环境。需注意其依赖外部图表库和宿主 Agent 环境，生成质量受输入复杂度影响。",
+  "tags": [
+    "Agent技能",
+    "图表生成",
+    "架构可视化",
+    "Claude Code",
+    "开发工具"
+  ],
+  "relevance_score": 0.82,
+  "category": "tool",
+  "key_insight": "区别于独立架构工具，作为 Agent Skill 嵌入主流编程助手，实现从代码/想法到交互式图表的零门槛转换，但受限于宿主 Agent 能力和外部图表库。"
+}

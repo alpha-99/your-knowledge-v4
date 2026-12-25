@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-25-010",
+  "title": "Snailclimb/JavaGuide",
+  "source": "github",
+  "url": "https://github.com/Snailclimb/JavaGuide",
+  "collected_at": "2026-12-25T03:38:38.461379+00:00",
+  "summary": "JavaGuide 是一个开源的技术学习与面试指南，最初聚焦 Java 后端开发，现已扩展为覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计以及 AI 应用开发和 AI 编程的全栈知识库。项目以面试题和系统化学习路径为核心，帮助开发者构建从基础到进阶的完整技术体系，并紧跟 AI 技术趋势，融入大模型应用开发与 AI 编程实践内容，适合准备技术面试或系统学习后端与 AI 技术的开发者。",
+  "tags": [
+    "Java",
+    "面试",
+    "AI全栈",
+    "后端开发",
+    "学习指南"
+  ],
+  "relevance_score": 0.75,
+  "category": "tool",
+  "key_insight": "从传统 Java 面试指南转型为覆盖后端与 AI 全栈的综合学习资源，体现了技术学习向 AI 融合的演进趋势。"
+}

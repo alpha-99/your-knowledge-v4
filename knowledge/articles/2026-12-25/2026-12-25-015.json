@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-25-015",
+  "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.40796v1",
+  "collected_at": "2026-12-25T03:38:46.470423+00:00",
+  "summary": "ORIGIN-0提出了一种以动作为中心的物理AI预训练范式（RAW学习），通过自监督的下一潜在变量预测统一表征学习、世界建模和策略预训练。其核心架构World Transformer（WoT）支持原生4D时空建模、ViT-free多模态潜在融合及变长动作块生成。该模型采用端到端JEPA架构，完全从零开始单阶段训练，无需知识蒸馏，基于28,000小时驾驶、操作、导航和第一人称数据，在1B参数规模下实现了跨自动驾驶与具身智能的前沿性能。",
+  "tags": [
+    "Physical AI",
+    "World Model",
+    "JEPA",
+    "Foundation Model",
+    "Embodied AI",
+    "Action-Centric Learning"
+  ],
+  "relevance_score": 0.92,
+  "category": "framework",
+  "key_insight": "将语言模型中next-token prediction的成功范式迁移到物理智能领域，以action-centric的next-latent prediction作为统一学习目标，在潜在空间中同时完成表征学习、世界建模和策略预训练，实现了物理AI的端到端可扩展性。"
+}

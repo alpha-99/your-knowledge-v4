@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-25-024",
+  "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+  "source": "OpenAI Blog",
+  "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+  "collected_at": "2026-12-25T03:38:46.470423+00:00",
+  "summary": "Hebbia利用OpenAI的GPT-6.3 Astra模型，帮助金融交易团队将获取正确答案的步骤减少40%。该系统通过自动化数据整合与分析流程，使交易团队能够减少在拼凑数字上的时间，将更多精力投入到对数据含义的解读和决策中。这是OpenAI企业客户案例，展示了大语言模型在金融分析场景中的实际应用价值。",
+  "tags": [
+    "LLM应用",
+    "金融分析",
+    "GPT-6.3",
+    "企业AI",
+    "OpenAI"
+  ],
+  "relevance_score": 0.75,
+  "category": "llm",
+  "key_insight": "大语言模型通过减少推理步骤（40%效率提升）显著加速金融交易团队的数据分析与决策流程"
+}

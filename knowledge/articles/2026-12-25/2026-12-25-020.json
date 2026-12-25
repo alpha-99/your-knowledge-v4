@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-25-020",
+  "title": "Calibrated Refusal Optimization for Multimodal Tool-Use Agents",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.40753v1",
+  "collected_at": "2026-12-25T03:38:46.470423+00:00",
+  "summary": "针对多模态工具使用代理在微调后出现拒绝崩溃（无法识别不可回答问题）的问题，提出Rotus后训练校准方法。通过校准与推理奖励联合识别缺失证据，并引入工具使用奖励惩罚多余交互步骤。构建HARD和HARD-X基准，实验证明Rotus在零样本设置下显著提升拒绝可靠性和回答准确率，适用于CoF、DeepEyesV2、Metis等现有代理。",
+  "tags": [
+    "多模态代理",
+    "拒绝校准",
+    "工具使用"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "通过后训练校准奖励，修复多模态工具代理的拒绝崩溃，使其能可靠识别不可回答的问题。"
+}

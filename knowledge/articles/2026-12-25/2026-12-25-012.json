@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-25-012",
+  "title": "onlook-dev/onlook",
+  "source": "github",
+  "url": "https://github.com/onlook-dev/onlook",
+  "collected_at": "2026-12-25T03:38:38.461379+00:00",
+  "summary": "Onlook 是一个开源、AI 优先的设计工具，旨在让设计师和视觉工程师直接使用真实代码进行可视化构建、样式和编辑。它通过 AI 辅助，将设计操作实时转化为可维护的前端代码，打破了传统设计工具与代码之间的壁垒，被推荐为顶级开发者工具之一。",
+  "tags": [
+    "AI设计",
+    "代码生成",
+    "开源工具",
+    "可视化编辑"
+  ],
+  "relevance_score": 0.85,
+  "category": "tool",
+  "key_insight": "将AI融入设计流程，实现从视觉到真实代码的直接转换，提升设计与开发协作效率。"
+}

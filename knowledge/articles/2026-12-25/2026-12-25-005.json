@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-25-005",
+  "title": "vllm-project/vllm",
+  "source": "github",
+  "url": "https://github.com/vllm-project/vllm",
+  "collected_at": "2026-12-25T03:38:38.461379+00:00",
+  "summary": "vLLM 是一个面向大语言模型的高吞吐、显存高效推理与服务引擎。它通过 PagedAttention 机制优化 KV Cache 管理，减少显存碎片并提升并发请求处理能力，支持连续批处理、张量并行和多模型服务。项目提供统一推理接口，适用于生产级 LLM 部署，可显著降低服务延迟并提高吞吐量。",
+  "tags": [
+    "LLM推理",
+    "高吞吐",
+    "显存优化",
+    "PagedAttention",
+    "模型服务"
+  ],
+  "relevance_score": 0.95,
+  "category": "framework",
+  "key_insight": "vLLM 通过 PagedAttention 和连续批处理解决 LLM 推理中的显存碎片与低并发瓶颈，实现高吞吐生产级服务。"
+}

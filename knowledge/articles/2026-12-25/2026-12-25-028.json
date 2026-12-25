@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-25-028",
+  "title": "The night sky is not your server farm",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+  "collected_at": "2026-12-25T03:38:46.470423+00:00",
+  "summary": "SpaceX计划将数据中心送入轨道，以解决地面数据中心占地、散热和社区反对等问题。轨道数据中心可利用太阳能供电，并在真空中高效散热，但可能干扰天文观测和无线电通信。该方案仍处于概念阶段，面临技术挑战和监管障碍，但为算力扩张提供了新思路。",
+  "tags": [
+    "数据中心",
+    "太空计算",
+    "SpaceX",
+    "天文学",
+    "能源"
+  ],
+  "relevance_score": 0.7,
+  "category": "infrastructure",
+  "key_insight": "将数据中心送入轨道可规避地面争议，但需解决散热与天文干扰的平衡问题。"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-25-027",
+  "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+  "collected_at": "2026-12-25T03:38:46.470423+00:00",
+  "summary": "Meta与Entrepreneur杂志版权诉讼中的未删节文件显示，Meta员工曾讨论AI模型可能将流量从出版商网站引走的风险。文件直接引用员工承认公司利用出版商内容训练模型并获益，却未分享收益。该披露涉及大模型训练数据来源、版权合规及AI对内容生态的影响，反映出Meta在生成式AI发展中对出版商流量与版权风险的内部认知。",
+  "tags": [
+    "版权诉讼",
+    "训练数据",
+    "生成式AI",
+    "出版商",
+    "Meta"
+  ],
+  "relevance_score": 0.82,
+  "category": "llm",
+  "key_insight": "Meta内部文件显示其员工已意识到AI训练依赖出版商内容并可能分流流量，却未分享收益，凸显大模型数据授权与商业伦理风险。"
+}

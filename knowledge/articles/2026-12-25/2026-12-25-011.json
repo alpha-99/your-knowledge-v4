@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-25-011",
+  "title": "heygen-com/hyperframes",
+  "source": "github",
+  "url": "https://github.com/heygen-com/hyperframes",
+  "collected_at": "2026-12-25T03:38:38.461379+00:00",
+  "summary": "HyperFrames 是 HeyGen 开源的 AI 视频编辑与生成框架，支持通过 Claude Code、Codex 或 HyperFrames Studio 应用编辑素材、创建和重制视频。其核心思路是将视频编辑抽象为可版本化、可脚本化的 HTML 场景与时间线，再由渲染管线输出 MP4。项目适合把大模型或编码 Agent 接入视频生产流程，实现从提示词、脚本到可交付视频的自动化。",
+  "tags": [
+    "AI视频生成",
+    "开源框架",
+    "HTML渲染",
+    "Agent工作流",
+    "HeyGen"
+  ],
+  "relevance_score": 0.84,
+  "category": "framework",
+  "key_insight": "HTML 可作为机器可编辑的视频中间表示，让编码 Agent 以代码方式生成可渲染的 MP4 视频。"
+}

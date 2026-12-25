@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-25-025",
+  "title": "Updating Claude’s constitution - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5",
+  "collected_at": "2026-12-25T03:38:46.470423+00:00",
+  "summary": "Anthropic 发布 Claude 宪法更新，说明其将 Claude 的行为准则从早期原则扩展为更细化的价值体系，覆盖诚实、无害、尊重自主、透明与边界等。更新强调通过宪法约束训练与部署中的价值对齐，使模型在复杂请求中保持可解释、一致且可审计的行为。该工作属于 LLM 治理与对齐实践，而非推理框架或工具调用能力升级。",
+  "tags": [
+    "LLM对齐",
+    "AI安全",
+    "模型治理",
+    "Anthropic"
+  ],
+  "relevance_score": 0.8,
+  "category": "llm",
+  "key_insight": "Claude 宪法把模型价值观从抽象原则转为可执行的行为规范，是 LLM 安全治理的关键机制。"
+}
