@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-26-020",
+  "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.41423v1",
+  "collected_at": "2026-12-26T03:35:56.497407+00:00",
+  "summary": "该项目将医学病例报告重构为单次住院电子病历，构建EdgeCase-EHR知识库，并用Case2EHR管线校正时间泄漏与归因错误。它提出“洞察生成”任务：仅给一条住院记录，要求模型识别异常、推断机制、提出假设与研究问题。论文评测15个LLM在入院时结局预测和洞察生成上的表现，发现当前模型对脓毒症、急性器官衰竭等预测精度有限，且难以复现作者洞察；微调开放模型可提升预测。",
+  "tags": [
+    "医疗AI",
+    "LLM评测",
+    "电子病历",
+    "异常病例",
+    "基准测试"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "异常病例报告可转化为持续更新的EHR基准，用于评估模型在医学认知边界上的预测与洞察生成能力。"
+}

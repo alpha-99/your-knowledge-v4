@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-26-004",
+  "title": "obsidianmd/obsidian-skills",
+  "source": "github",
+  "url": "https://github.com/obsidianmd/obsidian-skills",
+  "collected_at": "2026-12-26T03:35:50.906784+00:00",
+  "summary": "该项目为AI代理提供Obsidian笔记应用的操作技能，支持Markdown、Bases和JSON Canvas等开放格式。通过标准化技能接口，代理能够创建、编辑、查询和链接笔记，实现知识库的自动化管理。项目旨在增强代理与本地知识库的交互能力，适用于个人知识管理、研究辅助等场景。",
+  "tags": [
+    "obsidian",
+    "agent",
+    "markdown",
+    "knowledge-base"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "通过标准化技能接口，让AI代理直接操作Obsidian知识库，实现自动化知识管理。"
+}

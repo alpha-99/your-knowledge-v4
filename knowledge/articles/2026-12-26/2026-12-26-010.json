@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-26-010",
+  "title": "4ian/GDevelop",
+  "source": "github",
+  "url": "https://github.com/4ian/GDevelop",
+  "collected_at": "2026-12-26T03:35:50.906784+00:00",
+  "summary": "GDevelop 是一个开源、跨平台的 2D/3D/多人游戏引擎，采用可视化事件系统，无需编程即可创建游戏，同时支持 JavaScript 扩展。它提供丰富的内置行为、物理引擎、粒子效果和多人联机功能，并支持导出到 Web、移动端和桌面平台。项目强调易用性，适合教育、原型设计和独立开发者。",
+  "tags": [
+    "游戏引擎",
+    "开源",
+    "跨平台",
+    "可视化编程",
+    "2D/3D"
+  ],
+  "relevance_score": 0.75,
+  "category": "framework",
+  "key_insight": "通过可视化事件系统和跨平台导出，GDevelop 降低了游戏开发门槛，使非程序员也能快速构建可发布的游戏。"
+}

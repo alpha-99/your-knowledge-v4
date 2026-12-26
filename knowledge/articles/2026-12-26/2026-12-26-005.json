@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-26-005",
+  "title": "FlowiseAI/Flowise",
+  "source": "github",
+  "url": "https://github.com/FlowiseAI/Flowise",
+  "collected_at": "2026-12-26T03:35:50.906784+00:00",
+  "summary": "Flowise 是一个开源的低代码 GUI 工具，旨在通过拖拽方式可视化构建基于大语言模型（LLM）的应用和智能体。它深度集成 LangChain 生态，支持连接多种 LLM、向量数据库及外部工具，允许开发者无需编写大量代码即可设计、测试和部署复杂的 AI 工作流。该项目显著降低了 LLM 应用开发的门槛，适合快速原型验证及企业级 AI 解决方案的构建。",
+  "tags": [
+    "LLM",
+    "Low-Code",
+    "LangChain",
+    "AI-Agent",
+    "Workflow-Automation",
+    "Open-Source"
+  ],
+  "relevance_score": 0.95,
+  "category": "framework",
+  "key_insight": "通过可视化界面将复杂的 LLM 逻辑编排简化为拖拽操作，极大降低了 AI 智能体开发的技术门槛。"
+}

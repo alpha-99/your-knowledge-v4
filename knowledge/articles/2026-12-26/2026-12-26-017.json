@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-26-017",
+  "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.41435v1",
+  "collected_at": "2026-12-26T03:35:56.497407+00:00",
+  "summary": "Ramulus是一个多智能体系统，用于持续解决长期开放的研究问题。它通过普通程序维护一个声明树，使研究线能从一次智能体会话延续到下一次，避免单个智能体长会话中的判断退化。该系统成功证明了平面Delaunay三角剖分的最坏拉伸因子精确值为1.5934986...，该问题开放近四十年，且提供了两种不同证明路径。此外，Ramulus还能从一段描述启动新研究线，自动提出问题并评估其影响、新颖性和可行性。",
+  "tags": [
+    "multi-agent",
+    "theorem proving",
+    "research automation"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "通过程序维护声明树，使多智能体系统能跨会话持续研究，从而解决需要长期积累的开放数学问题。"
+}

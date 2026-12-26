@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-26-000",
+  "title": "AstrBotDevs/AstrBot",
+  "source": "github",
+  "url": "https://github.com/AstrBotDevs/AstrBot",
+  "collected_at": "2026-12-26T03:35:50.906784+00:00",
+  "summary": "AstrBot是一个开源的AI Agent助手与开发框架，核心定位是在各类聊天工具（IM平台）中构建自定义AI Agent。该项目整合了多种即时通讯平台（如微信、QQ、Telegram等）、支持接入多种大语言模型（LLM），并提供插件系统和丰富的AI功能扩展能力。开发者可通过该框架快速搭建具备对话、推理、工具调用等能力的AI Agent，并将其部署到日常使用的聊天场景中，降低AI Agent的落地门槛。",
+  "tags": [
+    "AI Agent",
+    "IM集成",
+    "LLM框架",
+    "插件系统",
+    "开源"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "AstrBot通过统一框架桥接多IM平台与多LLM，将AI Agent的开发与部署简化为'即插即用'的聊天机器人构建体验。"
+}

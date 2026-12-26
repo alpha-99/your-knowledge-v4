@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-26-013",
+  "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.41455v1",
+  "collected_at": "2026-12-26T03:35:56.497407+00:00",
+  "summary": "WorldShop是一种无需训练的场景编辑框架，用于交互式自回归世界模型。它将模型的上下文记忆视为编辑接口，通过将重叠的记忆观测投影到统一全景中，应用用户请求的编辑（如对象替换、插入、移除或重样式化），并将更改同步到存储的潜在历史中。更新后的记忆通过现有自回归检索机制引导后续生成，使编辑在相机移动和重访时持续生效。实验表明，该方法在本地和全局编辑成功率上分别达到97.0%和99.0%，远超最强基线（80.0%和38.0%），且无需额外训练或架构修改。",
+  "tags": [
+    "world model",
+    "scene editing",
+    "training-free",
+    "autoregressive",
+    "interactive"
+  ],
+  "relevance_score": 0.8,
+  "category": "framework",
+  "key_insight": "将上下文记忆作为编辑接口，实现无需训练的滚动世界编辑，使编辑在探索过程中持久生效。"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-26-014",
+  "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.41454v1",
+  "collected_at": "2026-12-26T03:35:56.497407+00:00",
+  "summary": "本文在相同机器人数据与训练设置下，用Qwen3-VL-8B构建VLA、Wan2.2-TI2V-5B构建WAM，并配合同一638M流匹配动作专家，控制骨干、动作模块和数据差异。W-WAM在LIBERO、RoboTwin、RoboCasa多数任务及扰动测试中优于Q-VLA，真实任务成功率更高，且随数据增加优势扩大。消融表明视频监督是关键，未来帧仅训练即可提升策略；推理时让动作专家关注未来视频token可再提升。",
+  "tags": [
+    "世界动作模型",
+    "视觉语言动作模型",
+    "机器人策略学习",
+    "视频监督",
+    "受控对比"
+  ],
+  "relevance_score": 0.86,
+  "category": "embodied-ai",
+  "key_insight": "在骨干规模、动作专家和数据一致时，视频预测监督使WAM比VLA更鲁棒且随数据扩展更优。"
+}

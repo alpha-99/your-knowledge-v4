@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-26-007",
+  "title": "run-llama/llama_index",
+  "source": "github",
+  "url": "https://github.com/run-llama/llama_index",
+  "collected_at": "2026-12-26T03:35:50.906784+00:00",
+  "summary": "LlamaIndex 是面向大模型应用的文档处理与检索增强框架，提供数据接入、解析、分块、索引、检索、查询引擎和 Agent 能力。它支持多种数据源与向量数据库，可构建知识库问答、文档分析、RAG 应用及多步推理工作流，适合将非结构化文档转化为可被 LLM 高效利用的结构化上下文。",
+  "tags": [
+    "RAG",
+    "文档处理",
+    "向量检索",
+    "LLM应用框架",
+    "Agent"
+  ],
+  "relevance_score": 0.95,
+  "category": "framework",
+  "key_insight": "LlamaIndex 的核心价值在于把复杂文档处理与检索流程标准化，使 LLM 能基于高质量上下文完成可靠问答与推理。"
+}

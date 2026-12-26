@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-26-003",
+  "title": "rtk-ai/rtk",
+  "source": "github",
+  "url": "https://github.com/rtk-ai/rtk",
+  "collected_at": "2026-12-26T03:35:50.906784+00:00",
+  "summary": "rtk 是一个用 Rust 编写的命令行代理工具，通过拦截常见开发命令（如 git、ls、cat 等）的输出，智能压缩并缓存上下文，从而将 LLM token 消耗降低 60-90%。它作为单一二进制文件运行，零外部依赖，可无缝集成到现有开发工作流中，为开发者节省 API 成本并提升响应速度。",
+  "tags": [
+    "CLI",
+    "LLM",
+    "token优化",
+    "Rust",
+    "开发工具"
+  ],
+  "relevance_score": 0.85,
+  "category": "tool",
+  "key_insight": "通过代理层智能压缩命令输出，rtk 以极低开销显著减少 LLM 上下文 token，是提升开发效率与成本效益的实用工具。"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-26-008",
+  "title": "D4Vinci/Scrapling",
+  "source": "github",
+  "url": "https://github.com/D4Vinci/Scrapling",
+  "collected_at": "2026-12-26T03:35:50.906784+00:00",
+  "summary": "Scrapling是一个功能全面的Web抓取框架，支持从单次请求到大规模爬取。它提供自适应解析、自动重试、代理轮换、并发控制等特性，并集成Playwright、Selenium等浏览器自动化，同时支持静态和动态内容抓取。框架设计简洁，API友好，适合快速构建爬虫和自动化数据采集任务。",
+  "tags": [
+    "web scraping",
+    "crawler",
+    "automation"
+  ],
+  "relevance_score": 0.75,
+  "category": "framework",
+  "key_insight": "一个统一处理静态与动态网页抓取的Python框架，简化了从简单请求到复杂爬取的开发流程。"
+}

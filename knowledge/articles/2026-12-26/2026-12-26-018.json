@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-26-018",
+  "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.41432v1",
+  "collected_at": "2026-12-26T03:35:56.497407+00:00",
+  "summary": "该研究提出一种循环权重空间编程方法：让大语言模型将算法单步写入Transformer块的权重，然后循环重复该块以执行长序列算法推理。在Maze-Hard基准上，仅2万参数的写定Transformer达到100%求解率，而梯度下降训练的同架构甚至16倍宽模型均为0%。由于循环执行确定性步骤，写定权重可泛化至10万×10万迷宫，并在8个基准上以极低token成本（1-37美元）达到100%准确率。作者希望此方法作为已知解用于测试优化与可解释性方法。",
+  "tags": [
+    "LLM",
+    "weight-space programming",
+    "looped transformer",
+    "algorithmic reasoning",
+    "generalization"
+  ],
+  "relevance_score": 0.8,
+  "category": "llm",
+  "key_insight": "将算法步骤写入权重并循环执行，比梯度下降训练更高效且泛化更强，开辟了LLM编程权重的新范式。"
+}

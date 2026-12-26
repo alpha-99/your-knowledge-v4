@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-26-022",
+  "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.41406v1",
+  "collected_at": "2026-12-26T03:35:56.497407+00:00",
+  "summary": "本文提出一种“最后位置记忆规则”与预付损失账户，用于LLM编码代理的记忆管理。代理先无记忆尝试，失败后才在干净上下文中使用一条记录进行最后尝试，并共享预算以限制最坏情况损失。在MBPP+和HumanEvalFix上评估，较大模型在MBPP+上每个失败问题净增0.461个解决函数，且预算5将最大净损失限制在4.0个函数（无预算为30.8）。证明在正确评估和成本有界下，通过测试的解决方案不会被替换，且每次运行净损失在预算内。该方法在不需学习信任记录的情况下，以预设损失上限增加解决方案。",
+  "tags": [
+    "LLM",
+    "coding agent",
+    "memory",
+    "bounded loss",
+    "risk control"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "通过预付损失账户和最后位置规则，编码代理可以在不学习信任记录的情况下，将记忆带来的净损失限制在预算内，同时增加解决方案。"
+}

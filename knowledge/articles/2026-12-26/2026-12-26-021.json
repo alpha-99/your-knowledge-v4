@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-26-021",
+  "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.41408v1",
+  "collected_at": "2026-12-26T03:35:56.497407+00:00",
+  "summary": "该论文证明有限群的自同构塔不可能非平凡周期，即若某次迭代自同构群同构于原群，则首次自同构群已同构。核心是两条关于有限p-群的引理：初等交换秩不下降，以及当自同构群为p-群且秩不变时，某种度量严格递减。证明由AI代理系统发现，并在Lean中完整形式化。",
+  "tags": [
+    "AI代理",
+    "形式化验证",
+    "群论",
+    "Lean",
+    "自同构塔"
+  ],
+  "relevance_score": 0.75,
+  "category": "agent",
+  "key_insight": "AI代理系统不仅能发现数学猜想，还能生成完整的形式化证明，展示了AI在纯数学研究中的潜力。"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-26-002",
+  "title": "zhayujie/CowAgent",
+  "source": "github",
+  "url": "https://github.com/zhayujie/CowAgent",
+  "collected_at": "2026-12-26T03:35:50.906784+00:00",
+  "summary": "CowAgent 是一个开源的轻量级个人 AI 助手与 Agent 编排框架，支持任务规划、工具与技能调用，并具备记忆和知识自我进化能力。它采用多智能体协作、多模型接入和多通道交互设计，提供一键安装和高度可扩展的架构，适合快速构建个性化智能助手应用。",
+  "tags": [
+    "agent",
+    "multi-agent",
+    "memory",
+    "tool-use",
+    "personal-assistant"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "轻量级、可扩展的个人 AI 助手框架，通过多智能体协作与记忆机制实现自我进化。"
+}

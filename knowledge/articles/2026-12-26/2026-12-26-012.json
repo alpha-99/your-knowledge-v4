@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-26-012",
+  "title": "The Grug Brained AI-Developer: An LLM appendix",
+  "source": "Lobsters AI/ML",
+  "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+  "collected_at": "2026-12-26T03:35:56.497407+00:00",
+  "summary": "本文以'Grug Brained'（简单粗暴）的哲学为出发点，探讨AI开发者的实践方法论。文章作为LLM附录，聚焦于使用大语言模型进行软件开发时的务实策略，强调降低认知复杂度、直接利用LLM能力而非过度工程化。结合remote-mcp.com的背景，文章可能涉及通过MCP（Model Context Protocol）等工具协议简化AI开发流程，倡导'够用就好'的开发理念，适合希望快速落地LLM应用的开发者参考。",
+  "tags": [
+    "LLM",
+    "AI开发",
+    "MCP",
+    "实用主义",
+    "开发者工具"
+  ],
+  "relevance_score": 0.75,
+  "category": "llm",
+  "key_insight": "用简单粗暴的务实哲学指导LLM应用开发，避免过度工程化，直接利用大模型能力快速交付价值。"
+}

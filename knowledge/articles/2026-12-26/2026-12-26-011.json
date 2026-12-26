@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-26-011",
+  "title": "nocobase/nocobase",
+  "source": "github",
+  "url": "https://github.com/nocobase/nocobase",
+  "collected_at": "2026-12-26T03:35:50.906784+00:00",
+  "summary": "NocoBase 是一个开源的低代码/无代码平台，旨在作为构建企业级业务软件的 AI 基础。它内置 30 多项企业能力，包括身份认证、权限管理、组织架构和审批流等，使开发人员能够借助 AI 编码代理更快、更可靠地交付应用。该项目将 AI 能力与可视化建模相结合，降低了业务应用开发的门槛，同时保持灵活性和可扩展性。",
+  "tags": [
+    "low-code",
+    "AI",
+    "business-software",
+    "open-source",
+    "enterprise"
+  ],
+  "relevance_score": 0.85,
+  "category": "framework",
+  "key_insight": "NocoBase 将 AI 集成到低代码平台中，通过内置企业级能力加速业务软件构建，是 AI 驱动的应用开发基础设施。"
+}

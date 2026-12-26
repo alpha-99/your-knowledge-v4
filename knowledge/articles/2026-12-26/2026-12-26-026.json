@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-26-026",
+  "title": "Meta is glasslighting me on smart glasses privacy",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+  "collected_at": "2026-12-26T03:35:56.497407+00:00",
+  "summary": "The Verge 报道指出，Meta 就智能眼镜隐私功能存在误导性宣传。Meta 发言人称其智能眼镜多年来具备自动隐藏人脸和旁观者音频的隐私功能，但文章质疑该能力并未真正可用或默认启用，相关说法更像公关包装。争议核心在于智能眼镜持续拍摄/录音场景下的旁观者知情同意、数据留存、自动脱敏可靠性与产品透明度。若功能未实际交付，将削弱用户对可穿戴 AI 设备的信任，并可能引发监管与隐私合规风险。",
+  "tags": [
+    "智能眼镜",
+    "隐私保护",
+    "Meta",
+    "可穿戴设备",
+    "数据合规"
+  ],
+  "relevance_score": 0.72,
+  "category": "privacy",
+  "key_insight": "智能眼镜的隐私承诺若未真正落地，会直接损害旁观者信任并放大可穿戴 AI 的合规风险。"
+}

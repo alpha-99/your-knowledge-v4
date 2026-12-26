@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-26-019",
+  "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.41428v1",
+  "collected_at": "2026-12-26T03:35:56.497407+00:00",
+  "summary": "MO-GEPA是一种多目标反思性提示演化方法，扩展GEPA以同时优化任务准确性和推理成本。它采用Pareto感知的候选选择和多样性感知存档，在三个任务和两个开源模型上，相比MO-CAPO和NSGA-II-PO，在六个模型-数据集设置中的五个上取得更优的噪声R2和超体积指标。多样性存档仅保留36%的提示，却保留了99.2%的训练集超体积，且其选出的提示在测试集上12/18次保持非支配（Pareto变体仅7/18）。选择每个前沿中最高准确率的提示，可在推理成本降低2.3-9.2倍的情况下，达到单目标GEPA的0.03以内准确率。",
+  "tags": [
+    "多目标优化",
+    "提示演化",
+    "大语言模型",
+    "Pareto前沿",
+    "成本感知"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "通过多样性感知存档，MO-GEPA在保持准确性的同时显著降低推理成本，实现紧凑的准确率-成本权衡。"
+}

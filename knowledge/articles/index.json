@@ -9574,5 +9574,194 @@
     "category": "infrastructure",
     "relevance_score": 0.7,
     "path": "knowledge/articles/2026-12-25/2026-12-25-028.json"
+  },
+  {
+    "id": "2026-12-26-000",
+    "title": "AstrBotDevs/AstrBot",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-26/2026-12-26-000.json"
+  },
+  {
+    "id": "2026-12-26-001",
+    "title": "LibreChat-AI/LibreChat",
+    "category": "framework",
+    "relevance_score": 0.92,
+    "path": "knowledge/articles/2026-12-26/2026-12-26-001.json"
+  },
+  {
+    "id": "2026-12-26-002",
+    "title": "zhayujie/CowAgent",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-26/2026-12-26-002.json"
+  },
+  {
+    "id": "2026-12-26-003",
+    "title": "rtk-ai/rtk",
+    "category": "tool",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-26/2026-12-26-003.json"
+  },
+  {
+    "id": "2026-12-26-004",
+    "title": "obsidianmd/obsidian-skills",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-26/2026-12-26-004.json"
+  },
+  {
+    "id": "2026-12-26-005",
+    "title": "FlowiseAI/Flowise",
+    "category": "framework",
+    "relevance_score": 0.95,
+    "path": "knowledge/articles/2026-12-26/2026-12-26-005.json"
+  },
+  {
+    "id": "2026-12-26-006",
+    "title": "pathwaycom/serviette",
+    "category": "rag",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-26/2026-12-26-006.json"
+  },
+  {
+    "id": "2026-12-26-007",
+    "title": "run-llama/llama_index",
+    "category": "framework",
+    "relevance_score": 0.95,
+    "path": "knowledge/articles/2026-12-26/2026-12-26-007.json"
+  },
+  {
+    "id": "2026-12-26-008",
+    "title": "D4Vinci/Scrapling",
+    "category": "framework",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-26/2026-12-26-008.json"
+  },
+  {
+    "id": "2026-12-26-009",
+    "title": "ruvnet/RuView",
+    "category": "tool",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-26/2026-12-26-009.json"
+  },
+  {
+    "id": "2026-12-26-010",
+    "title": "4ian/GDevelop",
+    "category": "framework",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-26/2026-12-26-010.json"
+  },
+  {
+    "id": "2026-12-26-011",
+    "title": "nocobase/nocobase",
+    "category": "framework",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-26/2026-12-26-011.json"
+  },
+  {
+    "id": "2026-12-26-012",
+    "title": "The Grug Brained AI-Developer: An LLM appendix",
+    "category": "llm",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-26/2026-12-26-012.json"
+  },
+  {
+    "id": "2026-12-26-013",
+    "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+    "category": "framework",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-26/2026-12-26-013.json"
+  },
+  {
+    "id": "2026-12-26-014",
+    "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+    "category": "embodied-ai",
+    "relevance_score": 0.86,
+    "path": "knowledge/articles/2026-12-26/2026-12-26-014.json"
+  },
+  {
+    "id": "2026-12-26-015",
+    "title": "Strongly Language-Centric Causal World Models",
+    "category": "world_model",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-26/2026-12-26-015.json"
+  },
+  {
+    "id": "2026-12-26-016",
+    "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+    "category": "agent",
+    "relevance_score": 0.95,
+    "path": "knowledge/articles/2026-12-26/2026-12-26-016.json"
+  },
+  {
+    "id": "2026-12-26-017",
+    "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-26/2026-12-26-017.json"
+  },
+  {
+    "id": "2026-12-26-018",
+    "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-26/2026-12-26-018.json"
+  },
+  {
+    "id": "2026-12-26-019",
+    "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-26/2026-12-26-019.json"
+  },
+  {
+    "id": "2026-12-26-020",
+    "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-26/2026-12-26-020.json"
+  },
+  {
+    "id": "2026-12-26-021",
+    "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
+    "category": "agent",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-26/2026-12-26-021.json"
+  },
+  {
+    "id": "2026-12-26-022",
+    "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-26/2026-12-26-022.json"
+  },
+  {
+    "id": "2026-12-26-023",
+    "title": "Opening an OpenAI Office in Canada",
+    "category": "llm",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-26/2026-12-26-023.json"
+  },
+  {
+    "id": "2026-12-26-024",
+    "title": "Jensen Huang and the dark side of the founder myth",
+    "category": "industry",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-26/2026-12-26-024.json"
+  },
+  {
+    "id": "2026-12-26-025",
+    "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-26/2026-12-26-025.json"
+  },
+  {
+    "id": "2026-12-26-026",
+    "title": "Meta is glasslighting me on smart glasses privacy",
+    "category": "privacy",
+    "relevance_score": 0.72,
+    "path": "knowledge/articles/2026-12-26/2026-12-26-026.json"
   }
 ]

@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-26-006",
+  "title": "pathwaycom/serviette",
+  "source": "github",
+  "url": "https://github.com/pathwaycom/serviette",
+  "collected_at": "2026-12-26T03:35:50.906784+00:00",
+  "summary": "Serviette 是一个基于 Pathway 的无代码 RAG 服务器，能够自动保持答案与文档的实时同步。它支持 8 种向量数据库（如 Pinecone、Weaviate、Qdrant 等），用户只需通过配置文件即可快速搭建检索增强生成服务，无需编写代码。其核心优势在于利用 Pathway 的流式处理能力，在文档更新时自动触发索引和检索流程，确保生成的回答始终反映最新文档内容，适用于需要实时知识库同步的场景。",
+  "tags": [
+    "RAG",
+    "no-code",
+    "vector database",
+    "Pathway",
+    "real-time sync"
+  ],
+  "relevance_score": 0.85,
+  "category": "rag",
+  "key_insight": "利用 Pathway 流式处理实现文档变更到 RAG 答案的自动同步，无需代码即可部署多数据库支持的实时问答服务。"
+}
