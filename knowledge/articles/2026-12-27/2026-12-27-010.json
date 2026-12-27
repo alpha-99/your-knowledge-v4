@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-27-010",
+  "title": "liyupi/ai-guide",
+  "source": "github",
+  "url": "https://github.com/liyupi/ai-guide",
+  "collected_at": "2026-12-27T03:03:46.291879+00:00",
+  "summary": "鱼皮AI导航是一个开源的一站式AI学习资源库，涵盖AI资讯、大模型玩法（DeepSeek/GPT/Gemini/Claude/GLM）、Prompt提示词大全、AI知识百科（Agent Skills/RAG/MCP/A2A）、AI编程教程（Harness Engineering）、AI工具用法（Cursor/Claude Code/TRAE/Codex/Copilot）、AI开发框架教程（Spring AI/LangChain）以及AI产品变现指南。项目以文档形式提供Vibe Coding零基础教程和OpenClaw保姆级教程，帮助开发者快速掌握AI技术，并已升级为导航网站，适合从入门到进阶的AI学习者。",
+  "tags": [
+    "AI资源",
+    "教程",
+    "提示词",
+    "编程",
+    "导航"
+  ],
+  "relevance_score": 0.8,
+  "category": "tool",
+  "key_insight": "一个覆盖AI全领域的学习导航，从工具使用到变现，帮助开发者系统化掌握AI技术。"
+}

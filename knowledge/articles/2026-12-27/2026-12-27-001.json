@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-27-001",
+  "title": "virgiliojr94/book-to-skill",
+  "source": "github",
+  "url": "https://github.com/virgiliojr94/book-to-skill",
+  "collected_at": "2026-12-27T03:03:46.291879+00:00",
+  "summary": "该项目将书籍和文档转化为结构化的、按需调用的Agent技能，使AI代理能够学习、参考和应用其中的知识。通过解析文本内容，提取关键概念、步骤和模式，生成可复用的技能模块，供代理在特定任务中动态调用。这解决了传统知识库静态存储、难以直接执行的问题，提升了知识在智能体工作流中的实用性和可访问性。",
+  "tags": [
+    "agent",
+    "knowledge",
+    "skill",
+    "document",
+    "conversion"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "将静态书籍知识转化为可动态调用的Agent技能，实现知识从‘存储’到‘执行’的跃迁。"
+}

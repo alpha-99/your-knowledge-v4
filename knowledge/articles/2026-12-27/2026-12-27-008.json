@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-27-008",
+  "title": "Taocrypt/MicMask",
+  "source": "github",
+  "url": "https://github.com/Taocrypt/MicMask",
+  "collected_at": "2026-12-27T03:03:46.291879+00:00",
+  "summary": "MicMask 是一款安卓端原生实时 AI 变声应用，基于本地 RVC 推理技术。其核心优势在于无需 Root 权限或虚拟机环境，直接实现端侧低延迟（约 300ms）语音转换。项目开源免费，解决了移动端实时变声对系统权限要求高、延迟大及依赖复杂的问题，为移动端语音交互提供了轻量化、高效率的解决方案。",
+  "tags": [
+    "AI 变声",
+    "Android",
+    "RVC",
+    "实时推理",
+    "端侧部署"
+  ],
+  "relevance_score": 0.8,
+  "category": "tool",
+  "key_insight": "利用端侧 RVC 推理优化，在无需 Root 的安卓环境下实现了约 300ms 低延迟的实时 AI 变声。"
+}

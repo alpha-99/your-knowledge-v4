@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-27-007",
+  "title": "cheaper-inference/OmniRoute",
+  "source": "github",
+  "url": "https://github.com/cheaper-inference/OmniRoute",
+  "collected_at": "2026-12-27T03:03:46.291879+00:00",
+  "summary": "OmniRoute 是一个开源的路由代理，聚合了 541 个 AI 提供商，其中 78 个提供免费访问，覆盖 311 个免费模型。它提供一个 OpenAI 兼容的端点，实现智能路由、配额感知回退、缓存、令牌压缩和加密密钥管理。支持 Claude Code、Codex、Cursor、Cline 和 Copilot 等主流开发工具，通过 MIT 许可免费开源。该项目旨在通过智能调度和免费模型池，显著降低 LLM 推理成本，同时保持 API 兼容性。",
+  "tags": [
+    "路由代理",
+    "免费模型",
+    "成本优化",
+    "OpenAI兼容",
+    "开源工具"
+  ],
+  "relevance_score": 0.85,
+  "category": "tool",
+  "key_insight": "通过聚合免费模型并实现智能路由与配额感知回退，OmniRoute 大幅降低推理成本，同时保持与主流开发工具的兼容性。"
+}

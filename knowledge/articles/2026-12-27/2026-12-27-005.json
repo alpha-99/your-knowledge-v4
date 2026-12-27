@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-27-005",
+  "title": "milvus-io/milvus",
+  "source": "github",
+  "url": "https://github.com/milvus-io/milvus",
+  "collected_at": "2026-12-27T03:03:46.291879+00:00",
+  "summary": "Milvus 是一款高性能、云原生的开源向量数据库，专为可扩展的向量近似最近邻（ANN）搜索而设计。它支持多种索引类型（如 HNSW、IVF、DiskANN），提供毫秒级延迟和百万级 QPS 的检索能力，适用于大规模向量相似性搜索场景。Milvus 采用分布式架构，支持水平扩展和持久化存储，并提供了丰富的 SDK 与 RESTful API，便于集成。在 AI 领域，Milvus 常作为检索增强生成（RAG）系统的核心组件，用于存储和检索文本、图像等非结构化数据的向量表示，助力大模型应用实现高效知识检索。",
+  "tags": [
+    "vector-database",
+    "ANN",
+    "cloud-native",
+    "RAG",
+    "similarity-search"
+  ],
+  "relevance_score": 0.9,
+  "category": "tool",
+  "key_insight": "Milvus 作为高性能向量数据库，是构建 RAG 系统的关键基础设施，支撑大规模向量检索，显著提升大模型应用的知识召回效率。"
+}

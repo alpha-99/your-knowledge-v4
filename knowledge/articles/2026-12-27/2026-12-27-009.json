@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-27-009",
+  "title": "KKKKhazix/khazix-skills",
+  "source": "github",
+  "url": "https://github.com/KKKKhazix/khazix-skills",
+  "collected_at": "2026-12-27T03:03:46.291879+00:00",
+  "summary": "该项目是一个开源AI技能合集，包含agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer等多个技能，旨在为Claude Code、Codex等40多种agent提供可复用的能力。技能覆盖多模型协作、存储分析、写作辅助等场景，帮助开发者快速构建智能代理应用。",
+  "tags": [
+    "AI Skills",
+    "multi-agent",
+    "automation"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "提供可复用的AI技能集合，支持多模型协作和多种agent框架，提升开发效率。"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-27-000",
+  "title": "langchain-ai/langgraph",
+  "source": "github",
+  "url": "https://github.com/langchain-ai/langgraph",
+  "collected_at": "2026-12-27T03:03:46.291879+00:00",
+  "summary": "LangGraph是LangChain团队推出的开源框架，用于构建有状态、可恢复的多代理应用。它通过图结构定义工作流，支持循环、条件分支、持久化检查点、流式输出和人机交互，使代理具备弹性和可控性。适用于复杂任务编排和长期运行的应用。",
+  "tags": [
+    "agent",
+    "graph",
+    "workflow"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "LangGraph通过图结构和检查点机制，使LLM代理具备状态持久化和恢复能力，从而提升复杂任务执行的可靠性。"
+}

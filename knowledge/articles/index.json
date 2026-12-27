@@ -9763,5 +9763,89 @@
     "category": "privacy",
     "relevance_score": 0.72,
     "path": "knowledge/articles/2026-12-26/2026-12-26-026.json"
+  },
+  {
+    "id": "2026-12-27-000",
+    "title": "langchain-ai/langgraph",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-27/2026-12-27-000.json"
+  },
+  {
+    "id": "2026-12-27-001",
+    "title": "virgiliojr94/book-to-skill",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-27/2026-12-27-001.json"
+  },
+  {
+    "id": "2026-12-27-002",
+    "title": "elder-plinius/CL4R1T4S",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-27/2026-12-27-002.json"
+  },
+  {
+    "id": "2026-12-27-003",
+    "title": "mudler/LocalAI",
+    "category": "framework",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-27/2026-12-27-003.json"
+  },
+  {
+    "id": "2026-12-27-004",
+    "title": "jeecgboot/JeecgBoot",
+    "category": "framework",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-27/2026-12-27-004.json"
+  },
+  {
+    "id": "2026-12-27-005",
+    "title": "milvus-io/milvus",
+    "category": "tool",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-27/2026-12-27-005.json"
+  },
+  {
+    "id": "2026-12-27-006",
+    "title": "punkpeye/awesome-mcp-servers",
+    "category": "tool",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-27/2026-12-27-006.json"
+  },
+  {
+    "id": "2026-12-27-007",
+    "title": "cheaper-inference/OmniRoute",
+    "category": "tool",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-27/2026-12-27-007.json"
+  },
+  {
+    "id": "2026-12-27-008",
+    "title": "Taocrypt/MicMask",
+    "category": "tool",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-27/2026-12-27-008.json"
+  },
+  {
+    "id": "2026-12-27-009",
+    "title": "KKKKhazix/khazix-skills",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-27/2026-12-27-009.json"
+  },
+  {
+    "id": "2026-12-27-010",
+    "title": "liyupi/ai-guide",
+    "category": "tool",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-27/2026-12-27-010.json"
+  },
+  {
+    "id": "2026-12-27-011",
+    "title": "The Grug Brained AI-Developer: An LLM appendix (2025)",
+    "category": "llm",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-27/2026-12-27-011.json"
   }
 ]

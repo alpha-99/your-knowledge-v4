@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-27-002",
+  "title": "elder-plinius/CL4R1T4S",
+  "source": "github",
+  "url": "https://github.com/elder-plinius/CL4R1T4S",
+  "collected_at": "2026-12-27T03:03:46.291879+00:00",
+  "summary": "该项目收集并公开了多个主流AI系统（如ChatGPT、Claude、Gemini、Grok等）的泄露系统提示词，旨在推动AI透明度。系统提示词是模型行为的关键控制机制，泄露后可能暴露内部设计意图、安全限制及潜在漏洞。项目为研究者、开发者及安全分析师提供了宝贵的逆向工程素材，有助于理解模型对齐策略、审查机制和边界行为，但也引发对提示词保密性和安全性的讨论。",
+  "tags": [
+    "system prompts",
+    "transparency",
+    "security",
+    "LLM",
+    "reverse engineering"
+  ],
+  "relevance_score": 0.8,
+  "category": "llm",
+  "key_insight": "公开系统提示词是理解AI行为边界和潜在安全风险的重要窗口，但也凸显了提示词保密与透明之间的张力。"
+}

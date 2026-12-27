@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-27-011",
+  "title": "The Grug Brained AI-Developer: An LLM appendix (2025)",
+  "source": "Lobsters AI/ML",
+  "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+  "collected_at": "2026-12-27T03:03:53.027227+00:00",
+  "summary": "本文是《The Grug Brained AI-Developer》的LLM附录，探讨了在AI辅助开发中，如何以“grug brain”（简单、务实）的方式使用LLM。作者强调避免过度工程化，保持代码简洁，并利用LLM生成代码时遵循最小惊讶原则。文章提供了实用建议，如将LLM作为配对程序员，但需人工审查，以及如何设计提示词以降低复杂度。核心是：AI开发工具应服务于人类认知，而非增加负担。",
+  "tags": [
+    "LLM",
+    "AI辅助开发",
+    "软件工程",
+    "提示工程",
+    "最佳实践"
+  ],
+  "relevance_score": 0.75,
+  "category": "llm",
+  "key_insight": "AI开发工具应保持简单务实，避免过度工程化，LLM作为辅助而非替代人类判断。"
+}

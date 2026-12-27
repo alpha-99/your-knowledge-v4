@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-27-004",
+  "title": "jeecgboot/JeecgBoot",
+  "source": "github",
+  "url": "https://github.com/jeecgboot/JeecgBoot",
+  "collected_at": "2026-12-27T03:03:46.291879+00:00",
+  "summary": "JeecgBoot是一款免费开源的AI低代码平台，提供权限、多租户、工作流、报表、大屏、AI知识库等通用能力。其核心亮点是AI Skills，可通过一句话自动生成完整业务系统，包括建表、前后端代码、菜单权限、BPM流程、表单、报表和大屏。平台内置AI应用平台，支持聊天、知识库、流程编排和MCP协议，兼容主流大模型，旨在让AI只生成业务差异部分，大幅降低复杂系统开发门槛。",
+  "tags": [
+    "低代码",
+    "AI",
+    "MCP"
+  ],
+  "relevance_score": 0.85,
+  "category": "framework",
+  "key_insight": "AI驱动的低代码平台，通过AI Skills实现从需求到系统的全自动生成。"
+}

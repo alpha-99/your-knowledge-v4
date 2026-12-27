@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-27-006",
+  "title": "punkpeye/awesome-mcp-servers",
+  "source": "github",
+  "url": "https://github.com/punkpeye/awesome-mcp-servers",
+  "collected_at": "2026-12-27T03:03:46.291879+00:00",
+  "summary": "这是一个精选的MCP（Model Context Protocol）服务器资源列表，汇总了社区开发的多种MCP服务器实现，涵盖文件系统、数据库、API、浏览器等场景。该列表为开发者提供了快速发现和集成外部工具与数据源到LLM应用中的入口，是MCP生态的重要参考资源。",
+  "tags": [
+    "MCP",
+    "工具集成",
+    "资源列表"
+  ],
+  "relevance_score": 0.9,
+  "category": "tool",
+  "key_insight": "MCP生态正在快速扩展，此列表是发现可用MCP服务器的权威入口。"
+}
