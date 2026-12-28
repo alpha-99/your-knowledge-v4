@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-28-008",
+  "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+  "source": "Hacker News Best",
+  "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+  "collected_at": "2026-12-28T03:38:43.727006+00:00",
+  "summary": "Nvidia的AI芯片（如H100、B200）对先进制程的需求激增，导致其消耗全球EUV光刻产能的比例从2023年的1%飙升至当前的6-9%。这一变化反映了AI算力需求对半导体制造链的深刻影响，EUV产能成为制约AI芯片供应的关键瓶颈。随着AI模型规模扩大，Nvidia等厂商对先进制程的依赖加剧，可能引发全球EUV设备分配格局的重新洗牌，并推动晶圆厂扩产或技术升级。",
+  "tags": [
+    "EUV光刻",
+    "Nvidia",
+    "AI芯片",
+    "半导体制造",
+    "产能瓶颈"
+  ],
+  "relevance_score": 0.8,
+  "category": "hardware",
+  "key_insight": "AI算力需求激增使Nvidia消耗全球EUV产能比例从1%升至6-9%，凸显先进制程成为AI芯片供应的核心瓶颈。"
+}

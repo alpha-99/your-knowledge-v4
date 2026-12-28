@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-28-000",
+  "title": "streamlit/streamlit",
+  "source": "github",
+  "url": "https://github.com/streamlit/streamlit",
+  "collected_at": "2026-12-28T03:38:36.587060+00:00",
+  "summary": "Streamlit是一个开源的Python框架，用于快速构建数据科学和机器学习应用。它允许开发者用纯Python编写交互式Web应用，无需前端经验。最新版本强调'agent-native'特性，支持集成AI代理，使数据应用能够与LLM和代理交互。它简化了从数据到仪表板的开发流程，适合快速原型和内部工具。",
+  "tags": [
+    "python",
+    "data-app",
+    "agent"
+  ],
+  "relevance_score": 0.8,
+  "category": "framework",
+  "key_insight": "Streamlit通过agent-native特性，将AI代理集成到数据应用中，降低了构建交互式AI应用的门槛。"
+}

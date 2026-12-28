@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-28-012",
+  "title": "Evidence from scaling agents at Anthropic - Anthropic",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IdzhJazZSRGJlSjZpa0IwRFdDRi1RWWJZUUdoM3lKT0dCdGs0ZTlsV1dvbkM5SFZ4R2VuYjl5OGJIU1lYTUtUZHZ5Njk3SjFOMEJEVXRQMm1XaGQ0OW00?oc=5",
+  "collected_at": "2026-12-28T03:38:43.727006+00:00",
+  "summary": "Anthropic发布关于扩展代理（scaling agents）的实证研究，探讨如何通过增加模型规模、上下文长度、工具使用及推理策略来提升AI代理的性能。文章基于实际部署经验，提供了扩展代理的量化证据和最佳实践，为构建更强大的代理系统提供指导。",
+  "tags": [
+    "agent",
+    "scaling",
+    "Anthropic",
+    "性能提升",
+    "实证研究"
+  ],
+  "relevance_score": 0.9,
+  "category": "agent",
+  "key_insight": "扩展代理不仅依赖模型规模，还需结合上下文、工具和推理策略的综合优化。"
+}

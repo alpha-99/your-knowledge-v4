@@ -9847,5 +9847,96 @@
     "category": "llm",
     "relevance_score": 0.75,
     "path": "knowledge/articles/2026-12-27/2026-12-27-011.json"
+  },
+  {
+    "id": "2026-12-28-000",
+    "title": "streamlit/streamlit",
+    "category": "framework",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-28/2026-12-28-000.json"
+  },
+  {
+    "id": "2026-12-28-001",
+    "title": "gitroomhq/postiz-app",
+    "category": "tool",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-28/2026-12-28-001.json"
+  },
+  {
+    "id": "2026-12-28-002",
+    "title": "koala73/worldmonitor",
+    "category": "tool",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-28/2026-12-28-002.json"
+  },
+  {
+    "id": "2026-12-28-003",
+    "title": "career-ops-hq/career-ops",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-28/2026-12-28-003.json"
+  },
+  {
+    "id": "2026-12-28-004",
+    "title": "PycKamil/skyfall",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-28/2026-12-28-004.json"
+  },
+  {
+    "id": "2026-12-28-005",
+    "title": "datawhalechina/easy-vibe",
+    "category": "tool",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-28/2026-12-28-005.json"
+  },
+  {
+    "id": "2026-12-28-006",
+    "title": "windmill-labs/windmill",
+    "category": "framework",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-28/2026-12-28-006.json"
+  },
+  {
+    "id": "2026-12-28-007",
+    "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+    "category": "ai-safety",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-28/2026-12-28-007.json"
+  },
+  {
+    "id": "2026-12-28-008",
+    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "category": "hardware",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-28/2026-12-28-008.json"
+  },
+  {
+    "id": "2026-12-28-009",
+    "title": "ShardStow: offline neural ebook vault in Rust (integer-only, no mmap)",
+    "category": "tool",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-28/2026-12-28-009.json"
+  },
+  {
+    "id": "2026-12-28-010",
+    "title": "Handwritten Digit Recognition",
+    "category": "framework",
+    "relevance_score": 0.72,
+    "path": "knowledge/articles/2026-12-28/2026-12-28-010.json"
+  },
+  {
+    "id": "2026-12-28-011",
+    "title": "If You Give a Module a Subtype",
+    "category": "tool",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-28/2026-12-28-011.json"
+  },
+  {
+    "id": "2026-12-28-012",
+    "title": "Evidence from scaling agents at Anthropic - Anthropic",
+    "category": "agent",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-28/2026-12-28-012.json"
   }
 ]

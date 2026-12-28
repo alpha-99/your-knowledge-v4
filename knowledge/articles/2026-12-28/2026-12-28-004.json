@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-28-004",
+  "title": "PycKamil/skyfall",
+  "source": "github",
+  "url": "https://github.com/PycKamil/skyfall",
+  "collected_at": "2026-12-28T03:38:36.587060+00:00",
+  "summary": "这是一个本地优先的 macOS 计算机使用代理，基于 Gemma 和 Apple Core AI 构建。它能够理解用户屏幕内容，并在本地生成操作建议，无需将数据发送到云端，保护隐私。该代理利用 Apple 的 Core AI 框架和 Gemma 模型，实现屏幕感知和智能交互，为 macOS 用户提供自动化辅助。",
+  "tags": [
+    "local-first",
+    "macOS",
+    "computer-use agent",
+    "Gemma",
+    "Apple Core AI",
+    "privacy",
+    "screen understanding"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "利用本地模型和系统框架实现隐私保护的屏幕理解代理，是计算机使用代理的重要发展方向。"
+}

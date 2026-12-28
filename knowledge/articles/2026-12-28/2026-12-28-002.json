@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-28-002",
+  "title": "koala73/worldmonitor",
+  "source": "github",
+  "url": "https://github.com/koala73/worldmonitor",
+  "collected_at": "2026-12-28T03:38:36.587060+00:00",
+  "summary": "该项目是一个开源实时全球情报仪表盘，提供REST API和MCP服务器，整合地缘政治、冲突、航运咽喉点、市场动态和国别风险等数据。通过MCP协议，AI代理可直接访问这些实时情报，支持决策分析和监控。技术栈可能包括数据抓取、实时处理、API服务等。",
+  "tags": [
+    "实时情报",
+    "MCP",
+    "REST API",
+    "地缘政治",
+    "开源"
+  ],
+  "relevance_score": 0.8,
+  "category": "tool",
+  "key_insight": "通过MCP协议将实时全球情报数据无缝接入AI代理，提升决策支持能力。"
+}

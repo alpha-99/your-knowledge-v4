@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-28-003",
+  "title": "career-ops-hq/career-ops",
+  "source": "github",
+  "url": "https://github.com/career-ops-hq/career-ops",
+  "collected_at": "2026-12-28T03:38:36.587060+00:00",
+  "summary": "开源AI求职代理，整合来自数万家公司的数百万职位信息，根据用户简历对每个职位进行1-5分评分，自动生成ATS友好的定制简历和求职信，并提供面试准备和申请跟踪功能。支持在Claude Code、Codex等AI CLI环境中本地运行，实现求职全流程自动化。",
+  "tags": [
+    "AI Agent",
+    "Job Search",
+    "Resume Tailoring"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "将求职全流程自动化，通过本地AI CLI实现个性化职位匹配与文档定制，显著提升求职效率。"
+}

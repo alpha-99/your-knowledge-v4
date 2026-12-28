@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-28-006",
+  "title": "windmill-labs/windmill",
+  "source": "github",
+  "url": "https://github.com/windmill-labs/windmill",
+  "collected_at": "2026-12-28T03:38:36.587060+00:00",
+  "summary": "Windmill 是一个代码优先的开源平台，用于构建工作流、应用和AI代理。它基于自托管的高性能编排器，在基准测试中优于 Airflow、Prefect 和 Temporal。业务团队可以通过AI快速构建，工程师则掌控代码发布。作为 Lovable、Retool 和 n8n 的开源替代品，Windmill 提供了灵活、可扩展的解决方案，支持从简单自动化到复杂业务流程的编排。",
+  "tags": [
+    "workflow",
+    "AI agents",
+    "orchestration"
+  ],
+  "relevance_score": 0.85,
+  "category": "framework",
+  "key_insight": "Windmill 将工作流编排、应用开发和AI代理整合到一个自托管平台，为业务团队和工程师提供协作的代码优先解决方案。"
+}

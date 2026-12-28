@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-28-005",
+  "title": "datawhalechina/easy-vibe",
+  "source": "github",
+  "url": "https://github.com/datawhalechina/easy-vibe",
+  "collected_at": "2026-12-28T03:38:36.587060+00:00",
+  "summary": "easy-vibe 是 Datawhale 推出的 Vibe Coding 101 课程，面向 AI 产品构建者，旨在通过实战教学帮助学习者掌握 AI 辅助编程（Vibe Coding）的核心方法。课程内容涵盖从环境搭建、提示词工程到产品原型开发的全流程，强调以自然语言驱动代码生成，并配套丰富的案例与练习，适合希望快速上手 AI 应用开发的初学者和转型者。",
+  "tags": [
+    "vibe-coding",
+    "AI编程",
+    "课程",
+    "产品开发"
+  ],
+  "relevance_score": 0.9,
+  "category": "tool",
+  "key_insight": "通过系统化的 Vibe Coding 实战课程，让非专业开发者也能利用 AI 快速构建可用的 AI 产品。"
+}

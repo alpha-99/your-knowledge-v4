@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-28-001",
+  "title": "gitroomhq/postiz-app",
+  "source": "github",
+  "url": "https://github.com/gitroomhq/postiz-app",
+  "collected_at": "2026-12-28T03:38:36.587060+00:00",
+  "summary": "Postiz 是一款开源的智能体化社交媒体调度工具，支持多平台内容发布与自动化管理。它利用 AI 代理（agent）能力，帮助用户规划、生成和定时发布帖子，覆盖主流社交平台。项目提供统一 API 和界面，简化跨平台内容运营流程，适合个人创作者和团队使用。",
+  "tags": [
+    "social-media",
+    "scheduling",
+    "agent",
+    "automation",
+    "open-source"
+  ],
+  "relevance_score": 0.75,
+  "category": "tool",
+  "key_insight": "将智能体能力融入社交媒体调度，实现内容生成与发布的全流程自动化。"
+}

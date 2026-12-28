@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-28-007",
+  "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+  "source": "Hacker News Best",
+  "url": "https://news.ycombinator.com/item?id=51080871",
+  "collected_at": "2026-12-28T03:38:43.727006+00:00",
+  "summary": "Hacker News社区指控Anthropic试图隐藏关于Claude模型“kill authority”（终止权限）的讨论帖。多个相关提交被标记（flagged），其中一个曾短暂登上首页15分钟。该事件引发对AI公司干预公开讨论、透明度及社区治理的担忧，涉及AI安全与公司责任。",
+  "tags": [
+    "Anthropic",
+    "Hacker News",
+    "AI安全",
+    "透明度",
+    "社区治理"
+  ],
+  "relevance_score": 0.75,
+  "category": "ai-safety",
+  "key_insight": "AI公司试图压制关于其模型安全机制的公开讨论，可能损害AI治理的透明度与信任。"
+}
