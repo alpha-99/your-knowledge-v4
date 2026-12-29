@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-29-018",
+  "title": "PCBA-Bench: Can Language-Model Agents Design Circuit Boards That Work?",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.43456v1",
+  "collected_at": "2026-12-29T05:05:21.352292+00:00",
+  "summary": "PCBA-Bench评估语言模型代理能否设计出可工作的电路板。测试四个代理在100个挑战性设计上，通过率分别为74、70、56和25。错误分析显示，在46个涉及电路原理的错误决策中，同一运行中其他地方也陈述或应用了该原理；在118个失败检查中，自测通过但原因标签显示测试共享了设计的错误假设。这表明代理在电路设计上具有潜力，但存在系统性错误模式。",
+  "tags": [
+    "LLM agent",
+    "circuit design",
+    "benchmark",
+    "evaluation"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "代理能完成多数电路设计，但错误常源于局部正确而整体错误，且自测可能共享设计假设。"
+}

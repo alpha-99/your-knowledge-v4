@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-29-002",
+  "title": "lobehub/lobehub",
+  "source": "github",
+  "url": "https://github.com/lobehub/lobehub",
+  "collected_at": "2026-12-29T05:05:12.935410+00:00",
+  "summary": "LobeHub 是一个开源的多模态 AI 代理平台，旨在将超级代理（Super-Agents）无缝集成到团队现有的聊天工具中。这些代理能够自主执行任务，并通过持续学习每周提升能力。项目提供灵活的代理编排、插件生态和跨平台支持，帮助团队在熟悉的聊天界面中高效协作，降低 AI 使用门槛。",
+  "tags": [
+    "AI Agent",
+    "多模态",
+    "团队协作",
+    "开源",
+    "自主代理"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "将自主 AI 代理嵌入团队现有聊天流程，实现低摩擦的智能协作与持续进化。"
+}

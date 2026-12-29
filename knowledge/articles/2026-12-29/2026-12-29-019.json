@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-29-019",
+  "title": "Anthropic’s alignment training interventions - Anthropic Alignment Blog",
+  "source": "Anthropic News (Google News RSS)",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlQk9zaWJpd2lTa0NOWlJYMkd6UTgtSXBORjY0ZkZvOUxYd0dKR0l6NG9DZ2JCMjdIVUU2ZEFPMnMxcHRzczlWNGx6bEY4VVRqRjBPNGR0QUpDQ2hycjYwNUQ5bWN5QQ?oc=5",
+  "collected_at": "2026-12-29T05:05:21.352292+00:00",
+  "summary": "Anthropic 对齐博客介绍了其对齐训练干预措施，旨在提升大模型的安全性和可控性。文章可能涵盖基于人类反馈的强化学习（RLHF）、宪法AI等方法，通过训练时注入干预来引导模型行为符合人类价值观，减少有害输出。这些干预措施是Anthropic在AI安全领域的关键实践，强调在模型训练阶段主动塑造对齐行为。",
+  "tags": [
+    "AI对齐",
+    "训练干预",
+    "Anthropic",
+    "RLHF",
+    "安全"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "在训练阶段引入对齐干预是确保大模型行为安全可控的核心手段。"
+}

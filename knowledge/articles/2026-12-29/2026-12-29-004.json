@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-29-004",
+  "title": "CodebuffAI/freebuff",
+  "source": "github",
+  "url": "https://github.com/CodebuffAI/freebuff",
+  "collected_at": "2026-12-29T05:05:12.935410+00:00",
+  "summary": "这是一个免费且无限制的AI编码代理项目，支持桌面、终端（CLI）、浏览器和全栈应用部署，并内置个人AI助手Buffy。项目已吸引超过100万开发者使用，旨在通过AI辅助编程提升开发效率，覆盖多种开发环境，并提供从代码编写到部署的全流程支持。其核心优势在于免费、跨平台和集成化，适合个人开发者及团队快速采用。",
+  "tags": [
+    "AI编码代理",
+    "免费工具",
+    "跨平台"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "免费无限制的AI编码代理，覆盖多平台并集成个人助手，大幅降低AI辅助编程门槛。"
+}

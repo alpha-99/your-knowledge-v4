@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-29-015",
+  "title": "Coalitional strategic abilities and coordination in concurrent multi-player games",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.43472v1",
+  "collected_at": "2026-12-29T05:05:21.352292+00:00",
+  "summary": "本文研究多智能体并发博弈中联盟实现共同目标时的协调问题。当存在多个获胜联合策略时，联盟成员能否无通信地协调选择同一策略至关重要。作者以运行示例说明该问题，并考虑不完美信息与记忆策略等变体，提出基于纯赢输协调博弈（WLC-games）理论的解决方案。进一步扩展交替时序逻辑ATL为ATL_c，引入更强的“协调”战略算子，要求不仅存在保证目标的联合策略，且联盟能无通信协调。作者给出ATL_c的形式语义，并证明即使在完美信息、仅位置策略的最简情形下，ATL公理系统的大多数公理模式不再有效。",
+  "tags": [
+    "multi-agent systems",
+    "game theory",
+    "temporal logic"
+  ],
+  "relevance_score": 0.75,
+  "category": "agent",
+  "key_insight": "联盟在并发博弈中的协调能力不能仅由存在性保证，需显式建模无通信协调，ATL_c扩展了ATL以捕捉这一关键能力。"
+}

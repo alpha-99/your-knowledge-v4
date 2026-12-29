@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-29-024",
+  "title": "The year AI broke our faith in the written world",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+  "collected_at": "2026-12-29T05:05:21.352292+00:00",
+  "summary": "文章探讨了AI写作对书面世界信任的冲击。当前，AI生成内容已遍布同人小说、主流报纸评论、文学期刊等。出版商因作者被指控使用AI而撤书，文学奖项也授予疑似由大语言模型生成或辅助的故事。这反映了AI写作的泛滥正在瓦解读者对文本真实性和作者身份的信任，引发出版业和文学界的深刻危机。",
+  "tags": [
+    "AI写作",
+    "出版业",
+    "信任危机"
+  ],
+  "relevance_score": 0.75,
+  "category": "llm",
+  "key_insight": "AI写作的泛滥正在侵蚀书面世界的信任基础，迫使出版业重新审视作者身份与创作真实性。"
+}

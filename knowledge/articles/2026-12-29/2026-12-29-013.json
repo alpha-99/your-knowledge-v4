@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-29-013",
+  "title": "Learning to sample: generative models for complex statistical physics systems",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.43498v1",
+  "collected_at": "2026-12-29T05:05:21.352292+00:00",
+  "summary": "本文研究生成模型在统计物理采样与优化中的应用。在O(n)模型大n高斯极限下解析扩散模型，揭示训练中的临界慢化及架构缓解策略。针对无平衡样本情形，提出全局退火过程，用生成模型逐步重训练并提议全局蒙特卡洛移动，在Curie-Weiss模型上验证局部移动的必要性，并在三维Edwards-Anderson自旋玻璃上显示优于模拟退火和群体退火。最后提出最近邻神经网络稀疏自回归架构，利用物理相互作用局域性，层数与关联长度对应，正确重现可观测量。",
+  "tags": [
+    "生成模型",
+    "统计物理",
+    "蒙特卡洛采样",
+    "扩散模型",
+    "自回归模型",
+    "自旋玻璃",
+    "优化"
+  ],
+  "relevance_score": 0.8,
+  "category": "framework",
+  "key_insight": "生成模型通过全局提议加速采样，但需考虑有限训练时间，局部移动仍不可或缺；最近邻架构利用物理局域性实现高效采样。"
+}

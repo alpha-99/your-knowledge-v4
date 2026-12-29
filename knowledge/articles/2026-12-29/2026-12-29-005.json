@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-29-005",
+  "title": "zilliztech/claude-context",
+  "source": "github",
+  "url": "https://github.com/zilliztech/claude-context",
+  "collected_at": "2026-12-29T05:05:12.935410+00:00",
+  "summary": "claude-context 是一个基于 MCP 的代码搜索服务器，专为 Claude Code 设计。它通过索引整个代码库，使编码代理能够将全部代码作为上下文，实现语义级代码检索。项目利用向量化技术（可能结合 Milvus）提供高效的代码理解与定位能力，显著提升 AI 编码助手在大型项目中的上下文感知和任务执行效率。",
+  "tags": [
+    "MCP",
+    "代码搜索",
+    "Claude Code",
+    "向量检索",
+    "编码代理"
+  ],
+  "relevance_score": 0.9,
+  "category": "tool",
+  "key_insight": "将整个代码库转化为可检索的上下文，是提升编码代理在复杂项目中自主性的关键。"
+}

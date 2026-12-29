@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-29-010",
+  "title": "Quantum Heavy-Tailed Bandits: Improved Dimension Dependence and Lower Bounds",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.43546v1",
+  "collected_at": "2026-12-29T05:05:21.352292+00:00",
+  "summary": "本文研究量子访问下的重尾随机多臂和线性bandits。奖励满足E|Y|^{1+α}≤1。对于K臂，T次查询，实现regret O(K^{2α/(1+α)}T^{(1-α)/(1+α)})，并证明匹配下界，改进了Wu et al.对K的线性依赖。对于d维线性bandits，得到相同T指数，维度依赖分别为d^{1/2+α/(1+α)}和d^{1/2+2α/(1+α)}，改进二次维度依赖并扩展到全α范围。改进来自联合分配估计查询和从少量代表性动作重构线性奖励。还建立下界并数值模拟。",
+  "tags": [
+    "量子bandits",
+    "重尾分布",
+    "regret界"
+  ],
+  "relevance_score": 0.8,
+  "category": "quantum",
+  "key_insight": "通过量子访问和联合分配查询，将重尾bandits的regret维度依赖从线性/二次改进为更优的幂次，并扩展到全α范围。"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-29-021",
+  "title": "Eval Engineering Skill: Build Evals From Repo Context and Traces",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/towards-automating-eval-engineering",
+  "collected_at": "2026-12-29T05:05:21.352292+00:00",
+  "summary": "LangChain 推出的 Eval Engineering Skill 旨在自动化评估工程流程。该技能通过检查 agent 的代码仓库和运行轨迹，结合用户访谈来提出评估建议，并输出可运行的 Harbor 任务。它帮助开发者从手动编写评估用例转变为基于实际运行数据的自动化生成，从而提升 LLM 应用的质量保障效率。",
+  "tags": [
+    "eval",
+    "automation",
+    "langchain"
+  ],
+  "relevance_score": 0.85,
+  "category": "tool",
+  "key_insight": "通过自动化分析仓库和轨迹，结合用户访谈，将评估工程从手动过程转变为可复用的自动化流程。"
+}

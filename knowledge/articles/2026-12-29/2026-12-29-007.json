@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-29-007",
+  "title": "SomebodyGPT – Humans Replace AI",
+  "source": "Hacker News Best",
+  "url": "https://somebodygpt.com/",
+  "collected_at": "2026-12-29T05:05:21.352292+00:00",
+  "summary": "SomebodyGPT是一个实验性众包平台，让真实人类扮演AI角色，为用户提供问答服务。用户输入问题后，由人类志愿者实时回答，模拟AI的响应。该项目旨在探索人类智能与AI的互补性，以及人类在创造性、情感理解等方面的独特价值。它可能用于研究人机交互、众包数据收集，或作为AI的对照实验。在Hacker News上获得385分和176条评论，引发广泛讨论。",
+  "tags": [
+    "human-in-the-loop",
+    "crowdsourcing",
+    "AI replacement",
+    "interaction design"
+  ],
+  "relevance_score": 0.75,
+  "category": "tool",
+  "key_insight": "人类智能在特定场景下仍可替代AI，提供更自然、有温度的交互体验。"
+}

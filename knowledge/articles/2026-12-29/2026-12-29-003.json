@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-29-003",
+  "title": "ruvnet/ruflo",
+  "source": "github",
+  "url": "https://github.com/ruvnet/ruflo",
+  "collected_at": "2026-12-29T05:05:12.935410+00:00",
+  "summary": "ruflo 是一个面向多智能体协作的原始 agent harness，支持部署智能多玩家群、协调自主工作流，并构建对话式 AI 系统。其核心特性包括自适应记忆、自学习智能、联邦机制、向量 RAG 集成，以及原生集成 Claude Code、Codex、Hermes 等多种开发工具。该项目为构建复杂、可扩展的 AI 代理系统提供了底层基础设施，强调多代理间的协同与记忆管理，适合用于开发自主工作流和对话式应用。",
+  "tags": [
+    "agent",
+    "multi-agent",
+    "framework",
+    "RAG",
+    "memory"
+  ],
+  "relevance_score": 0.9,
+  "category": "framework",
+  "key_insight": "ruflo 提供了一个统一的多智能体运行框架，通过自适应记忆和多种工具集成，实现复杂自主工作流的协调。"
+}

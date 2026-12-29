@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-29-008",
+  "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+  "source": "Hacker News Best",
+  "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+  "collected_at": "2026-12-29T05:05:21.352292+00:00",
+  "summary": "Anthropic工程师在社交媒体上确认Claude Desktop中存在被用户视为木马的行为，引发社区对AI桌面客户端安全性和隐私的广泛讨论。该事件凸显了AI工具在本地运行时的信任边界问题，以及用户对闭源软件潜在后门的担忧。HN上近3000点的高热度反映了业界对此类安全风险的强烈关注。",
+  "tags": [
+    "安全",
+    "Claude",
+    "桌面应用",
+    "隐私",
+    "信任"
+  ],
+  "relevance_score": 0.85,
+  "category": "tool",
+  "key_insight": "AI桌面应用的安全信任危机：用户需警惕闭源客户端中的潜在后门。"
+}

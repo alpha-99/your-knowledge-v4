@@ -9938,5 +9938,180 @@
     "category": "agent",
     "relevance_score": 0.9,
     "path": "knowledge/articles/2026-12-28/2026-12-28-012.json"
+  },
+  {
+    "id": "2026-12-29-000",
+    "title": "agno-agi/agno",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-29/2026-12-29-000.json"
+  },
+  {
+    "id": "2026-12-29-001",
+    "title": "patchy631/ai-engineering-hub",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-29/2026-12-29-001.json"
+  },
+  {
+    "id": "2026-12-29-002",
+    "title": "lobehub/lobehub",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-29/2026-12-29-002.json"
+  },
+  {
+    "id": "2026-12-29-003",
+    "title": "ruvnet/ruflo",
+    "category": "framework",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-29/2026-12-29-003.json"
+  },
+  {
+    "id": "2026-12-29-004",
+    "title": "CodebuffAI/freebuff",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-29/2026-12-29-004.json"
+  },
+  {
+    "id": "2026-12-29-005",
+    "title": "zilliztech/claude-context",
+    "category": "tool",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-29/2026-12-29-005.json"
+  },
+  {
+    "id": "2026-12-29-006",
+    "title": "Check if Claude Desktop's hidden device check ran on your computer",
+    "category": "tool",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-29/2026-12-29-006.json"
+  },
+  {
+    "id": "2026-12-29-007",
+    "title": "SomebodyGPT – Humans Replace AI",
+    "category": "tool",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-29/2026-12-29-007.json"
+  },
+  {
+    "id": "2026-12-29-008",
+    "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+    "category": "tool",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-29/2026-12-29-008.json"
+  },
+  {
+    "id": "2026-12-29-009",
+    "title": "Large Language Model-Empowered Co-Evolutionary Model Merging for Neural Vehicle Routing Solvers",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-29/2026-12-29-009.json"
+  },
+  {
+    "id": "2026-12-29-010",
+    "title": "Quantum Heavy-Tailed Bandits: Improved Dimension Dependence and Lower Bounds",
+    "category": "quantum",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-29/2026-12-29-010.json"
+  },
+  {
+    "id": "2026-12-29-011",
+    "title": "Feasibility Before Optimality: Feasibility-Aligned Policy Optimization for End-to-End LLM-Based Combinatorial Optimization",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-29/2026-12-29-011.json"
+  },
+  {
+    "id": "2026-12-29-012",
+    "title": "The Same Action in Every Country: Measuring Cultural Etiquette in Language Model Planners for Humanoid Robots",
+    "category": "llm",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-29/2026-12-29-012.json"
+  },
+  {
+    "id": "2026-12-29-013",
+    "title": "Learning to sample: generative models for complex statistical physics systems",
+    "category": "framework",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-29/2026-12-29-013.json"
+  },
+  {
+    "id": "2026-12-29-014",
+    "title": "0xReviewer: Invocation-Grounded Review of Claim Execution Mismatch",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-29/2026-12-29-014.json"
+  },
+  {
+    "id": "2026-12-29-015",
+    "title": "Coalitional strategic abilities and coordination in concurrent multi-player games",
+    "category": "agent",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-29/2026-12-29-015.json"
+  },
+  {
+    "id": "2026-12-29-016",
+    "title": "EGAT-KAN: Edge-Aware Graph Attention Kolmogorov-Arnold Network for Intrusion Detection",
+    "category": "graph",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-29/2026-12-29-016.json"
+  },
+  {
+    "id": "2026-12-29-017",
+    "title": "RightCall: Routing Agentic Vision by Track Record, Not Tool Descriptions",
+    "category": "agent",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-29/2026-12-29-017.json"
+  },
+  {
+    "id": "2026-12-29-018",
+    "title": "PCBA-Bench: Can Language-Model Agents Design Circuit Boards That Work?",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-29/2026-12-29-018.json"
+  },
+  {
+    "id": "2026-12-29-019",
+    "title": "Anthropic’s alignment training interventions - Anthropic Alignment Blog",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-29/2026-12-29-019.json"
+  },
+  {
+    "id": "2026-12-29-020",
+    "title": "Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-29/2026-12-29-020.json"
+  },
+  {
+    "id": "2026-12-29-021",
+    "title": "Eval Engineering Skill: Build Evals From Repo Context and Traces",
+    "category": "tool",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-29/2026-12-29-021.json"
+  },
+  {
+    "id": "2026-12-29-022",
+    "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+    "category": "framework",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-29/2026-12-29-022.json"
+  },
+  {
+    "id": "2026-12-29-023",
+    "title": "I’m ready to hand my inbox over to AI",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-29/2026-12-29-023.json"
+  },
+  {
+    "id": "2026-12-29-024",
+    "title": "The year AI broke our faith in the written world",
+    "category": "llm",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-29/2026-12-29-024.json"
   }
 ]

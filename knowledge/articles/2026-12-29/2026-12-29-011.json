@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-29-011",
+  "title": "Feasibility Before Optimality: Feasibility-Aligned Policy Optimization for End-to-End LLM-Based Combinatorial Optimization",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.43545v1",
+  "collected_at": "2026-12-29T05:05:21.352292+00:00",
+  "summary": "针对LLM直接生成组合优化解时，GRPO将可行性与目标质量合并归一化导致可行解可能被抑制、不可行解可能被强化的问题，提出可行性对齐策略优化（FAPO）。FAPO将可行与不可行样本分离为两个优势通道，分别赋予正负优势，并用目标质量和约束违反严重度调节幅度；对无可行样本的组，引入可行目标增强，将可解析的不可行输出修复为经评估器验证的可行目标，并按结构重叠加权损失。在5个NP难问题上用7B模型实验，FAPO在贪心解码下可行性均优于GRPO基线，Best-of-8解码下达到100%经验可行性，同时保持竞争性目标质量。",
+  "tags": [
+    "组合优化",
+    "LLM微调",
+    "GRPO",
+    "可行性对齐",
+    "策略优化"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "将可行性与目标质量分离为两个优势通道，避免GRPO联合归一化导致的更新错位，从而显著提升LLM生成组合优化解的可行性。"
+}

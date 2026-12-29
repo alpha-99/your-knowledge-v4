@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-29-020",
+  "title": "Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines",
+  "collected_at": "2026-12-29T05:05:21.352292+00:00",
+  "summary": "本文基于Lyft、Vodafone和LATAM Airlines的实践，探讨了客户体验（CX）智能体在生产环境中的部署经验。文章指出，构建有效的CX智能体需要将LLM与领域知识、企业工具和流程深度集成，同时注重可靠性、可观测性和成本控制。关键教训包括：明确任务边界、设计人机协作流程、建立评估体系，以及通过迭代反馈持续优化。这些案例展示了如何将生成式AI从原型推向生产，实现客户服务自动化与质量提升。",
+  "tags": [
+    "customer-experience",
+    "agent",
+    "production",
+    "llm",
+    "langchain"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "成功部署CX智能体的关键在于将LLM与领域知识、工具集成，并建立持续监控和迭代优化机制。"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-29-001",
+  "title": "patchy631/ai-engineering-hub",
+  "source": "github",
+  "url": "https://github.com/patchy631/ai-engineering-hub",
+  "collected_at": "2026-12-29T05:05:12.935410+00:00",
+  "summary": "该仓库提供关于大语言模型（LLM）、检索增强生成（RAG）及真实世界AI智能体应用的深入教程。内容涵盖从基础概念到实际工程实践，包括提示工程、模型微调、向量数据库集成、Agent架构设计等，适合开发者系统学习AI工程化落地。",
+  "tags": [
+    "LLM",
+    "RAG",
+    "AI Agent",
+    "教程",
+    "工程实践"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "以实战为导向，系统串联LLM、RAG与Agent的核心技术栈，是AI工程化学习的优质资源。"
+}

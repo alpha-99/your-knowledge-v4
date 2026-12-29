@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-29-016",
+  "title": "EGAT-KAN: Edge-Aware Graph Attention Kolmogorov-Arnold Network for Intrusion Detection",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.43469v1",
+  "collected_at": "2026-12-29T05:05:21.352292+00:00",
+  "summary": "EGAT-KAN是一种面向IoT网络入侵检测的边感知图注意力模型。它将端点视为节点、网络流视为边，构建多边通信图，并采用Kolmogorov-Arnold网络进行非线性边条件注意力评分，实现流属性到上下文端点表示的适应性聚合。该模型能同时推理结构上下文与通信语义，克服传统方法忽略流间依赖的缺陷。在9个公开数据集上，其宏F1和AUROC在7个数据集上达到或超过最强基线，AUPRC在全部9个数据集上领先，且鲁棒性分析表明流属性与通信上下文的作用因数据集而异。",
+  "tags": [
+    "入侵检测",
+    "图神经网络",
+    "KAN"
+  ],
+  "relevance_score": 0.8,
+  "category": "graph",
+  "key_insight": "通过边感知图注意力与KAN结合，显式建模流间依赖，使入侵检测在多种网络环境下优于独立流分类方法。"
+}

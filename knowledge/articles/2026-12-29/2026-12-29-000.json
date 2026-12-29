@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-29-000",
+  "title": "agno-agi/agno",
+  "source": "github",
+  "url": "https://github.com/agno-agi/agno",
+  "collected_at": "2026-12-29T05:05:12.935410+00:00",
+  "summary": "agno 是一个开源主动代理平台，旨在构建能够主动发起任务、自主决策的 AI 代理。它提供多模态支持，集成工具、知识库和记忆，使代理能够根据环境变化主动采取行动，而不仅仅是被动响应。该框架强调模块化设计，便于开发者快速构建复杂代理应用，适用于自动化工作流、智能助手和自主系统等场景。",
+  "tags": [
+    "agent",
+    "framework",
+    "proactive"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "通过主动行为机制，使 AI 代理能够自主发起任务，而不仅仅是响应式交互。"
+}

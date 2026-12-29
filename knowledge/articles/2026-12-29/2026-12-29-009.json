@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-29-009",
+  "title": "Large Language Model-Empowered Co-Evolutionary Model Merging for Neural Vehicle Routing Solvers",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.43551v1",
+  "collected_at": "2026-12-29T05:05:21.352292+00:00",
+  "summary": "针对多任务车辆路径问题中神经组合优化模型难以平衡专业化与泛化的问题，提出LLM赋能协同进化模型合并（CEMM）框架。该框架利用LLM动态生成合并算法，并通过任务边际贡献选择；同时维护双角色群体，保留专家能力并改进通用模型。在五个VRP变体上，CEMM优于多任务学习、现有合并基线及部分任务专家，结合集成推理可进一步提升性能。",
+  "tags": [
+    "模型合并",
+    "LLM",
+    "神经组合优化"
+  ],
+  "relevance_score": 0.8,
+  "category": "llm",
+  "key_insight": "LLM生成的合并算法与双角色群体协同进化，使通用模型在保持专业化的同时超越多任务学习和固定合并规则。"
+}

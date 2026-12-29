@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-29-006",
+  "title": "Check if Claude Desktop's hidden device check ran on your computer",
+  "source": "Hacker News Best",
+  "url": "https://github.com/LayoutXML/Umber-Finch-check",
+  "collected_at": "2026-12-29T05:05:21.352292+00:00",
+  "summary": "该项目是一个开源脚本，用于检测 Anthropic 的 Claude Desktop 应用是否在用户计算机上执行了隐藏的设备检查（如硬件指纹、系统信息收集）。通过分析应用行为，帮助用户了解其隐私暴露情况。项目在 Hacker News 上引发热议，获得 812 分和 290 条评论，反映出社区对 AI 桌面客户端隐私透明度的强烈关注。",
+  "tags": [
+    "隐私",
+    "安全",
+    "Claude Desktop",
+    "设备指纹",
+    "开源工具"
+  ],
+  "relevance_score": 0.8,
+  "category": "tool",
+  "key_insight": "Claude Desktop 可能包含未披露的设备检查逻辑，用户应主动验证其隐私行为。"
+}

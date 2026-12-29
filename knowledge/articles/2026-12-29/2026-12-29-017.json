@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-29-017",
+  "title": "RightCall: Routing Agentic Vision by Track Record, Not Tool Descriptions",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.43463v1",
+  "collected_at": "2026-12-29T05:05:21.352292+00:00",
+  "summary": "本文指出视觉代理中增加更多专家工具可能反而降低性能，因为工具描述只说明用途而非对当前图像是否有效。提出RightCall，通过性能驱动工具路由（PDTR）和上下文自适应经验检索（CAER）根据历史执行结果选择工具。在相同骨干下，PDTR保留91-99%可达质量，从4到40个工具时保留率从72%升至91%，而基于描述的选择降至54-57%。在OCRBench v2、CV-Bench、VRT-Bench上平均75.3%，比骨干高11.0分，比OctoTools高16.3分，token仅约八分之一。在VISTAQA上超过GPT-5.4 Thinking+SAM 3。",
+  "tags": [
+    "视觉代理",
+    "工具路由",
+    "性能驱动",
+    "经验检索",
+    "多模态"
+  ],
+  "relevance_score": 0.9,
+  "category": "agent",
+  "key_insight": "工具选择应基于历史执行表现而非工具描述，性能驱动路由能显著提升视觉代理的准确率并降低token消耗。"
+}
