@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-30-002",
+  "title": "wonderwhy-er/DesktopCommanderMCP",
+  "source": "github",
+  "url": "https://github.com/wonderwhy-er/DesktopCommanderMCP",
+  "collected_at": "2026-12-30T03:54:55.101622+00:00",
+  "summary": "DesktopCommanderMCP 是一个基于 Model Context Protocol (MCP) 的服务器，为 Claude 提供终端控制、文件系统搜索和 diff 文件编辑能力。它允许 Claude 直接执行 shell 命令、搜索文件内容、查看文件差异并进行精确编辑，从而显著扩展了 AI 助手在开发环境中的实用性。通过 MCP 协议，该工具将 Claude 与底层操作系统能力连接起来，使其能够自动化执行开发任务、管理文件、运行脚本等，是构建强大 AI Agent 的重要基础设施。",
+  "tags": [
+    "MCP",
+    "Claude",
+    "终端控制",
+    "文件编辑",
+    "AI工具"
+  ],
+  "relevance_score": 0.85,
+  "category": "tool",
+  "key_insight": "通过 MCP 协议赋予 Claude 直接操作系统控制能力，将 AI 从对话助手升级为可执行实际开发任务的自主 Agent。"
+}

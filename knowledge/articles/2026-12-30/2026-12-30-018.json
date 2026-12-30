@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-30-018",
+  "title": "5 Questions Engineering Leaders Should Ask to Drive ROI",
+  "source": "LangChain Blog",
+  "url": "https://www.langchain.com/blog/engineering-leaders-roi",
+  "collected_at": "2026-12-30T03:55:03.003278+00:00",
+  "summary": "本文探讨工程领导者如何衡量编码代理（coding agents）的投资回报率（ROI）。提出两个核心指标：每合并一个拉取请求（PR）的成本和每完成一个任务的成本，用以量化代理的实际产出。同时，文章列举五个关键问题，帮助领导者审视代理的支出是否合理，包括：代理是否真正提升了开发效率？成本是否与业务价值匹配？如何优化代理的使用场景？以及如何建立可持续的评估体系？通过数据驱动的方式，确保AI投资带来可量化的业务收益。",
+  "tags": [
+    "编码代理",
+    "ROI",
+    "工程管理",
+    "成本指标",
+    "开发者生产力"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "用成本/合并PR和成本/完成任务作为核心指标，并通过五个问题引导工程领导者做出数据驱动的编码代理投资决策。"
+}

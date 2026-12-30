@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-30-022",
+  "title": "PlayStation has been training AI on your personal data for months",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+  "collected_at": "2026-12-30T03:55:03.003278+00:00",
+  "summary": "索尼在12月26日更新了PlayStation隐私政策，允许使用从用户账户自动收集的个人数据（如游戏行为、社交信息等）训练其AI系统。然而，据The Verge报道，这一数据收集行为实际上已持续数月，用户直到上周才收到通知。此举引发隐私担忧，因为用户并未在数据被用于训练前获得明确同意，且索尼未提前披露。该事件凸显了AI训练数据来源的合规性问题，以及企业需在数据使用前确保透明度和用户知情权。",
+  "tags": [
+    "隐私合规",
+    "AI训练数据",
+    "数据治理"
+  ],
+  "relevance_score": 0.7,
+  "category": "llm",
+  "key_insight": "AI训练数据收集必须前置用户知情同意，否则将引发严重的隐私信任危机。"
+}

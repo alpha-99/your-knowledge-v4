@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-30-006",
+  "title": "Small, quirky, needy: building language models from scratch (CCC talk)",
+  "source": "Lobsters AI/ML",
+  "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+  "collected_at": "2026-12-30T03:55:03.003278+00:00",
+  "summary": "该演讲探讨了从零开始构建语言模型的过程，聚焦于小型、独特且资源受限的模型。演讲者可能分享了训练小型语言模型的技术细节、数据需求、架构选择以及面临的挑战，强调在有限资源下如何有效训练和部署模型。内容涉及模型架构、训练策略、数据质量等，适合对LLM底层原理感兴趣的开发者。",
+  "tags": [
+    "语言模型",
+    "从零训练",
+    "小型模型",
+    "CCC演讲"
+  ],
+  "relevance_score": 0.75,
+  "category": "llm",
+  "key_insight": "从零构建小型语言模型是理解LLM核心机制和资源优化的重要途径。"
+}

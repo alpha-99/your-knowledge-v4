@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-30-012",
+  "title": "Guideline-Grounded Neuro-Symbolic Inference for Explainable Endometrial Cancer Staging",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.45919v1",
+  "collected_at": "2026-12-30T03:55:03.003278+00:00",
+  "summary": "该研究提出EndoRetoMaton（ERM），首个用于子宫内膜癌分期的神经符号方法。系统结合视觉语言模型转录扫描报告、本地LLM提取分期相关发现，并利用基于FIGO 2023分期案例知识库构建的检索自动机，在解码每一步插值检索到的下一token分布与LLM分布。分期知识独立于模型参数，可无需重训练即可修订，且每个token可追溯至支持知识库条目。理论证明插值是有界且选择性的修正。在95份由妇科肿瘤学家标注的TCGA报告中，系统达到92.63%的亚分期准确率，显著优于无指南（56.84%）和无检索（90.53%）基线。",
+  "tags": [
+    "神经符号推理",
+    "可解释AI",
+    "医疗LLM",
+    "检索增强生成",
+    "子宫内膜癌分期"
+  ],
+  "relevance_score": 0.85,
+  "category": "rag",
+  "key_insight": "通过将指南知识外置到知识库并用检索自动机约束LLM解码，实现了可解释、可修订且高准确率的医疗分期推理。"
+}

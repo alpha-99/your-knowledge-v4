@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-30-014",
+  "title": "ReKey: Benchmarking and Learning Agentic Keyframe Reflection for Video Generation",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.45908v1",
+  "collected_at": "2026-12-30T03:55:03.003278+00:00",
+  "summary": "ReKey针对视频生成中的语义与时间不一致问题，提出反思式视频生成（RVG）基准ReKey-Bench（400个视频案例、784个关键帧评估样本），覆盖关键帧验证、修正及下游视频改进。现有VLM在该基准上易漏检视觉错误或产生违反计划的修正。作者提出ReKey智能体框架，通过在线自蒸馏训练反思智能体，利用冻结教师模型提供问答-证据（QAE）特权上下文。在ReKey-Bench上，ReKey较Qwen3.5提升关键帧验证F1达13.3分、修正得分15.9分，并改善下游视频生成，在T2V-CompBench和VBench-2.0上取得一致增益。",
+  "tags": [
+    "视频生成",
+    "反思式生成",
+    "智能体框架",
+    "关键帧验证",
+    "自蒸馏"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "通过证据锚定的关键帧反思智能体与在线自蒸馏，显著提升视频生成中的语义一致性与修正能力。"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-30-004",
+  "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+  "source": "Hacker News Best",
+  "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+  "collected_at": "2026-12-30T03:55:03.003278+00:00",
+  "summary": "索尼更新PlayStation隐私政策，允许其利用用户个人数据训练AI模型，且用户无法选择退出（opt-out）。该政策引发广泛争议，Hacker News上获得701分和403条评论。争议焦点在于：用户数据被用于AI训练缺乏明确知情同意机制，且索尼未提供退出选项，可能违反GDPR等隐私法规。此事件反映了科技巨头在AI数据获取与用户隐私权之间的紧张关系，也凸显了当前AI监管框架在消费者数据使用上的空白。",
+  "tags": [
+    "隐私政策",
+    "AI训练数据",
+    "用户数据"
+  ],
+  "relevance_score": 0.85,
+  "category": "policy",
+  "key_insight": "索尼强制将用户数据用于AI训练且无退出选项，凸显了AI数据获取与用户隐私权之间的根本冲突，预示监管风暴将至。"
+}

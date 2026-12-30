@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-30-007",
+  "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+  "source": "Lobsters AI/ML",
+  "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+  "collected_at": "2026-12-30T03:55:03.003278+00:00",
+  "summary": "Niels Provos 在访谈中回顾了 bcrypt 密码哈希算法的设计初衷，探讨了蜜罐技术如何用于检测攻击，并讨论了 AI 代理（AI agents）在安全领域的应用与风险，强调在构建 AI 系统时需预先设想可能出错的方式，以提升安全性。",
+  "tags": [
+    "bcrypt",
+    "honeypot",
+    "AI agents",
+    "security",
+    "risk assessment"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "在构建 AI 代理时，必须像设计密码系统一样，预先设想所有可能出错的方式，以防范安全风险。"
+}

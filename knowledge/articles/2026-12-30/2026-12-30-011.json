@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-30-011",
+  "title": "Evaluating Fluency and Knowledge Transfer in LLM Weight Editing",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.45923v1",
+  "collected_at": "2026-12-30T03:55:03.003278+00:00",
+  "summary": "本文评估大语言模型作为权重编辑器的能力，通过让GPT-6.2 Sol编辑Qwen3.5-4B和9B模型，以降低WikiText-2困惑度。提出MapWSP方法，为编辑器提供目标模型地图、权重读取程序和编辑日志。结果显示，权重编辑可降低小模型困惑度达10%，但增益无法迁移到其他文本或数学、科学、推理任务；MapWSP编辑虽更激进（触及7-8层、改变6倍以上权重、困惑度降低约4倍），但四分之三的编辑导致准确率下降。",
+  "tags": [
+    "权重编辑",
+    "LLM",
+    "知识迁移"
+  ],
+  "relevance_score": 0.8,
+  "category": "llm",
+  "key_insight": "权重编辑能降低困惑度但缺乏泛化性，MapWSP通过更激进的编辑提升效果却牺牲准确率。"
+}

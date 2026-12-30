@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-30-001",
+  "title": "lnkiai/m3e-canvas",
+  "source": "github",
+  "url": "https://github.com/lnkiai/m3e-canvas",
+  "collected_at": "2026-12-30T03:54:55.101622+00:00",
+  "summary": "m3e-canvas 是一个基于浏览器的设计工具，用于绘制 Material 3 Expressive 风格的界面草图，并一键将其转换为适合 vibe-coding（如 AI 编程助手）的提示词。它允许设计师在画布上快速构建 UI 原型，然后生成结构化的文本描述，供大模型生成代码使用。该项目将视觉设计与 AI 编程工作流连接起来，简化了从设计到代码的转换过程。",
+  "tags": [
+    "Material 3",
+    "UI设计",
+    "vibe-coding",
+    "提示词生成",
+    "浏览器工具"
+  ],
+  "relevance_score": 0.75,
+  "category": "tool",
+  "key_insight": "将设计草图转化为结构化提示词，弥合了 UI 设计与 AI 编程之间的鸿沟。"
+}

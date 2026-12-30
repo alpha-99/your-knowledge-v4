@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-30-017",
+  "title": "CreaThink: Teaching LLMs How to Think Creatively for Scientific Ideation",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.45905v1",
+  "collected_at": "2026-12-30T03:55:03.003278+00:00",
+  "summary": "CreaThink提出将科学家的创造性思维方法转化为语言模型自身的类型化认知操作，设计了六个算子（三个深化当前想法，三个转移推理方向），使每一步推理都成为可声明、可检查的步骤。为解决构思缺乏可验证答案的问题，采用oracle-guided合成构建训练轨迹：教师以已发表论文的研究缺口为起点，在防泄漏约束下仅将论文作为导航，推理出论文想法，微调后模型能原生使用这些操作。在InnoEval上总分提升8.9%，LiveIdeaBench原创性提升9.2%，并成功蒸馏至8B模型，超越同骨干基线18.7%。",
+  "tags": [
+    "科学构思",
+    "认知操作",
+    "轨迹合成",
+    "创意推理",
+    "LLM训练"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "将创造性思维分解为可检查的认知操作，并通过oracle引导的轨迹合成训练，使LLM学会结构化、可验证的创意推理，显著提升科学构思质量。"
+}

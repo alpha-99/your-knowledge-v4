@@ -10113,5 +10113,173 @@
     "category": "llm",
     "relevance_score": 0.75,
     "path": "knowledge/articles/2026-12-29/2026-12-29-024.json"
+  },
+  {
+    "id": "2026-12-30-000",
+    "title": "github/awesome-copilot",
+    "category": "tool",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-30/2026-12-30-000.json"
+  },
+  {
+    "id": "2026-12-30-001",
+    "title": "lnkiai/m3e-canvas",
+    "category": "tool",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-30/2026-12-30-001.json"
+  },
+  {
+    "id": "2026-12-30-002",
+    "title": "wonderwhy-er/DesktopCommanderMCP",
+    "category": "tool",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-30/2026-12-30-002.json"
+  },
+  {
+    "id": "2026-12-30-003",
+    "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-30/2026-12-30-003.json"
+  },
+  {
+    "id": "2026-12-30-004",
+    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+    "category": "policy",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-30/2026-12-30-004.json"
+  },
+  {
+    "id": "2026-12-30-005",
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "category": "tool",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-30/2026-12-30-005.json"
+  },
+  {
+    "id": "2026-12-30-006",
+    "title": "Small, quirky, needy: building language models from scratch (CCC talk)",
+    "category": "llm",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-30/2026-12-30-006.json"
+  },
+  {
+    "id": "2026-12-30-007",
+    "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-30/2026-12-30-007.json"
+  },
+  {
+    "id": "2026-12-30-008",
+    "title": "Why Do LLM Guardrails Overturn Correct Decisions? Diagnosing and Repairing Late-Layer Errors",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-30/2026-12-30-008.json"
+  },
+  {
+    "id": "2026-12-30-009",
+    "title": "Self-Editing of Small Open-Weight Language Models with Trial Forward Passes",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-30/2026-12-30-009.json"
+  },
+  {
+    "id": "2026-12-30-010",
+    "title": "Scalable photonic neural processing on networking chiplets",
+    "category": "hardware",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-30/2026-12-30-010.json"
+  },
+  {
+    "id": "2026-12-30-011",
+    "title": "Evaluating Fluency and Knowledge Transfer in LLM Weight Editing",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-30/2026-12-30-011.json"
+  },
+  {
+    "id": "2026-12-30-012",
+    "title": "Guideline-Grounded Neuro-Symbolic Inference for Explainable Endometrial Cancer Staging",
+    "category": "rag",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-30/2026-12-30-012.json"
+  },
+  {
+    "id": "2026-12-30-013",
+    "title": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-30/2026-12-30-013.json"
+  },
+  {
+    "id": "2026-12-30-014",
+    "title": "ReKey: Benchmarking and Learning Agentic Keyframe Reflection for Video Generation",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-30/2026-12-30-014.json"
+  },
+  {
+    "id": "2026-12-30-015",
+    "title": "MedRule: Rethinking rule-based medical image analysis in the era of large language models",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-30/2026-12-30-015.json"
+  },
+  {
+    "id": "2026-12-30-016",
+    "title": "HistBound: Checking and Enforcing Authorization History Scopes for Persistent LLM Agents",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-30/2026-12-30-016.json"
+  },
+  {
+    "id": "2026-12-30-017",
+    "title": "CreaThink: Teaching LLMs How to Think Creatively for Scientific Ideation",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-30/2026-12-30-017.json"
+  },
+  {
+    "id": "2026-12-30-018",
+    "title": "5 Questions Engineering Leaders Should Ask to Drive ROI",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-30/2026-12-30-018.json"
+  },
+  {
+    "id": "2026-12-30-019",
+    "title": "60 of our biggest announcements in 2026",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-30/2026-12-30-019.json"
+  },
+  {
+    "id": "2026-12-30-020",
+    "title": "The latest AI news we announced in December 2026",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-30/2026-12-30-020.json"
+  },
+  {
+    "id": "2026-12-30-021",
+    "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+    "category": "llm",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-30/2026-12-30-021.json"
+  },
+  {
+    "id": "2026-12-30-022",
+    "title": "PlayStation has been training AI on your personal data for months",
+    "category": "llm",
+    "relevance_score": 0.7,
+    "path": "knowledge/articles/2026-12-30/2026-12-30-022.json"
+  },
+  {
+    "id": "2026-12-30-023",
+    "title": "Claude’s office suite is a logical step toward workplace slopification",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-30/2026-12-30-023.json"
   }
 ]

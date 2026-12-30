@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-30-005",
+  "title": "Anthropic removes Claude feature that silently scanned your devices",
+  "source": "Hacker News Best",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+  "collected_at": "2026-12-30T03:55:03.003278+00:00",
+  "summary": "Anthropic近日移除Claude中一项静默扫描用户设备的功能，该功能在未明确告知用户的情况下收集设备信息，引发隐私担忧。此举是在用户和隐私倡导者的强烈反对下进行的，反映了AI产品在数据收集与用户信任之间的平衡问题。",
+  "tags": [
+    "隐私",
+    "AI安全",
+    "Anthropic",
+    "Claude",
+    "设备扫描"
+  ],
+  "relevance_score": 0.85,
+  "category": "tool",
+  "key_insight": "AI产品应确保数据收集的透明度和用户同意，否则会损害信任并引发抵制。"
+}

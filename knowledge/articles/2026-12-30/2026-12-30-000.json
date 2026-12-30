@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-30-000",
+  "title": "github/awesome-copilot",
+  "source": "github",
+  "url": "https://github.com/github/awesome-copilot",
+  "collected_at": "2026-12-30T03:54:55.101622+00:00",
+  "summary": "该仓库是社区驱动的 GitHub Copilot 资源合集，汇集了社区贡献的指令（instructions）、智能体（agents）、技能（skills）和配置（configurations），旨在帮助用户更高效地使用 GitHub Copilot。内容涵盖自定义提示词、工作流优化、多文件编辑、代码审查辅助等实践，适合希望深度定制 Copilot 的开发者和团队。",
+  "tags": [
+    "GitHub Copilot",
+    "AI编程助手",
+    "社区资源"
+  ],
+  "relevance_score": 0.75,
+  "category": "tool",
+  "key_insight": "通过社区共享的指令和配置，可显著提升 Copilot 在特定项目中的定制化程度与实用性。"
+}

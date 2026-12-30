@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-30-016",
+  "title": "HistBound: Checking and Enforcing Authorization History Scopes for Persistent LLM Agents",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.45906v1",
+  "collected_at": "2026-12-30T03:55:03.003278+00:00",
+  "summary": "HistBound 针对持久化 LLM 代理的授权历史作用域问题，提出显式化策略逻辑历史所有者，并验证监控事件、存储键和生命周期转换以保持预期作用域。通过域作用域不变量识别违反业务范围的映射，运行时采用事务门控协调并发预留和失败恢复。在 2304 集基准、原生 SDK、无状态 MCP 重试流等测试中，成功检测结构错误和域作用域错误，防止未授权提交。",
+  "tags": [
+    "授权",
+    "持久化代理",
+    "作用域",
+    "安全",
+    "LLM Agent"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "通过显式化策略逻辑历史所有者并应用域不变量，HistBound 解决了授权历史作用域与运行时身份不一致导致的安全漏洞。"
+}

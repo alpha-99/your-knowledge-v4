@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-30-015",
+  "title": "MedRule: Rethinking rule-based medical image analysis in the era of large language models",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.45907v1",
+  "collected_at": "2026-12-30T03:55:03.003278+00:00",
+  "summary": "MedRule探索利用大语言模型（LLM）自动设计经典医学图像分类器，替代传统固定特征工程。智能体基于整图和类别标签，迭代优化特征提取代码和统计分类器，最终生成无需LLM或神经网络的程序。在黑色素瘤皮肤镜和新冠CT检测中，50轮开放搜索的AUROC达0.882和0.770，接近甚至超越从零训练的神经网络。5轮程序在多个队列上优于固定特征分类器，外部验证显示一定泛化能力。该工作证明LLM可设计竞争性经典预测器，并提供比较颜色、空间结构和运动的显式流程。",
+  "tags": [
+    "LLM",
+    "医学图像分析",
+    "自动特征工程"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "LLM智能体可自主设计经典统计分类器，性能媲美现代神经网络，且无需推理时依赖LLM。"
+}

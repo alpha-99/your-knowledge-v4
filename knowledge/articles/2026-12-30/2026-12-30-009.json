@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-30-009",
+  "title": "Self-Editing of Small Open-Weight Language Models with Trial Forward Passes",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.45929v1",
+  "collected_at": "2026-12-30T03:55:03.003278+00:00",
+  "summary": "该研究提出两种自我编辑变体：HindsightEdit和ForesightEdit，用于小规模开放权重语言模型的递归自我改进。HindsightEdit通过反馈先前编辑失败的原因指导编辑模型，而ForesightEdit则让编辑模型在应用修改前，利用真实前向传递试运行候选编辑程序。在四个分类任务上，ForesightEdit使Qwen3.5-4B和9B的准确率平均提升12-13个百分点，HindsightEdit提升6-8个百分点，均优于普通RSI循环的4-7个百分点。该方法结合权重空间编程与递归自我改进，无需昂贵训练即可提升模型能力。",
+  "tags": [
+    "自我编辑",
+    "权重空间编程",
+    "递归自我改进",
+    "小语言模型"
+  ],
+  "relevance_score": 0.8,
+  "category": "llm",
+  "key_insight": "通过试运行前向传递来筛选编辑程序，能显著提升小模型的自我改进效果，比单纯反馈失败原因更有效。"
+}
