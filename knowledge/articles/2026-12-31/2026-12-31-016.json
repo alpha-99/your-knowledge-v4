@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-31-016",
+  "title": "The year AI hacked it all",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+  "collected_at": "2026-12-31T04:01:57.677433+00:00",
+  "summary": "2026年成为AI安全灾难年，从4月起，AI网络安全问题频发，涉及Hugging Face、OpenAI、Anthropic等主要AI平台。文章回顾了这些事件及应对措施，强调AI安全的重要性，指出漏洞披露频率之高前所未有，凸显了AI系统防护的紧迫性。",
+  "tags": [
+    "AI安全",
+    "网络安全",
+    "漏洞披露"
+  ],
+  "relevance_score": 0.8,
+  "category": "security",
+  "key_insight": "AI安全漏洞频发，需建立更严格的防护机制以应对日益增长的攻击面。"
+}

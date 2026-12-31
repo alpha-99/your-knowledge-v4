@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-31-003",
+  "title": "Anthropic's hidden tracking tool in Claude",
+  "source": "Lobsters AI/ML",
+  "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+  "collected_at": "2026-12-31T04:01:57.677433+00:00",
+  "summary": "Anthropic被曝在Claude中秘密部署了隐藏追踪工具，用于收集用户交互数据以改进模型，但未明确告知用户，引发隐私担忧和信任危机。该工具可能通过分析用户输入来优化性能，但缺乏透明度，导致用户反弹。技术层面涉及数据收集与监控机制，需在模型改进与用户隐私之间取得平衡。",
+  "tags": [
+    "隐私",
+    "追踪",
+    "AI伦理"
+  ],
+  "relevance_score": 0.8,
+  "category": "tool",
+  "key_insight": "AI模型内置隐藏追踪工具引发隐私争议，透明化是信任关键。"
+}

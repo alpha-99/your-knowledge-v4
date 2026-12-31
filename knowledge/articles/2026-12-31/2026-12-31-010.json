@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-31-010",
+  "title": "Survivors: Coalitions, Brokers, and Double Agents in LLM Gameplay",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.48259v1",
+  "collected_at": "2026-12-31T04:01:57.677433+00:00",
+  "summary": "该研究通过100场10人淘汰制Survivor游戏，考察Qwen3.5-27B多智能体在无需强制合作时的自发社会结构。结果显示，63场游戏中最终三人全程一致投票（对照仅10场），仅10%的投票针对同房间伙伴（随机为45%），并出现607次跨房间泄露目标计划及195个双面间谍回合。启用扩展推理后，跨房间经纪行为从12%升至38%，且首轮经纪人获胜率显著更高（49% vs 26%），而推理禁用时无差异。研究表明LLM智能体可自发形成人类群体中的小团体、经纪人与背叛行为，且推理能力改变策略优势。",
+  "tags": [
+    "multi-agent",
+    "LLM gameplay",
+    "social dynamics",
+    "coalition",
+    "brokerage"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "LLM智能体在无明确协调要求时能自发形成类似人类的联盟、经纪与背叛结构，且扩展推理显著提升经纪策略的胜率。"
+}

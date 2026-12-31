@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-31-009",
+  "title": "What Should LLM Agents Learn from Their Peers? Selective Experience Transfer with FLEET",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.48281v1",
+  "collected_at": "2026-12-31T04:01:57.677433+00:00",
+  "summary": "FLEET是一种无需训练的方法，用于选择性经验转移。当同伴演示与代理策略冲突时，完整演示反而会降低性能。FLEET通过掩码策略依赖的动作及其结果，并在失败时仅当有证据支持时才生成条件规则，从而避免负面干扰。在三个冻结模型上，结合示例和规则在10/11个程序转移设置中优于单独使用任一方法。在Qwen设置中，FLEET平均得分高于Memp且输入成本相近。固定示例时，报告使Qwen在AppWorld场景完成率提升11个百分点。在策略不一致的Airline任务上，FLEET将错误从63次降至16次（112次试验）。",
+  "tags": [
+    "agent",
+    "llm",
+    "经验转移",
+    "策略冲突",
+    "无需训练"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "选择性分享同伴经验（掩码策略依赖动作+条件规则）比完整演示更有效，避免策略冲突导致的性能下降。"
+}

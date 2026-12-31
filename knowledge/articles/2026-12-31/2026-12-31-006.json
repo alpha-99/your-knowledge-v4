@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-31-006",
+  "title": "Segment-Level Reward Optimization for Temporally Grounded and Fine-Grained Video Descriptions",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.48287v1",
+  "collected_at": "2026-12-31T04:01:57.677433+00:00",
+  "summary": "提出SegDetail，一种解耦强化学习框架，用于生成时间定位准确且细粒度的视频描述。该框架结合稀疏时间监督与段级视觉反馈，引入三个互补奖励：时间定位奖励利用稀疏标注鼓励准确事件边界，教师段级奖励利用特权视觉信息和token约束评分评估细节，二元退化奖励惩罚重复和结构违规。在五个时间定位基准上，描述定位性能显著提升，R1@0.3分别提高17.6、9.1和4.7个百分点。",
+  "tags": [
+    "video understanding",
+    "reinforcement learning",
+    "temporal grounding"
+  ],
+  "relevance_score": 0.8,
+  "category": "framework",
+  "key_insight": "通过解耦强化学习，结合稀疏时间监督和段级视觉反馈，可生成更准确、更细粒度的视频描述，显著提升时间定位性能。"
+}

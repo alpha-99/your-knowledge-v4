@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-31-012",
+  "title": "Automating Planning Research with AI Agents",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.48240v1",
+  "collected_at": "2026-12-31T04:01:57.677433+00:00",
+  "summary": "本文展示现成AI代理可自动化规划研究的大部分周期，从零构建并验证完整规划器。三个案例研究（Hadar、Orion、Altair）分别针对层次任务网络、成本最优和敏捷经典规划，采用三种人机协作工作流：提供领域提示、编排代理群、定期反馈大规模验证结果。每个项目在76-123活跃小时内完成，所有规划器均超越最强已发表规划器和虚拟最佳参考，覆盖近9000个基准任务。对177个组件的分析显示合成多于发明，仅6个组件引入新想法。自动验证捕获了无声健全性错误。结果表明AI代理能同时改进规划器工程和研究。",
+  "tags": [
+    "AI agents",
+    "automated planning",
+    "LLM"
+  ],
+  "relevance_score": 0.9,
+  "category": "agent",
+  "key_insight": "现成AI代理能自动化规划研究，从零构建超越现有最强规划器的完整规划器，且合成多于发明。"
+}

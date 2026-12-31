@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-31-005",
+  "title": "Per-Relation Reliability of LLM-Based Knowledge Graph Extraction: A Verification-First Study on Scientific Abstracts",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.48295v1",
+  "collected_at": "2026-12-31T04:01:57.677433+00:00",
+  "summary": "本研究评估LLM从科学摘要中抽取知识图谱三元组的可靠性，发现不同关系类型的精确率差异显著（0.45至0.75）。人工标注360个三元组，60%错误源于实体存在但关系不支持。LLM评判员接受率（86-90%）远高于人类（65%）。通过优先检查三种最不可靠的关系类型，可覆盖62%错误且仅需检查一半三元组，为人工审核优先级提供依据。",
+  "tags": [
+    "知识图谱",
+    "LLM可靠性",
+    "关系抽取"
+  ],
+  "relevance_score": 0.75,
+  "category": "llm",
+  "key_insight": "LLM知识图谱抽取的可靠性因关系类型而异，优先审核低可靠性关系可高效覆盖大部分错误。"
+}

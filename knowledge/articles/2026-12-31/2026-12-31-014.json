@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-31-014",
+  "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+  "collected_at": "2026-12-31T04:01:57.677433+00:00",
+  "summary": "据报道，FBI正在调查针对Google的网络攻击，该攻击导致黑客窃取了两个新发布的Gemini AI模型的代码。Google正与FBI合作解决此事件，但被盗代码的具体范围尚不明确。此次泄露涉及Gemini 4模型，凸显了AI模型代码安全的重要性。",
+  "tags": [
+    "Gemini",
+    "网络安全",
+    "FBI调查"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "AI模型代码泄露事件表明，大模型知识产权保护已成为网络安全的新焦点。"
+}

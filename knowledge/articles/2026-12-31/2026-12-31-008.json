@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-31-008",
+  "title": "ShotAlign: Improving Prompt Format Robustness with Activation Steering",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.48282v1",
+  "collected_at": "2026-12-31T04:01:57.677433+00:00",
+  "summary": "ShotAlign是一种训练免费的推理时方法，通过为每种提示格式添加一个转向向量到模型隐藏状态，将零样本提示的隐藏状态对齐到其模板的少样本状态，从而消除提示格式变化（如大小写、分隔符、选项布局）导致的准确率剧烈波动。仅需少量演示和标注问题，每次查询仅需单次零样本前向。在8个开源模型和10个数据集上，将MCQA中最佳/最差格式的中位数差距从17.4分降至3.9分，分类任务从16.0分降至7.2分，优于校准和转向基线，且成本低于零样本的两倍。虽然少样本提示仍更准确，但ShotAlign以极低开销提供了大部分少样本鲁棒性。",
+  "tags": [
+    "prompt robustness",
+    "activation steering",
+    "few-shot",
+    "zero-shot",
+    "inference-time"
+  ],
+  "relevance_score": 0.8,
+  "category": "llm",
+  "key_insight": "通过激活转向将零样本隐藏状态映射到少样本状态，以极低推理成本获得接近少样本的格式鲁棒性。"
+}

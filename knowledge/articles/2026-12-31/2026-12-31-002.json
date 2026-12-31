@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-31-002",
+  "title": "smtg-ai/claude-squad",
+  "source": "github",
+  "url": "https://github.com/smtg-ai/claude-squad",
+  "collected_at": "2026-12-31T04:01:49.365222+00:00",
+  "summary": "claude-squad 是一个终端工具，用于同时管理多个 AI 编程代理，如 Claude Code、Codex、OpenCode 和 Amp。它允许用户在一个终端会话中启动、切换和监控多个代理实例，支持并行任务和上下文隔离，从而提升开发效率。该工具面向需要同时运行多个 AI 辅助编码任务的开发者，简化了多代理工作流的管理。",
+  "tags": [
+    "agent",
+    "terminal",
+    "claude-code",
+    "codex",
+    "opencode",
+    "amp",
+    "multi-agent"
+  ],
+  "relevance_score": 0.8,
+  "category": "tool",
+  "key_insight": "统一管理多个AI终端代理，简化并行开发工作流。"
+}

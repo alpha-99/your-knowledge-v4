@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-31-000",
+  "title": "MassLab-SII/WorldAAKit",
+  "source": "github",
+  "url": "https://github.com/MassLab-SII/WorldAAKit",
+  "collected_at": "2026-12-31T04:01:49.365222+00:00",
+  "summary": "WorldAAKit 是 MassLab-SII 开发的世界模型统一评估工具包，旨在为视觉理解、视频生成、交互式世界响应和机器人控制等任务提供标准化的评测框架。它通过统一的接口和指标，帮助研究者系统比较不同世界模型的能力，覆盖从感知到决策的多个维度，推动世界模型在具身智能和通用人工智能中的评估标准化。",
+  "tags": [
+    "world-model",
+    "evaluation",
+    "benchmark",
+    "robotics",
+    "video-generation"
+  ],
+  "relevance_score": 0.85,
+  "category": "framework",
+  "key_insight": "世界模型评估需要跨模态统一框架，以打通感知、生成与控制的评测壁垒。"
+}

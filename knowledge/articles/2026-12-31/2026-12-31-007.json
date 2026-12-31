@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-31-007",
+  "title": "ChemScientistBench: can AI agents work as computational chemists?",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.48285v1",
+  "collected_at": "2026-12-31T04:01:57.677433+00:00",
+  "summary": "ChemScientistBench是一个评估AI智能体自主研究能力的基准，包含40个来自文献的开放式计算化学问题。研究以重新计算验证的已发表结果为参照，评估14个化学智能体提交的科学结论及其计算证据。结果显示，自主研究的平均科学评分仅为13.54至64.67分（满分100），且计算任务成功率与科学评分仅呈弱正相关。为6个智能体提供参考研究计划后，平均每项任务得分提升9.21分，但即使有方法指导，部分智能体仍遗漏关键计算或做出超出证据支持的推断。该研究揭示了AI在执行科学计算与独立开展可靠研究之间的显著差距。",
+  "tags": [
+    "AI agent",
+    "benchmark",
+    "computational chemistry",
+    "autonomous research",
+    "scientific reasoning"
+  ],
+  "relevance_score": 0.8,
+  "category": "agent",
+  "key_insight": "AI智能体虽能执行计算任务，但在独立设计研究方案和科学推理上仍存在显著差距，任务成功率不足以衡量其自主研究能力。"
+}

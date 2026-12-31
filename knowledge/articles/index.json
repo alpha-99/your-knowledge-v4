@@ -10281,5 +10281,124 @@
     "category": "llm",
     "relevance_score": 0.8,
     "path": "knowledge/articles/2026-12-30/2026-12-30-023.json"
+  },
+  {
+    "id": "2026-12-31-000",
+    "title": "MassLab-SII/WorldAAKit",
+    "category": "framework",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-31/2026-12-31-000.json"
+  },
+  {
+    "id": "2026-12-31-001",
+    "title": "liyupi/codefather",
+    "category": "tool",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-31/2026-12-31-001.json"
+  },
+  {
+    "id": "2026-12-31-002",
+    "title": "smtg-ai/claude-squad",
+    "category": "tool",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-31/2026-12-31-002.json"
+  },
+  {
+    "id": "2026-12-31-003",
+    "title": "Anthropic's hidden tracking tool in Claude",
+    "category": "tool",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-31/2026-12-31-003.json"
+  },
+  {
+    "id": "2026-12-31-004",
+    "title": "AVeG: Agentic Generation of Verifiable and Task-Aware Simulation Environments for Embodied AI",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-31/2026-12-31-004.json"
+  },
+  {
+    "id": "2026-12-31-005",
+    "title": "Per-Relation Reliability of LLM-Based Knowledge Graph Extraction: A Verification-First Study on Scientific Abstracts",
+    "category": "llm",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2026-12-31/2026-12-31-005.json"
+  },
+  {
+    "id": "2026-12-31-006",
+    "title": "Segment-Level Reward Optimization for Temporally Grounded and Fine-Grained Video Descriptions",
+    "category": "framework",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-31/2026-12-31-006.json"
+  },
+  {
+    "id": "2026-12-31-007",
+    "title": "ChemScientistBench: can AI agents work as computational chemists?",
+    "category": "agent",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-31/2026-12-31-007.json"
+  },
+  {
+    "id": "2026-12-31-008",
+    "title": "ShotAlign: Improving Prompt Format Robustness with Activation Steering",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-31/2026-12-31-008.json"
+  },
+  {
+    "id": "2026-12-31-009",
+    "title": "What Should LLM Agents Learn from Their Peers? Selective Experience Transfer with FLEET",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-31/2026-12-31-009.json"
+  },
+  {
+    "id": "2026-12-31-010",
+    "title": "Survivors: Coalitions, Brokers, and Double Agents in LLM Gameplay",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-31/2026-12-31-010.json"
+  },
+  {
+    "id": "2026-12-31-011",
+    "title": "CodeDrive: An Agentic Code World Model for Autonomous Driving",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-31/2026-12-31-011.json"
+  },
+  {
+    "id": "2026-12-31-012",
+    "title": "Automating Planning Research with AI Agents",
+    "category": "agent",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2026-12-31/2026-12-31-012.json"
+  },
+  {
+    "id": "2026-12-31-013",
+    "title": "The Broken-Window Effect: Post-Failure Safety Degradation in Language Models",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-31/2026-12-31-013.json"
+  },
+  {
+    "id": "2026-12-31-014",
+    "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-31/2026-12-31-014.json"
+  },
+  {
+    "id": "2026-12-31-015",
+    "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+    "category": "framework",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2026-12-31/2026-12-31-015.json"
+  },
+  {
+    "id": "2026-12-31-016",
+    "title": "The year AI hacked it all",
+    "category": "security",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2026-12-31/2026-12-31-016.json"
   }
 ]

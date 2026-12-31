@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-31-001",
+  "title": "liyupi/codefather",
+  "source": "github",
+  "url": "https://github.com/liyupi/codefather",
+  "collected_at": "2026-12-31T04:01:49.365222+00:00",
+  "summary": "程序员鱼皮的编程宝典，提供2026年最全编程学习路线图，涵盖Java、前端、Python、C++、算法、计算机基础、AI应用开发、AI Agent开发等方向。包含入门教程、大模型应用开发、RAG实战、MCP开发、Prompt工程指南、LLM应用开发、项目实战、面试题、求职经验、简历优化等资源，适合零基础、转行、计算机专业学生及求职者。",
+  "tags": [
+    "编程学习",
+    "学习路线图",
+    "AI开发",
+    "求职面试",
+    "项目实战"
+  ],
+  "relevance_score": 0.85,
+  "category": "tool",
+  "key_insight": "一站式编程学习资源库，覆盖从基础到AI Agent开发的完整路线，适合系统化自学与求职准备。"
+}
