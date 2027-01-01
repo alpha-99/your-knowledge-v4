@@ -1,0 +1,18 @@
+{
+  "id": "2027-01-01-009",
+  "title": "EvoCost: Cost-Effective Agents via Harness Self-Evolution",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.50163v1",
+  "collected_at": "2027-01-01T04:19:29.884327+00:00",
+  "summary": "EvoCost是一个通过harness自进化实现成本有效LLM agent的框架。它从执行经验中学习，通过重建执行依赖并结合结果，识别可安全跳过、合并、批处理或重定向的交互，然后将其转化为可重用的harness编辑，并在满足任务性能要求下保留降低推理成本的更新。在四个基准和三个模型骨干上，平均降低推理成本22.7%，并在多数设置中保持或提升性能。",
+  "tags": [
+    "LLM agent",
+    "cost optimization",
+    "self-evolution",
+    "harness",
+    "inference cost"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "通过harness自进化学习执行经验，识别并消除不必要的交互，在保持任务性能的同时显著降低LLM agent的推理成本。"
+}

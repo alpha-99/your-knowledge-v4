@@ -1,0 +1,16 @@
+{
+  "id": "2027-01-01-013",
+  "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+  "source": "Hugging Face Blog",
+  "url": "https://huggingface.co/blog/agentic-resource-discovery",
+  "collected_at": "2027-01-01T04:19:29.884327+00:00",
+  "summary": "该项目介绍了Agentic Resource Discovery 1.0和Banyan，旨在帮助AI代理发现和连接全球开放数据资源。通过标准化接口和发现机制，代理可以动态获取外部数据，增强推理和行动能力。Banyan可能是一个协议或框架，促进代理与开放数据生态的交互，使代理能够更自主地利用网络上的结构化信息。",
+  "tags": [
+    "agent",
+    "open data",
+    "resource discovery"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "通过标准化资源发现机制，使AI代理能够无缝接入全球开放数据，扩展其知识边界和行动能力。"
+}

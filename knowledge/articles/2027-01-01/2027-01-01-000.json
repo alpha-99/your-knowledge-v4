@@ -1,0 +1,18 @@
+{
+  "id": "2027-01-01-000",
+  "title": "Performance Prompts",
+  "source": "Lobsters AI/ML",
+  "url": "https://www.brendangregg.com/blog/2026-12-29/performance-prompts.html",
+  "collected_at": "2027-01-01T04:19:29.884327+00:00",
+  "summary": "Brendan Gregg 在博客中提出“性能提示词”（Performance Prompts）概念，探讨如何用结构化提示词引导大模型辅助系统性能分析与故障排查。文章强调提示词应结合性能工程方法论（如 USE 方法、火焰图、延迟分析），并提醒 AI 输出需经真实指标验证，避免幻觉误导诊断。",
+  "tags": [
+    "性能分析",
+    "提示工程",
+    "LLM",
+    "系统性能",
+    "可观测性"
+  ],
+  "relevance_score": 0.75,
+  "category": "llm",
+  "key_insight": "提示词工程与性能工程方法论结合，可让 LLM 成为性能诊断助手，但结论必须由真实指标验证。"
+}

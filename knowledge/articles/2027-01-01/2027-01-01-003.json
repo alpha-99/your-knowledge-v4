@@ -1,0 +1,18 @@
+{
+  "id": "2027-01-01-003",
+  "title": "Safety $\\times$ Security: AgentS$^2$Range for Evaluating Long-Horizon Cyber Attacks on Agent-based Systems",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.50228v1",
+  "collected_at": "2027-01-01T04:19:29.884327+00:00",
+  "summary": "该论文提出 AgentS²Range 基准，用于评估基于智能体系统的长程自主网络攻击。作者通过信息、控制、权限与状态依赖建模智能体安全失效与软件漏洞的交互，构建含验证参考攻击路径的 15 个多主机网络靶场，覆盖 7 个业务域、33 项任务，并对 5 个大模型进行 330 次试验。结果显示，孤立安全与安全目标上的成功并不能转化为跨域攻击成功，强调需在端到端业务流程中联合评估智能体安全与系统安全。",
+  "tags": [
+    "agent安全",
+    "网络安全基准",
+    "长程攻击",
+    "多智能体系统",
+    "LLM评估"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "智能体安全失效与软件漏洞的交互会产生孤立评估无法捕捉的跨域攻击风险，必须联合评估。"
+}

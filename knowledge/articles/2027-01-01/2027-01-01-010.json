@@ -1,0 +1,18 @@
+{
+  "id": "2027-01-01-010",
+  "title": "X-CEED: eXplainable CAM-based Entropy framework for joint Estimation and Detection",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.50161v1",
+  "collected_at": "2027-01-01T04:19:29.884327+00:00",
+  "summary": "X-CEED提出基于Entropy-CAM的可解释AI框架，用于深度学习无线接收机的联合信道估计与信号检测（JCESD）。它利用香农熵抑制噪声和低信息输入、卷积核与层，隔离关键决策特征，并揭示模型利用导频符号提取数据符号高层表示以估计LLR。解释进一步指导结构优化，在保持BER性能的同时，将DenseNet和DeepRx JCESD模型计算复杂度分别降低70.13%和86.34%，提升可解释性与部署效率。",
+  "tags": [
+    "可解释AI",
+    "无线通信",
+    "联合信道估计与信号检测",
+    "模型压缩",
+    "Entropy-CAM"
+  ],
+  "relevance_score": 0.8,
+  "category": "framework",
+  "key_insight": "熵引导的CAM可解释性既能揭示无线DL接收机的决策机制，又能指导结构压缩，实现性能无损的复杂度降低。"
+}

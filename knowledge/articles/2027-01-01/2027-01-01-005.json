@@ -1,0 +1,19 @@
+{
+  "id": "2027-01-01-005",
+  "title": "$μ$AP: Feature Learning with Standard Attention in the Infinite-Width Limit",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.50218v1",
+  "collected_at": "2027-01-01T04:19:29.884327+00:00",
+  "summary": "该论文研究无限宽度极限下Transformer的注意力缩放。指出原始μP需用1/n而非标准1/√n才能满足稳定性与特征学习条件；提出广义μ-原理，放宽对Q/K尺度及权重更新贡献的要求，得到μAP参数化，覆盖n^{-γ}(0≤γ≤1)，γ=1时退化为μP，γ=1/2时通过缩小Q/K尺度实现标准注意力的最大特征学习，并推广到深层MLP与Transformer。",
+  "tags": [
+    "μP",
+    "超参数迁移",
+    "Transformer",
+    "注意力缩放",
+    "无限宽度极限",
+    "特征学习"
+  ],
+  "relevance_score": 0.78,
+  "category": "llm",
+  "key_insight": "标准1/√n注意力可通过缩小Q/K尺度在γ=1/2处实现最大特征学习，使μP的超参数迁移与标准注意力兼容。"
+}

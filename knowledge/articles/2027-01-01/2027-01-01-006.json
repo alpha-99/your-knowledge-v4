@@ -1,0 +1,19 @@
+{
+  "id": "2027-01-01-006",
+  "title": "E-CONAN Framework for Evaluating Textual Generative Models",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.50213v1",
+  "collected_at": "2027-01-01T04:19:29.884327+00:00",
+  "summary": "提出E-CONAN语义评估框架，利用LLM文本蕴含判断生成文本与参考文本的语义一致性，提供二值Logical Semantic Accuracy和置信度Soft Logical Semantic Accuracy，扩展至摘要、问答及英阿跨语言场景，并与人工判断和传统词汇指标对比，显示语义指标更贴近人工评估。",
+  "tags": [
+    "LLM评估",
+    "语义评估",
+    "文本蕴含",
+    "跨语言",
+    "文本摘要",
+    "问答"
+  ],
+  "relevance_score": 0.85,
+  "category": "framework",
+  "key_insight": "用LLM文本蕴含替代词汇匹配，可更可靠地评估生成文本语义正确性并贴近人工判断。"
+}

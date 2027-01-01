@@ -1,0 +1,16 @@
+{
+  "id": "2027-01-01-002",
+  "title": "Effective ML Revisited (2011)",
+  "source": "Lobsters AI/ML",
+  "url": "https://blog.janestreet.com/effective-ml-revisited/",
+  "collected_at": "2027-01-01T04:19:29.884327+00:00",
+  "summary": "本文是Jane Street于2011年发布的经典文章，探讨如何有效构建机器学习系统。作者强调机器学习项目的成功关键在于系统工程而非模型调参，包括数据质量、特征工程、评估指标设计、迭代流程和团队协作。文章提出应避免过度复杂化，注重可解释性和可维护性，并分享了在金融领域应用机器学习的实践经验。",
+  "tags": [
+    "机器学习",
+    "工程实践",
+    "系统设计"
+  ],
+  "relevance_score": 0.7,
+  "category": "ml",
+  "key_insight": "有效的机器学习依赖于严谨的工程实践和迭代流程，而非单纯追求复杂模型。"
+}

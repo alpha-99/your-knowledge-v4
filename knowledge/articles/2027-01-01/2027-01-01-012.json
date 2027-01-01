@@ -1,0 +1,16 @@
+{
+  "id": "2027-01-01-012",
+  "title": "ReThink: Hierarchical Recurrent Thinking for Autonomous Research",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.50127v1",
+  "collected_at": "2027-01-01T04:19:29.884327+00:00",
+  "summary": "ReThink 是一个面向自主科研的分层递归思考框架，旨在解决 AI4AI 系统中非结构化想法生成和奖励归因不足的问题。它将研究决策组织为方向、问题、假设、机制、技术五个抽象层级，每层由具备前向推理与反向归因的递归思考单元（RTU）实现，并引入效用引导的数据采样以平衡探索与利用。在 AI4AI-Bench 上，ReThink 取得最高平均归一化分数，研究进展更快、峰值性能更高，并在真实科学任务上表现有竞争力。",
+  "tags": [
+    "AI4AI",
+    "自主科研",
+    "分层推理"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "通过五层抽象递归思考单元与效用引导采样，将科研决策结构化并实现可归因的自主研究优化。"
+}

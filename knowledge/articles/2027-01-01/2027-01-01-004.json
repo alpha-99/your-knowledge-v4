@@ -1,0 +1,19 @@
+{
+  "id": "2027-01-01-004",
+  "title": "When Memory Misleads: Learning Task-Conditioned Applicability for Reliable Conversational Memory",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.50226v1",
+  "collected_at": "2027-01-01T04:19:29.884327+00:00",
+  "summary": "针对长期对话中语义相关不等于记忆适用的问题，论文发现重排模型存在“晚层适用性坍缩”现象，提出TCAL方法：在中间层训练分支对七种语用角色分类，过滤并标记记忆，配合共享主干验证器处理偏好撤回。在四个基准上显著降低记忆误用（76.5%→2.8%），提升适用率至83.6%，开销仅+11.6ms。",
+  "tags": [
+    "对话记忆",
+    "记忆检索",
+    "LLM",
+    "RAG",
+    "重排序",
+    "适用性判断"
+  ],
+  "relevance_score": 0.85,
+  "category": "rag",
+  "key_insight": "语义相关性不等于记忆适用性，应在中间层而非最终层学习任务条件的语用角色判断，以低开销过滤不适用记忆。"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "2027-01-01-014",
+  "title": "2026’s biggest power play",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+  "collected_at": "2027-01-01T04:19:29.884327+00:00",
+  "summary": "Meta在路易斯安那州农村新建的AI数据中心预计年耗电量达新奥尔良市的三倍，当地公用事业公司Entergy计划建造三座新天然气发电厂以满足这个270亿美元项目的能源需求。这凸显了AI发展带来的巨大能源挑战和对电网的影响。",
+  "tags": [
+    "AI数据中心",
+    "能源消耗",
+    "电网",
+    "Meta"
+  ],
+  "relevance_score": 0.85,
+  "category": "ai_infrastructure",
+  "key_insight": "AI数据中心的能源需求正成为电网规划和环境可持续性的关键挑战。"
+}

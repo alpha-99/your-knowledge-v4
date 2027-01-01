@@ -1,0 +1,18 @@
+{
+  "id": "2027-01-01-007",
+  "title": "Superhuman AI for real-world multiplayer poker",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.50198v1",
+  "collected_at": "2027-01-01T04:19:29.884327+00:00",
+  "summary": "AlphaBelief是首个在多人扑克中击败顶尖职业选手的AI，适应变化的筹码和规则。它使用单一模型，仅通过自我对弈训练，无需人类游戏数据，实时计算每个决策。在超过12,000手牌中，面对两个前100名职业选手，估计每手牌损失$97±38 milli-big-blinds。这展示了单一自我对弈模型结合实时搜索可支持在变化的多人扑克桌上超人表现。",
+  "tags": [
+    "扑克AI",
+    "不完美信息游戏",
+    "自我对弈",
+    "实时搜索",
+    "多人游戏"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "单一自我对弈模型结合实时搜索，无需人类数据即可在变化的多人扑克中达到超人水平。"
+}

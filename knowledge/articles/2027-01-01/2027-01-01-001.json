@@ -1,0 +1,18 @@
+{
+  "id": "2027-01-01-001",
+  "title": "FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthew Garrett",
+  "source": "Lobsters AI/ML",
+  "url": "https://www.youtube.com/watch?v=ec9bL6xDotI",
+  "collected_at": "2027-01-01T04:19:29.884327+00:00",
+  "summary": "该演讲探讨自由软件哲学中的版权与Copyleft理念，并类比本地LLM是否能为用户提供类似自由软件的自由度，使计算机更易用，而不仅仅是源代码自由。Matthew Garrett分析了版权制度的弊端，并讨论本地模型如何可能赋予用户对AI的控制权，延续自由软件的精神。",
+  "tags": [
+    "free software",
+    "copyright",
+    "copyleft",
+    "local LLM",
+    "open source philosophy"
+  ],
+  "relevance_score": 0.75,
+  "category": "llm",
+  "key_insight": "本地LLM可能成为自由软件哲学在AI时代的新载体，赋予用户对计算的控制权。"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2027-01-01-011",
+  "title": "GROVE: Guiding Diverse Exploration for Autonomous Scientific Problem Solving",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.50156v1",
+  "collected_at": "2027-01-01T04:19:29.884327+00:00",
+  "summary": "GROVE 是一个面向自主科学问题求解的三阶段研究智能体框架，旨在解决现有系统初始覆盖不足和过早收敛的问题。它先沿正交维度独占采样构建探索空间，再同步筛选候选并基于反馈补充，最后由协作智能体精炼优胜方案。实验在22个TDC-ADMET任务中的18个优于同骨干框架，并在10个NatureBench Lite任务上取得比最强研究框架高46.4%的中位相对增益。",
+  "tags": [
+    "自主研究智能体",
+    "科学发现",
+    "探索多样性",
+    "多智能体协作",
+    "优化框架"
+  ],
+  "relevance_score": 0.86,
+  "category": "agent",
+  "key_insight": "通过正交维度初始采样、反馈驱动补充和协作精炼，GROVE 能有效缓解自主研究智能体的探索不足与过早收敛问题。"
+}
