@@ -1,0 +1,19 @@
+{
+  "id": "2027-01-02-006",
+  "title": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.51113v1",
+  "collected_at": "2027-01-02T03:52:26.603334+00:00",
+  "summary": "该论文研究可验证奖励强化学习（RLVR）中的信用分配问题，指出均匀信用在扰动前提下会混淆提示耦合步骤与模板，导致负样本熵爆炸，而CoT评分存在混淆风险。作者证明零奖励无偏定理：在结果无关奖励下，符号对称性是条件优势中性的充要条件，并给出零期望同策略梯度（离策略PPO裁剪会破坏）。提出符号对称冻结参考扰动信用（Premise-Lift RLVR），仅需一次冻结参考前向传播，无需CoT评分、rollout或额外权重。在4个4B-8B模型44次运行中，Qwen3-8B提升6.4pp，Qwen3-4B提升13.4pp，Llama-3.1-8B/Qwen2.5-7B增益较小。",
+  "tags": [
+    "强化学习",
+    "RLVR",
+    "符号对称",
+    "扰动信用",
+    "CoT评分",
+    "推理"
+  ],
+  "relevance_score": 0.8,
+  "category": "llm",
+  "key_insight": "符号对称性是结果无关奖励下条件优势中性的充要条件，冻结参考扰动信用无需CoT评分即可有效提升推理性能。"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "2027-01-02-007",
+  "title": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.51103v1",
+  "collected_at": "2027-01-02T03:52:26.603334+00:00",
+  "summary": "该论文系统考察持续学习在语言模型中的真实需求：保留旧知识最易实现，回放可将遗忘率从50-94%降至4-18%；学习事实变更更难，模型会照抄给定配对（包括错误配对），且排序正确率远高于实际写出；应用变更最难，仅程序化代码示例能提升可执行通过率（仍仅7-17%）。在31晚Wikidata编辑流上，提问时读取版本化存储可匹配或超过训练权重，共享存储还能合并多位贡献者的修复。实验基于Llama-3.1-8B与Qwen2.5-7B的4bit LoRA，采用预注册协议与确定性评分。",
+  "tags": [
+    "持续学习",
+    "灾难性遗忘",
+    "知识更新",
+    "回放",
+    "版本化存储",
+    "检索增强",
+    "LoRA"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "持续学习的瓶颈不在防止遗忘，而在让模型真正学会并执行事实变更；版本化共享存储加提问时检索往往比训练权重更可靠。"
+}

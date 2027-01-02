@@ -1,0 +1,18 @@
+{
+  "id": "2027-01-02-009",
+  "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.51084v1",
+  "collected_at": "2027-01-02T03:52:26.603334+00:00",
+  "summary": "该论文分析LLM推理在CPU、GPU及异构系统中的计算与内存流量，提出prefill与decoding之间处理器切换的handoff阈值，推导提示长度、输出长度预测误差及吞吐不确定性下的最优执行策略，并在20组模型-设备配置上验证，结合权重表示、计算内核、KV缓存压缩、投机解码与调度技术讨论性能优化。",
+  "tags": [
+    "LLM推理",
+    "异构计算",
+    "性能优化",
+    "KV缓存",
+    "调度"
+  ],
+  "relevance_score": 0.9,
+  "category": "llm",
+  "key_insight": "LLM推理的处理器选择应由prefill/decoding阶段的计算与内存瓶颈及切换延迟阈值决定，而非固定使用单一设备。"
+}

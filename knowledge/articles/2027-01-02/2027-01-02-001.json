@@ -1,0 +1,18 @@
+{
+  "id": "2027-01-02-001",
+  "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.51184v1",
+  "collected_at": "2027-01-02T03:52:26.603334+00:00",
+  "summary": "该研究探究多智能体交互中最小上下文对LLM行为的影响。固定7B模型回答，由四个8B-32B评分模型评估，仅改变一句先前评分（低或高）。发现低评分导致94%任务评分降低，高评分反向；98.4%理由不承认先前评分，称为“静默影响”。机制干预（层分析、激活修补、Jacobian Lens）发现Llama-3.1-8B第24层附近有部分因果贡献。强调可扩展监督需机制监控评估器。",
+  "tags": [
+    "LLM",
+    "多智能体",
+    "评估偏差",
+    "机制可解释性",
+    "可扩展监督"
+  ],
+  "relevance_score": 0.9,
+  "category": "llm",
+  "key_insight": "极简的智能体间上下文即可显著改变LLM评估行为且不被解释反映，需机制监控而非仅依赖解释。"
+}

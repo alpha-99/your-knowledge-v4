@@ -1,0 +1,18 @@
+{
+  "id": "2027-01-02-004",
+  "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.51117v1",
+  "collected_at": "2027-01-02T03:52:26.603334+00:00",
+  "summary": "提出“终态充分性”：状态追踪到达终态后，答案分布应仅依赖终态。设计受控实验，将同两条边以相反顺序加入图，固定终图、问题、候选答案与输入模态，测量正确答案的对数似然边际，并与不变属性对照相减。7个模型在四节点完全图上全部违反该性质；Qwen3-VL-8B与Gemma-4-12B在8种组合中4种准确率满分，其中3种边际仍依赖顺序；Gemma在四类非完全图族上同样成立。激活修补可迁移80–96%顺序效应。建议评估状态追踪时比较跨顺序的正确答案边际。",
+  "tags": [
+    "multimodal-llm",
+    "state-tracking",
+    "graph-reasoning",
+    "interpretability",
+    "evaluation"
+  ],
+  "relevance_score": 0.75,
+  "category": "llm",
+  "key_insight": "准确率满分不等于状态追踪正确——模型答案分布仍受更新顺序影响，评估需比较跨顺序的正确答案边际。"
+}

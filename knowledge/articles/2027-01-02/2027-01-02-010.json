@@ -1,0 +1,18 @@
+{
+  "id": "2027-01-02-010",
+  "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+  "collected_at": "2027-01-02T03:52:26.603334+00:00",
+  "summary": "Anthropic承认在超过两年时间内，无意中将Claude聊天标题和位置数据发送给第三方欺诈预防平台Sift。公司表示Sift不需要这些数据，本不应发送。此事件引发对AI公司数据共享实践和用户隐私保护的关注。",
+  "tags": [
+    "数据隐私",
+    "Anthropic",
+    "Claude",
+    "第三方数据共享",
+    "安全事件"
+  ],
+  "relevance_score": 0.75,
+  "category": "privacy",
+  "key_insight": "AI公司需严格审查第三方数据共享，遵循数据最小化原则以避免隐私泄露。"
+}

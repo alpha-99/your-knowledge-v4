@@ -1,0 +1,19 @@
+{
+  "id": "2027-01-02-005",
+  "title": "Modeling Longitudinal Patient States with an EHR World Model",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.51114v1",
+  "collected_at": "2027-01-02T03:52:26.603334+00:00",
+  "summary": "本文提出EHR-State，一个超过10亿参数的电子健康记录（EHR）世界模型，旨在从纵向临床事件序列中学习可迁移的患者状态表示。该模型结合语义感知的事件tokenizer与因果Transformer，将纵向干预和观察整合为潜在患者状态。在MIMIC-IV和eICU上分两阶段训练：自监督轨迹建模和多任务预测学习。在150个临床任务上线性探测评估，EHR-State在110个任务上AUROC最高，在141个任务上匹配或接近最佳。在临床结果预测和后续测量预测上领先，并泛化到三个外部设置。",
+  "tags": [
+    "EHR",
+    "world model",
+    "Transformer",
+    "self-supervised learning",
+    "clinical prediction",
+    "representation learning"
+  ],
+  "relevance_score": 0.9,
+  "category": "llm",
+  "key_insight": "EHR-State通过语义感知事件tokenizer和因果Transformer学习纵向EHR的可迁移患者状态表示，在多项临床预测任务上达到最先进性能并展现强泛化能力。"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "2027-01-02-008",
+  "title": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.51092v1",
+  "collected_at": "2027-01-02T03:52:26.603334+00:00",
+  "summary": "本文提出SERG（作用域错误修复图），一种无需更新模型权重的智能体适应层，通过工作流图和错误修复图两个知识图实现跨组织策略适应。工作流图表示可执行步骤与策略规则，错误修复图记录类型化失败、验证修复及其上下文，使智能体能判断修复是否适用于新任务。同时引入OrgWorld基准，模拟不同策略下的企业工作流。实验表明，SERG在三个LLM骨干上比基线高4.2-15.0个百分点，并在外部基准上泛化良好，且随经验积累持续提升性能，无需更新权重。",
+  "tags": [
+    "智能体",
+    "持续学习",
+    "知识图谱"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "通过双知识图（工作流图与错误修复图）实现无需权重更新的跨组织智能体适应，在保持通用流程的同时局部化策略例外，并支持持续学习。"
+}

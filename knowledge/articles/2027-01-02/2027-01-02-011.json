@@ -1,0 +1,18 @@
+{
+  "id": "2027-01-02-011",
+  "title": "Meet the new tech laws of 2027",
+  "source": "The Verge (AI)",
+  "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+  "collected_at": "2027-01-02T03:52:26.603334+00:00",
+  "summary": "文章梳理2027年美国多州生效的新科技法规，涵盖禁止针对未成年人的算法推荐信息流、要求前沿AI模型公司披露透明度、限制AI深度伪造，并应对数据中心能耗与在线心理健康风险。",
+  "tags": [
+    "AI监管",
+    "算法推荐",
+    "深度伪造",
+    "数据透明度",
+    "未成年人保护"
+  ],
+  "relevance_score": 0.75,
+  "category": "policy",
+  "key_insight": "2027年科技监管正从内容治理扩展到AI透明度、未成年人保护与算力能耗，合规将成为AI产品落地的前置条件。"
+}

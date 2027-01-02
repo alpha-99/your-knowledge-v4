@@ -1,0 +1,18 @@
+{
+  "id": "2027-01-02-002",
+  "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+  "source": "arXiv cs.AI",
+  "url": "https://arxiv.org/abs/2612.51130v1",
+  "collected_at": "2027-01-02T03:52:26.603334+00:00",
+  "summary": "提出 Sapience 混合架构：可替换的 Transformer 阅读器搭配持久化、带版本的外部存储，类比互补学习系统（新皮层+海马体）。存储记录事实及其替换关系，按问题选取少量事实并生成权重更新材料。仅用约 700 token 存储内容替代 959K 原始窗口，3 跳准确率从 34.4% 升至 66.7%；版本记录在维基修订历史上比朴素检索高 40.4pp；存储回放使两阶段 LoRA 遗忘减少 47.0pp；RULER 128K 上与全上下文持平；消融显示常开记忆特征反损 47.2pp，按查询路由可增益 13-31pp。",
+  "tags": [
+    "long-context",
+    "memory",
+    "continual-learning",
+    "retrieval",
+    "hybrid-architecture"
+  ],
+  "relevance_score": 0.85,
+  "category": "llm",
+  "key_insight": "把长上下文问题转化为可版本化的外部记忆检索问题：少量精选事实优于海量原始窗口，且记忆应按需路由而非常开。"
+}

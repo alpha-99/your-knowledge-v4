@@ -1,0 +1,18 @@
+{
+  "id": "2027-01-02-000",
+  "title": "Agents Don’t Hallucinate",
+  "source": "Lobsters AI/ML",
+  "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+  "collected_at": "2027-01-02T03:52:26.603334+00:00",
+  "summary": "文章探讨了AI智能体（Agents）是否会产生幻觉的问题，指出智能体通过工具调用、外部验证和结构化流程可以避免传统语言模型的幻觉现象，强调智能体与纯LLM在可靠性上的差异。作者认为，智能体的设计使其能够基于事实和工具输出进行决策，从而减少或消除幻觉，这对构建可靠的AI系统具有重要意义。",
+  "tags": [
+    "agent",
+    "hallucination",
+    "llm",
+    "reliability",
+    "tool-use"
+  ],
+  "relevance_score": 0.85,
+  "category": "agent",
+  "key_insight": "智能体通过工具调用和外部验证机制，从根本上避免了语言模型的幻觉问题。"
+}

@@ -10505,5 +10505,89 @@
     "category": "ai_infrastructure",
     "relevance_score": 0.85,
     "path": "knowledge/articles/2027-01-01/2027-01-01-014.json"
+  },
+  {
+    "id": "2027-01-02-000",
+    "title": "Agents Don’t Hallucinate",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2027-01-02/2027-01-02-000.json"
+  },
+  {
+    "id": "2027-01-02-001",
+    "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+    "category": "llm",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2027-01-02/2027-01-02-001.json"
+  },
+  {
+    "id": "2027-01-02-002",
+    "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2027-01-02/2027-01-02-002.json"
+  },
+  {
+    "id": "2027-01-02-003",
+    "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+    "category": "agent",
+    "relevance_score": 0.78,
+    "path": "knowledge/articles/2027-01-02/2027-01-02-003.json"
+  },
+  {
+    "id": "2027-01-02-004",
+    "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+    "category": "llm",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2027-01-02/2027-01-02-004.json"
+  },
+  {
+    "id": "2027-01-02-005",
+    "title": "Modeling Longitudinal Patient States with an EHR World Model",
+    "category": "llm",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2027-01-02/2027-01-02-005.json"
+  },
+  {
+    "id": "2027-01-02-006",
+    "title": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+    "category": "llm",
+    "relevance_score": 0.8,
+    "path": "knowledge/articles/2027-01-02/2027-01-02-006.json"
+  },
+  {
+    "id": "2027-01-02-007",
+    "title": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory",
+    "category": "llm",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2027-01-02/2027-01-02-007.json"
+  },
+  {
+    "id": "2027-01-02-008",
+    "title": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
+    "category": "agent",
+    "relevance_score": 0.85,
+    "path": "knowledge/articles/2027-01-02/2027-01-02-008.json"
+  },
+  {
+    "id": "2027-01-02-009",
+    "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
+    "category": "llm",
+    "relevance_score": 0.9,
+    "path": "knowledge/articles/2027-01-02/2027-01-02-009.json"
+  },
+  {
+    "id": "2027-01-02-010",
+    "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+    "category": "privacy",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2027-01-02/2027-01-02-010.json"
+  },
+  {
+    "id": "2027-01-02-011",
+    "title": "Meet the new tech laws of 2027",
+    "category": "policy",
+    "relevance_score": 0.75,
+    "path": "knowledge/articles/2027-01-02/2027-01-02-011.json"
   }
 ]
